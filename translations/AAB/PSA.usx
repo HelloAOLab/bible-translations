@@ -549,7 +549,7 @@
   <para style="q1"><verse number="9" style="v" sid="PSA 16:9"/>Therefore my heart is glad and my tongue rejoices;</para>
   <para style="q2">my body also will dwell securely.<note style="f" caller="+"><char style="fr">16:9 </char><char style="ft">LXX will dwell in hope</char></note><verse eid="PSA 16:9"/></para>
   <para style="q1"><verse number="10" style="v" sid="PSA 16:10"/>For You will not abandon me to Sheol,</para>
-  <para style="q2">nor will You let Your Holy One see decay.<note style="f" caller="+"><char style="fr">16:10 </char><char style="ft">Cited in Acts 13:35</char></note><verse eid="PSA 16:10"/></para>
+  <para style="q2">nor will You let Your Holy One see decay.<note style="f" caller="+"><char style="fr">16:10 </char><char style="ft">Heb. hasid, ‘loyal one,’ from hesed, loyal love. Cited of Christ in Acts 2:27 and 13:35.</char></note><verse eid="PSA 16:10"/></para>
   <para style="q1"><verse number="11" style="v" sid="PSA 16:11"/>You have made known to me the path of life;</para>
   <para style="q2">You will fill me with joy in Your presence,<note style="f" caller="+"><char style="fr">16:11 </char><char style="ft">Cited in Acts 2:25–28</char></note></para>
   <para style="q2">with eternal pleasures at Your right hand.<verse eid="PSA 16:11"/></para>
@@ -738,7 +738,7 @@
   <para style="b"/>
   <para style="q1"><verse number="50" style="v" sid="PSA 18:50"/>Great salvation He brings to His king.</para>
   <para style="q2">He shows loving devotion to His anointed,</para>
-  <para style="q2">to David and his descendants forever.<verse eid="PSA 18:50"/></para>
+  <para style="q2">to David and his seed forever.<verse eid="PSA 18:50"/></para>
   <chapter eid="PSA 18"/>
   <chapter number="19" style="c" sid="PSA 19"/>
   <para style="s1">The Heavens Declare the Glory of God</para>
@@ -1379,7 +1379,7 @@
   <para style="q1"><verse number="5" style="v" sid="PSA 32:5"/>Then I acknowledged my sin to You</para>
   <para style="q2">and did not hide my iniquity.</para>
   <para style="q1">I said, “I will confess my transgressions to the LORD,”</para>
-  <para style="q2">and You forgave the guilt of my sin.</para>
+  <para style="q2">and You forgave the iniquity of my sin.</para>
   <para style="qr">Selah<verse eid="PSA 32:5"/></para>
   <para style="q1"><verse number="6" style="v" sid="PSA 32:6"/>Therefore let all the godly pray to You</para>
   <para style="q2">while You may be found.</para>
@@ -1419,7 +1419,7 @@
   <para style="q1"><verse number="6" style="v" sid="PSA 33:6"/>By the word of the LORD the heavens were made,</para>
   <para style="q2">and all the stars by the breath of His mouth.<verse eid="PSA 33:6"/></para>
   <para style="q1"><verse number="7" style="v" sid="PSA 33:7"/>He piles up the waters of the sea;</para>
-  <para style="q2">He puts the depths into storehouses.<verse eid="PSA 33:7"/></para>
+  <para style="q2">He puts the deeps into storehouses.<verse eid="PSA 33:7"/></para>
   <para style="q1"><verse number="8" style="v" sid="PSA 33:8"/>Let all the earth fear the LORD;</para>
   <para style="q2">let all the people of the world revere Him.<verse eid="PSA 33:8"/></para>
   <para style="q1"><verse number="9" style="v" sid="PSA 33:9"/>For He spoke, and it came to be;</para>
@@ -1830,11 +1830,11 @@
   <para style="q2">Let me know how fleeting my life is.<verse eid="PSA 39:4"/></para>
   <para style="q1"><verse number="5" style="v" sid="PSA 39:5"/>You, indeed, have made my days as handbreadths,</para>
   <para style="q2">and my lifetime as nothing before You.</para>
-  <para style="q1">Truly each man at his best</para>
-  <para style="q2">exists as but a breath.</para>
+  <para style="q1">Surely every man, even standing firm,</para>
+  <para style="q2">is but a vapor.</para>
   <para style="qr">Selah<verse eid="PSA 39:5"/></para>
   <para style="q1"><verse number="6" style="v" sid="PSA 39:6"/>Surely every man goes about like a phantom;</para>
-  <para style="q2">surely he bustles in vain;</para>
+  <para style="q2">surely he bustles about for vapor;</para>
   <para style="q1">he heaps up riches</para>
   <para style="q2">not knowing who will haul them away.<verse eid="PSA 39:6"/></para>
   <para style="b"/>
@@ -3591,8 +3591,8 @@
   <para style="q1"><verse number="9" style="v" sid="PSA 74:9"/>There are no signs for us to see.</para>
   <para style="q2">There is no longer any prophet.</para>
   <para style="q2">And none of us knows how long this will last.<verse eid="PSA 74:9"/></para>
-  <para style="q1"><verse number="10" style="v" sid="PSA 74:10"/>How long, O God, will the enemy taunt You?</para>
-  <para style="q2">Will the foe revile Your name forever?<verse eid="PSA 74:10"/></para>
+  <para style="q1"><verse number="10" style="v" sid="PSA 74:10"/>How long, O God, will the enemy mock You?</para>
+  <para style="q2">Will the foe spurn Your name forever?<verse eid="PSA 74:10"/></para>
   <para style="q1"><verse number="11" style="v" sid="PSA 74:11"/>Why do You withdraw Your strong right hand?</para>
   <para style="q2">Stretch it out to destroy them!<note style="f" caller="+"><char style="fr">74:11 </char><char style="ft">Literally From the midst of Your bosom destroy them! or From the midst of Your bosom remove it!</char></note><verse eid="PSA 74:11"/></para>
   <para style="b"/>
@@ -4370,7 +4370,7 @@
   <para style="b"/>
   <para style="q1"><verse number="3" style="v" sid="PSA 89:3"/>You said, “I have made a covenant with My chosen one,</para>
   <para style="q2">I have sworn to David My servant:<verse eid="PSA 89:3"/></para>
-  <para style="q1"><verse number="4" style="v" sid="PSA 89:4"/>‘I will establish your offspring forever</para>
+  <para style="q1"><verse number="4" style="v" sid="PSA 89:4"/>‘I will establish your seed forever</para>
   <para style="q2">and build up your throne for all generations.’”</para>
   <para style="qr">Selah<verse eid="PSA 89:4"/></para>
   <para style="q1"><verse number="5" style="v" sid="PSA 89:5"/>The heavens praise Your wonders, O LORD—</para>
@@ -4430,7 +4430,7 @@
   <para style="q2">the highest of the kings of the earth.<verse eid="PSA 89:27"/></para>
   <para style="q1"><verse number="28" style="v" sid="PSA 89:28"/>I will forever preserve My loving devotion for him,</para>
   <para style="q2">and My covenant with him will stand fast.<verse eid="PSA 89:28"/></para>
-  <para style="q1"><verse number="29" style="v" sid="PSA 89:29"/>I will establish his line forever,</para>
+  <para style="q1"><verse number="29" style="v" sid="PSA 89:29"/>I will establish his seed forever,</para>
   <para style="q2">his throne as long as the heavens endure.<verse eid="PSA 89:29"/></para>
   <para style="b"/>
   <para style="q1"><verse number="30" style="v" sid="PSA 89:30"/>If his sons forsake My law</para>
@@ -4446,7 +4446,7 @@
   <para style="q2">or alter the utterance of My lips.<verse eid="PSA 89:34"/></para>
   <para style="q1"><verse number="35" style="v" sid="PSA 89:35"/>Once and for all I have sworn by My holiness—</para>
   <para style="q2">I will not lie to David—<verse eid="PSA 89:35"/></para>
-  <para style="q1"><verse number="36" style="v" sid="PSA 89:36"/>his offspring shall endure forever,</para>
+  <para style="q1"><verse number="36" style="v" sid="PSA 89:36"/>his seed shall endure forever,</para>
   <para style="q2">and his throne before Me like the sun,<verse eid="PSA 89:36"/></para>
   <para style="q1"><verse number="37" style="v" sid="PSA 89:37"/>like the moon, established forever,</para>
   <para style="q2">a faithful witness in the sky.”</para>
@@ -5170,7 +5170,7 @@
   <para style="q2">seek His face always.<verse eid="PSA 105:4"/></para>
   <para style="q1"><verse number="5" style="v" sid="PSA 105:5"/>Remember the wonders He has done,</para>
   <para style="q2">His marvels, and the judgments He has pronounced,<verse eid="PSA 105:5"/></para>
-  <para style="q1"><verse number="6" style="v" sid="PSA 105:6"/>O offspring of His servant Abraham,</para>
+  <para style="q1"><verse number="6" style="v" sid="PSA 105:6"/>O seed of His servant Abraham,</para>
   <para style="q2">O sons of Jacob, His chosen ones.<verse eid="PSA 105:6"/></para>
   <para style="b"/>
   <para style="q1"><verse number="7" style="v" sid="PSA 105:7"/>He is the LORD our God;</para>
