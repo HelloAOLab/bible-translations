@@ -450,7 +450,7 @@ Having established our hermeneutical framework, the following table summarizes t
 | Time of reform (Heb 9:10) | time of reform | time of setting all things right |
 | Falls short (Heb 12:15) | falls short | falls short |
 | Restrainer (2 Thess 2:6-7) | what is now restraining / the one who now restrains | what restrains now / he who now restrains |
-| Stele (Lev 26:30) | lifeless remains | stele |
+| Stelae (Lev 26:30) | lifeless remains | stelae (with footnote) |
 | Ba'al of wing (Prov 1:17) | any bird | any bird (with footnote) |
 | Isaiah 57 wordplay | (standard reading) | (standard reading with explanatory footnote) |
 
@@ -996,6 +996,7 @@ The AAB has not been revised against a dataset of literary structures. Its rende
 - Leviticus 10: v. 6 "weep over the burning that the LORD has kindled"; v. 17 "He gave it to you to bear the iniquity of the congregation, to effect purgation for them," two purposes side by side as in the Hebrew, in place of "by effecting purgation"; a note at v. 2 on the fire that "ate" them; the v. 17 note says the priests eat the offering on the people's behalf, that no one ate an offering made for his own sin, and that Moses accepted Aaron's answer.
 - Repetitions the authors built: Gen 2:3; 17:14, 23-25; Exod 12:42 ("a night of watching for the LORD," twice); 23:7; Lev 14:48; Josh 2:17, 19, 20; Ps 39:5-6; 74:10; Isa 61:3; Ezek 1:26; 24:9; Nah 1:4, 9; 3:15; Job 21:19 "his iniquity" (*ʾawen*); Luke 1:74; 4:8 and Matt 4:10 "alone"; John 5:31-32; 8:13-14, 17, 26 "true"; 21:6, 11; Rom 7:21; 1 Tim 3:12; 2 Pet 3:10-12 "dissolved"; Rev 9:10; 21:23; 22:5. 2 Thess 2:6 "And you know what restrains now"; 2 Thess 1:9 "from the presence of the Lord and from the glory of His might," with a note on *apo*.
 - Notes the Brief already quoted are now in the text: Gen 28:12 (*sullam*), 1 Cor 8:5 and 2 Thess 2:4 ("called gods"), Rom 7:5 (*sarx*, with pointers at Rom 8:3 and Gal 5:16). New or completed notes at Ps 16:10 (*ḥasid*), Matt 16:18 (Hades, with a pointer at 11:23), 1 Chr 21:1, and 1 Sam 29:9.
+- Leviticus 26:30 "the stelae of your idols" (plural, as the Hebrew), with a note on the repeated *peger*.
 - Headings: "The Seventh Day" is now a subheading under "The Creation" (Gen 1:1-2:3 is one account).
 - Brief: statements on headings, the *tehom* rendering, Death across the canon, the Ps 16:10 exception, and what the Day of Purification does (it purges all the people's sins from the sanctuary, Lev 16:16, and does not forgive the defiant, Num 15:30-31). Corrections to the *ḥaṭṭāʾt* rationale, the *ḥasid* rows and "holy ones" count, the counts for *ʾasham*, firmament, Sheol, and seed, quotations that no longer matched the text, stale change-log rows, the ESV comparison (the ESV reads "Abaddon" throughout and "hell" only at Matt 16:18), and links in the table of contents.
 
@@ -1349,7 +1350,7 @@ The following table lists every BSB to AAB textual change in canonical order.
 | Leviticus 19:21 | guilt offering | reparation offering |
 | Leviticus 19:22 | guilt offering | reparation offering |
 | Leviticus 23:19 | sin offering | purification offering |
-| Leviticus 26:30 | lifeless remains | stele |
+| Leviticus 26:30 | lifeless remains | stelae (fn: Heb. peger repeated; Ugaritic pgr, memorial stele) |
 | Numbers 6:11 | sin offering | purification offering |
 | Numbers 6:12 | guilt offering | reparation offering |
 | Numbers 6:14 | sin offering | purification offering |
@@ -2431,11 +2432,13 @@ The direction of holiness contagion matters. The Hebrew יִקְדָּשׁ can b
 
 In the Azazel context, the goat is not making atonement in the substitutionary sense but rather carrying away impurity. "Expiation" (removal/cleansing) is more precise than "atonement" (covering/reconciliation) for this ritual function.
 
-#### Leviticus 26:30 (Stele)
+#### Leviticus 26:30 (Stelae)
 
-**BSB rendering:** "lifeless remains" → **AAB rendering:** "stele"
+**BSB rendering:** "lifeless remains" → **AAB rendering:** "stelae"
 
-The word in question is the second פִּגְרֵי (*pigrê*, "corpses of"), not גִּלּוּלִים (*gillulim*, "idols"): the Hebrew reads "your corpses on the corpses of your idols." Ugaritic *pgr* can name a memorial stele, which is the basis for "stele." The repeated word also makes a point: the idols are as dead as their worshipers. (The rendering is under review for v0.31.)
+The word in question is the second פִּגְרֵי (*pigrê*, "corpses of"), not גִּלּוּלִים (*gillulim*, "idols"): the Hebrew reads "your corpses on the corpses of your idols." Ugaritic *pgr* can name a memorial stele, which is the basis for "stele." The repeated word also makes a point: the idols are as dead as their worshipers.
+
+**Footnote (v0.30):** "Heb. peger repeated, 'your corpses on the corpses of your idols': the idols are as dead as their worshipers. In Ugaritic, a language of Israel's neighbors, pgr can mean a memorial stele."
 
 #### Proverbs 1:17 (Ba'al of Wing)
 
