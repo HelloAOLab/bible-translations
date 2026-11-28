@@ -990,11 +990,11 @@ The AAB has not been revised against a dataset of literary structures. Its rende
 - The deep: Ps 33:7; Prov 3:20; 8:24 "deeps"; Gen 49:25 and Deut 33:13 "the deep that lies beneath"; Job 28:14 "The deep says."
 - Death capitalized where personified: Isa 25:8; 28:15, 18; Jer 9:21. 2 Chr 33:7 and 34:8 "house."
 - John 9: v. 41 "you would have no sin ... your sin remains," with a note: a wrong done unknowingly must still be set right, one who truly could not have known is not counted guilty, and one who could have known and neglected it is without excuse; "have no sin" also at 15:22, 24 and "has the greater sin" at 19:11. Closer to the Greek at 9:6, 15, 16, 27, 31, 33, 39, with a *kyrie* note at 9:36.
-- Liability and bearing, remaining verses: Nah 1:3 and Jer 30:11; 46:28 "clear"; Ezek 14:10 and Job 21:19 "iniquity"; Lev 26:43 "make amends"; Ps 32:5 and Isa 27:9 "iniquity"; Heb 10:2 "consciousness of sins," 10:22 "evil conscience."
+- Liability and bearing, remaining verses: Nah 1:3 and Jer 30:11; 46:28 "clear"; Ezek 14:10 "iniquity" (*ʿawon*); Lev 26:43 "make amends"; Ps 32:5 and Isa 27:9 "iniquity"; Heb 10:2 "consciousness of sins," 10:22 "evil conscience."
 - Offerings: Num 19:9 "it is a purification offering"; 1 Kgs 18:34, 38 and Jer 19:5 "ascension offering(s)"; Ezek 6:13; 20:28 "soothing aroma."
 - Rulers: Col 2:15; Rom 8:38; 1 Cor 15:24; Eph 1:21 render *archē* "ruler(s)."
-- Leviticus 10: v. 6 "weep over the burning that the LORD has sent"; a note at v. 2 on the fire that "ate" them; the v. 17 note says the priests eat the offering on the people's behalf, that no one ate an offering made for his own sin, and that Moses accepted Aaron's answer.
-- Repetitions the authors built: Gen 2:3; 17:14, 23-25; Exod 23:7; Lev 14:48; Josh 2:17, 19, 20; Ps 39:5-6; 74:10; Isa 61:3; Ezek 1:26; 24:9; Nah 1:4, 9; 3:15; Luke 1:74; 4:8 and Matt 4:10 "alone"; John 5:31-32; 8:13-14, 17, 26 "true"; 21:6, 11; Rom 7:21; 1 Tim 3:12; 2 Pet 3:10-12 "dissolved"; Rev 9:10; 21:23; 22:5. 2 Thess 2:6 "And you know what restrains now"; 2 Thess 1:9 "from the presence of the Lord and from the glory of His might," with a note on *apo*.
+- Leviticus 10: v. 6 "weep over the burning that the LORD has kindled"; v. 17 "He gave it to you to bear the iniquity of the congregation, to effect purgation for them," two purposes side by side as in the Hebrew, in place of "by effecting purgation"; a note at v. 2 on the fire that "ate" them; the v. 17 note says the priests eat the offering on the people's behalf, that no one ate an offering made for his own sin, and that Moses accepted Aaron's answer.
+- Repetitions the authors built: Gen 2:3; 17:14, 23-25; Exod 12:42 ("a night of watching for the LORD," twice); 23:7; Lev 14:48; Josh 2:17, 19, 20; Ps 39:5-6; 74:10; Isa 61:3; Ezek 1:26; 24:9; Nah 1:4, 9; 3:15; Job 21:19 "his iniquity" (*ʾawen*); Luke 1:74; 4:8 and Matt 4:10 "alone"; John 5:31-32; 8:13-14, 17, 26 "true"; 21:6, 11; Rom 7:21; 1 Tim 3:12; 2 Pet 3:10-12 "dissolved"; Rev 9:10; 21:23; 22:5. 2 Thess 2:6 "And you know what restrains now"; 2 Thess 1:9 "from the presence of the Lord and from the glory of His might," with a note on *apo*.
 - Notes the Brief already quoted are now in the text: Gen 28:12 (*sullam*), 1 Cor 8:5 and 2 Thess 2:4 ("called gods"), Rom 7:5 (*sarx*, with pointers at Rom 8:3 and Gal 5:16). New or completed notes at Ps 16:10 (*ḥasid*), Matt 16:18 (Hades, with a pointer at 11:23), 1 Chr 21:1, and 1 Sam 29:9.
 - Headings: "The Seventh Day" is now a subheading under "The Creation" (Gen 1:1-2:3 is one account).
 - Brief: statements on headings, the *tehom* rendering, Death across the canon, the Ps 16:10 exception, and what the Day of Purification does (it purges all the people's sins from the sanctuary, Lev 16:16, and does not forgive the defiant, Num 15:30-31). Corrections to the *ḥaṭṭāʾt* rationale, the *ḥasid* rows and "holy ones" count, the counts for *ʾasham*, firmament, Sheol, and seed, quotations that no longer matched the text, stale change-log rows, the ESV comparison (the ESV reads "Abaddon" throughout and "hell" only at Matt 16:18), and links in the table of contents.
@@ -1912,7 +1912,7 @@ The following table lists every BSB to AAB textual change in canonical order.
 | Lamentations 5:7 | we bear their punishment | we carry the consequences of their iniquities |
 | Isaiah 53:6, 11, 12 | laid upon Him / bear their iniquities / bore the sin of many | caused … to fall on Him / carry the consequences of their iniquities / bore the consequences of the sin of many |
 | Leviticus 1:4; 4:20; 10:17; Numbers 15:25; Exodus 20:5; Numbers 14:33; Deuteronomy 5:9; Jeremiah 32:18; Ezekiel 4:4; 18:20; Isaiah 53:10; Hebrews 9:28; 1 Peter 2:24; Galatians 3:13 | (fn) | (fns added or revised: purgation, forgiveness, bearing iniquity, the generations) |
-| 2 Samuel 7:12; 22:51; 1 Chronicles 17:11; Psalm 18:50; 89:4, 29, 36; Jeremiah 33:22, 26; John 7:42; Acts 13:23; Romans 1:3; 2 Timothy 2:8 | descendant(s) / offspring / line / descended from | seed |
+| 2 Samuel 7:12; 22:51; 1 Chronicles 17:11; Psalm 18:50; 89:4, 29, 36; Jeremiah 33:22, 26; John 7:42; Acts 13:23; 2 Timothy 2:8 | descendant(s) / offspring / line / descended from | seed |
 | Exodus 32:13; 33:1; Deuteronomy 1:8; 4:37; 10:15; 11:9; 34:4; Joshua 24:3; 2 Chronicles 20:7; Psalm 105:6; Isaiah 41:8; Luke 1:55; John 8:33, 37; Acts 7:5, 6; Romans 11:1; 2 Corinthians 11:22; Hebrews 2:16 | descendant(s) / offspring | seed |
 | Genesis 24:60 | May your offspring possess the gates of their enemies | May your seed possess the gate of those who hate him |
 | Revelation 2:2, 5, 19, 22, 23; 3:1, 2, 8, 15 | deeds | works |
@@ -1932,12 +1932,15 @@ The following table lists every BSB to AAB textual change in canonical order.
 | John 9:36 | (no footnote) | (fn: Gk. kyrie, rendered "Lord" in v. 38) |
 | Colossians 2:15; Romans 8:38; 1 Corinthians 15:24; Ephesians 1:21 | powers / principalities / dominion / rule | rulers / ruler |
 | Nahum 1:3; Jeremiah 30:11; 46:28 | leave (you) unpunished | clear (you) (fns: Exod 34:7) |
-| Ezekiel 14:10; Job 21:19 | punishment | iniquity (fn at Job 21:19) |
+| Ezekiel 14:10 | punishment | iniquity (Heb. ʿawon) |
+| Job 21:19 | one's punishment | his iniquity (Heb. ʾawen; fn: Job rejects this view) |
 | Numbers 19:9 | this is for purification from sin | it is a purification offering |
 | 1 Kings 18:34, 38; Jeremiah 19:5 | offering / sacrifice / offerings | ascension offering(s) |
 | Ezekiel 6:13; 20:28 | fragrant incense | soothing aroma |
 | Genesis 2:3 | from all the work of creation that He had accomplished | from all His work that God had created and made |
-| Genesis 17:14, 23, 24, 25 | circumcised | circumcised in the flesh of the foreskin |
+| Genesis 17:14, 23, 24, 25 | circumcised / was thirteen | circumcised in the flesh of the foreskin / was thirteen years old |
+| Exodus 12:42 | Because the LORD kept a vigil that night … to be a vigil to the LORD | It was a night of watching for the LORD … This same night is for the LORD, a night of watching |
+| Romans 1:3 | who was a descendant of David | who was born of the seed of David |
 | Exodus 23:7 | acquit the guilty | acquit the wicked |
 | Leviticus 14:48 | the mildew is gone | the mildew has been healed (fn: Heb. nirpa) |
 | Joshua 2:17, 19, 20 | not be bound by / innocent / released from | clear of / clear |
@@ -1961,7 +1964,8 @@ The following table lists every BSB to AAB textual change in canonical order.
 | Leviticus 26:43 | pay the penalty for | make amends for |
 | Psalm 32:5; Isaiah 27:9 | guilt | iniquity (LXX note at Isa 27:9: lawlessness) |
 | Hebrews 10:2, 22 | felt the guilt of their sins / a guilty conscience | had any consciousness of sins / an evil conscience (fn: Gk. syneidesis) |
-| Leviticus 10:6 | mourn on account of the fire that the LORD has ignited | weep over the burning that the LORD has sent |
+| Leviticus 10:6 | mourn on account of the fire that the LORD has ignited | weep over the burning that the LORD has kindled |
+| Leviticus 10:17 | it was given to you to take away the guilt of the congregation by making atonement for them | He gave it to you to bear the iniquity of the congregation, to effect purgation for them |
 | Leviticus 10:2, 17 | (fn) | (fns: the fire "ate" them, 9:24; the priests eat on the people's behalf, Exod 28:29; Moses accepts Aaron's answer, vv. 19-20) |
 | Genesis 2:1 (heading) | The Seventh Day (main heading) | The Seventh Day (subheading under The Creation) |
 
