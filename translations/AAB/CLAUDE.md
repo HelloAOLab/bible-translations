@@ -44,6 +44,9 @@ The Accessible Ancients Bible (AAB), a public-domain translation derived from th
 | sarx | flesh | sinful nature |
 | pistis Christou (genitive) | the faithfulness of Christ | faith in Christ |
 | raqia | firmament | expanse |
+| tehom | the deep / the deeps ("depths" only for the sea crossing and the depths of the earth) | depths, ocean depths |
+| zera / sperma in the promises to Abraham and David | seed (not wooden: natural English where the verse is not the promise) | offspring, descendants |
+| archē (spiritual powers) | ruler(s) | principalities, dominion |
 | teraphim | household gods by context ("idols" at Ezek 21:21; Zech 10:2); main note Gen 31:19 | one word everywhere |
 | tannim (ruin passages) | jackals (Ps 44:19 "dragons," marked a conjecture); main note Isa 13:22 | dragons (tannin is a different word) |
 | benot ya'anah | ostriches; siren tradition in the shared note at Isa 13:21 | sirens |

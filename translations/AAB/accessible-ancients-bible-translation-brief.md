@@ -2,7 +2,7 @@
 
 ## Translation Brief
 
-**Status: Public Draft v0.30 | Awaiting Feedback**
+**Status: Public Draft v0.31 | Awaiting Feedback**
 
 [**Submit an Endorsement**](https://forms.gle/Ks6KiQ2mhezhXcXf9) · [**Submit a Critique**](https://forms.gle/ePNV2F7V6zMcz98MA)
 
@@ -12,40 +12,40 @@ The AAB is an independent public effort and is not affiliated with any organizat
 
 ## Table of Contents
 
-1. [Overview](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#overview)  
-2. [A Word to Readers: Translation Is Not Commentary](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#a-word-to-readers-translation-is-not-commentary)  
-   - [A Compromising Translation (By Design)](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#a-compromising-translation-by-design)  
-   - [Why Public Domain Matters](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#why-public-domain-matters)  
-   - [Our Aspiration](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#our-aspiration)  
-   - [The Problem with Modern Translations](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#the-problem-with-modern-translations)  
-   - [A Call to Scholars and Teachers](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#a-call-to-scholars-and-teachers)  
-3. [What We Changed and What We Didn't](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#what-we-changed-and-what-we-didnt)  
-4. [A Note on Greek Dualism and the Biblical Worldview](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#a-note-on-greek-dualism-and-the-biblical-worldview)  
-   - [Nephesh: What the Hebrew Bible Actually Says About the "Soul"](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#nephesh-what-the-hebrew-bible-actually-says-about-the-soul)  
-   - [Ruach: What the Hebrew Bible Actually Says About the "Spirit"](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#ruach-what-the-hebrew-bible-actually-says-about-the-spirit)  
-   - [The "Departing Soul" Passages](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#the-departing-soul-passages)  
-   - [How This Translation Handles Nephesh, Ruach, and Psychē](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#how-this-translation-handles-nephesh-ruach-and-psychē)  
-5. [Hermeneutical Foundation](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#hermeneutical-foundation)  
-   - [The Logic Test](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#the-logic-test)  
-6. [Quick Reference: Changes at a Glance](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#quick-reference-changes-at-a-glance)  
-7. [Part 1: Cosmic Structure and Space](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#part-1-cosmic-structure-and-space)  
-8. [Part 2: Divine Beings and Council](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#part-2-divine-beings-and-council)  
-9. [Part 3: Underworld and Death](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#part-3-underworld-and-death)  
-10. [Part 4: Spiritual Beings and Idolatry](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#part-4-spiritual-beings-and-idolatry)  
-11. [Part 5: Human Anthropology](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#part-5-human-anthropology)  
-12. [Part 6: Sacrificial Terminology](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#part-6-sacrificial-terminology)  
-13. [Part 7: Faith, Law, and Justification](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#part-7-faith-law-and-justification)  
-14. [Specific Passages](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#specific-passages)  
-- [Final Judgment Passages](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#final-judgment-passages)  
-15. [Text-Critical Adoptions](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#text-critical-adoptions)  
-16. [What This Translation Does Not Do](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#what-this-translation-does-not-do)  
-17. [Complete Verse Catalog](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#complete-verse-catalog)  
-18. [AAB vs ESV vs NIV Comparison](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#aab-vs-esv-vs-niv-comparison)  
-- [Overall Assessment](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#overall-assessment)  
-- [Join Us](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#join-us)  
-19. [Scholarly Endorsements](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#scholarly-endorsements)  
-- [How Endorsements Work](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#how-endorsements-work)  
-- [How to Add Your Voice](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#how-to-add-your-voice)
+1. [Overview](#overview)  
+2. [A Word to Readers: Translation Is Not Commentary](#a-word-to-readers-translation-is-not-commentary)  
+   - [A Compromising Translation (By Design)](#a-compromising-translation-by-design)  
+   - [Why Public Domain Matters](#why-public-domain-matters)  
+   - [Our Aspiration](#our-aspiration)  
+   - [The Problem with Modern Translations](#the-problem-with-modern-translations)  
+   - [A Call to Scholars and Teachers](#a-call-to-scholars-and-teachers)  
+3. [What We Changed and What We Didn't](#what-we-changed-and-what-we-didnt)  
+4. [A Note on Greek Dualism and the Biblical Worldview](#a-note-on-greek-dualism-and-the-biblical-worldview)  
+   - [Nephesh: What the Hebrew Bible Actually Says About the "Soul"](#nephesh-what-the-hebrew-bible-actually-says-about-the-soul)  
+   - [Ruach: What the Hebrew Bible Actually Says About the "Spirit"](#ruach-what-the-hebrew-bible-actually-says-about-the-spirit)  
+   - [The "Departing Soul" Passages](#the-departing-soul-passages)  
+   - [How This Translation Handles Nephesh, Ruach, and Psychē](#how-this-translation-handles-nephesh-ruach-and-psychē)  
+5. [Hermeneutical Foundation](#hermeneutical-foundation)  
+   - [The Logic Test](#the-logic-test)  
+6. [Quick Reference: Changes at a Glance](#quick-reference-changes-at-a-glance)  
+7. [Part 1: Cosmic Structure and Space](#part-1-cosmic-structure-and-space)  
+8. [Part 2: Divine Beings and Council](#part-2-divine-beings-and-council)  
+9. [Part 3: Underworld and Death](#part-3-underworld-and-death)  
+10. [Part 4: Spiritual Beings and Idolatry](#part-4-spiritual-beings-and-idolatry)  
+11. [Part 5: Human Anthropology](#part-5-human-anthropology)  
+12. [Part 6: Sacrificial Terminology](#part-6-sacrificial-terminology)  
+13. [Part 7: Faith, Law, and Justification](#part-7-faith-law-and-justification)  
+14. [Specific Passages](#specific-passages)  
+- [Final Judgment Passages](#final-judgment-passages)  
+15. [Text-Critical Adoptions](#text-critical-adoptions)  
+16. [What This Translation Does Not Do](#what-this-translation-does-not-do)  
+17. [Complete Verse Catalog](#complete-verse-catalog)  
+18. [AAB vs ESV vs NIV Comparison](#aab-vs-esv-vs-niv-comparison)  
+- [Overall Assessment](#overall-assessment)  
+- [Join Us](#join-us)  
+19. [Scholarly Endorsements](#scholarly-endorsements)  
+- [How Endorsements Work](#how-endorsements-work)  
+- [How to Add Your Voice](#how-to-add-your-voice)
 
 ---
 
@@ -160,7 +160,7 @@ The ESV, NIV, NASB, CSB, NLT, and other major translations share common weakness
 
 **Theological tradition trumping linguistics.** Translations inherit categories from centuries of Christian interpretation and impose them on texts that predate those categories. Nephesh becomes "soul" (importing Greek dualism). Chattat becomes "sin offering" (importing penal substitution). Raqia becomes "expanse" (avoiding the solid dome the Hebrew describes). The source languages say what they say; translations should let them say it.
 
-**Internal inconsistency.** The same Hebrew or Greek word is translated differently across passages without clear justification. Sheol becomes "Sheol" here and "grave" there. Hades becomes "Hades" in Acts but "hell" in Luke. Abaddon is transliterated in Revelation but translated as "Destruction" in Job. These inconsistencies hide textual connections and confuse readers.
+**Internal inconsistency.** The same Hebrew or Greek word is translated differently across passages without clear justification. Sheol becomes "Sheol" here and "grave" there. Abaddon is transliterated in Revelation but translated as "Destruction" in Job. These inconsistencies hide textual connections and confuse readers.
 
 **The KJV shadow.** Many translation choices are inherited from the King James tradition without re-examination. Ironically, the KJV translators were often more literal than their modern successors. They kept "firmament" because that is what the Hebrew means. We speculate that modern translators likely change it out of a desire to be culturally sensitive, but this obscures the semantic range of the Hebrew and erases connections biblical authors make elsewhere (e.g., Ezek 1:22-26, where the prophet sees the *raqia* as a solid surface upon which Yahweh's throne rests; Job 37:18, which describes the skies as "hard as a cast metal mirror").
 
@@ -186,7 +186,7 @@ We are asking for similar engagement, not as endorsement of conclusions you may 
 
 We cannot improve without critical feedback. We cannot gain traction without credible voices willing to say, "This translation is doing something legitimate, even where I might make different choices." And we cannot serve the church if scholars who see our errors remain silent.
 
-The ESV took years and many revisions to reach its current form. We expect the same. Help us get there faster. See [How to Add Your Voice](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#how-to-add-your-voice).
+The ESV took years and many revisions to reach its current form. We expect the same. Help us get there faster. See [How to Add Your Voice](#how-to-add-your-voice).
 
 ## What We Changed and What We Didn't
 
@@ -218,6 +218,10 @@ The AAB makes selective foreignizing choices. We preserve unfamiliar terms where
 | Idioms | Smoothed where needed | Literal body-part idioms preserved | "His nostrils flared" works; "he burned in his nose" doesn't |
 | Emotional seat | "heart" for emotions | "guts," "kidneys," "bowels" where Hebrew has them | Hebrew places emotions in the intestines (מֵעִים) and kidneys (כִּלְיוֹת); English readers expect "heart" |
 | Measurements | Conventional handling | Cubits, ephahs, etc. with footnotes | Conversion aids comprehension without theological cost |
+
+### Headings, Chapters, and Verses
+
+Section headings, chapter divisions, and verse numbers are later reading aids, not part of the inspired text. The AAB adjusts headings where they cut across a literary unit; for example, from v0.30 "The Seventh Day" is a subheading under "The Creation," since Genesis 1:1–2:3 is one account. Chapter and verse numbers stay as they are, for ease of reference.
 
 ### The Principle
 
@@ -283,7 +287,7 @@ The Hebrew term רוּחַ (*ruach*) appears over 375 times in the Old Testament
 
 The key insight is that ruach, when applied to humans, refers to the **animating life-breath that comes from God and returns to God at death.** It is not a separable "spirit-part" that constitutes "the real you" and floats off to conscious existence when the body dies. Ecclesiastes 12:7 ("the breath returns to God who gave it") is often read as teaching that an immortal spirit departs to heaven at death. But the verse is teaching **dependence on God for life itself**, not conscious afterlife. When a person dies, they stop breathing. The breath that God gave returns to its source. This is poetic language for mortality, not a technical statement about the intermediate state.
 
-**Animals have ruach.** Ecclesiastes 3:19-21 states explicitly: "For what happens to the children of man and what happens to the beasts is the same; as one dies, so dies the other. **They all have the same ruach.** Man has no advantage over the beasts, for all is vanity. All go to one place. All are from the dust, and to dust all return. Who knows whether the ruach of man goes upward and the ruach of the beast goes down into the earth?" If ruach meant "immortal spirit that consciously survives death," we would have to say animals have immortal spirits too. Qoheleth actually *questions* whether there is any functional difference between human and animal ruach. This text is devastating to the Platonic framework.
+**Animals have ruach.** Ecclesiastes 3:19-21 states explicitly: "For what happens to the children of man and what happens to the beasts is the same; as one dies, so dies the other. **They all have the same ruach.** Man has no advantage over the animals, since everything is vapor. All go to one place. All are from the dust, and to dust all return. Who knows whether the ruach of man goes upward and the ruach of the beast goes down into the earth?" If ruach meant "immortal spirit that consciously survives death," we would have to say animals have immortal spirits too. Qoheleth actually *questions* whether there is any functional difference between human and animal ruach. This text is devastating to the Platonic framework.
 
 Note that ruach and nephesh overlap significantly and are **not** divisible parts of a human being. Both can refer to the whole person. Both can describe emotions and dispositions. The Hebrew conception is of a unified self, not a composite of separable components. Job 34:14-15 demonstrates this clearly: "If he should set his heart to it and gather to himself his *spirit* \[ruach\] and his *breath* \[neshamah\], all flesh would perish together, and man would return to dust." The parallelism shows ruach and neshamah functioning as near-synonyms for the animating life-breath, not as distinct metaphysical parts. Attempts to diagram "which part does what" miss the point entirely.
 
@@ -306,7 +310,7 @@ Several passages describe nephesh or ruach "departing" at death. These are often
 
 **Psalm 146:4**: "When his breath \[ruach\] departs, he returns to the earth; on that very day his plans perish." The word is *ʿeshtonot*, "plans," found only here, and the psalm sets it against trusting in princes (v. 3): a ruler's plans die with him. The verse is about what a man can accomplish. Scripture shows the dead waiting (Luke 16:22-23; Rev 6:9-11) until all rise to face judgment (John 5:28-29; Rev 20:12-13). From v0.28 the AAB restores the BSB's "plans" in place of "thoughts."
 
-**Isaiah 53:10-12** (the Suffering Servant): "when his life \[nephesh\] is made an offering for guilt... the anguish of his life \[nephesh\]... he poured out his life \[nephesh\] to death." Traditional: "his soul." But the Servant is not offering a separable soul-part; he is giving his whole self, his life, unto death. The translation "life" captures the totality of the Servant's self-giving.
+**Isaiah 53:10-12** (the Suffering Servant): "when His life \[nephesh\] is made a reparation offering... the anguish of his life \[nephesh\]... he poured out his life \[nephesh\] to death." Traditional: "his soul." But the Servant is not offering a separable soul-part; he is giving his whole self, his life, unto death. The translation "life" captures the totality of the Servant's self-giving.
 
 ### Summary: Hebrew vs. Greek Anthropology
 
@@ -408,7 +412,7 @@ Having established our hermeneutical framework, the following table summarizes t
 | :---- | :---- | :---- |
 | Divine name | the LORD | the LORD (unchanged) |
 | The Accuser (Job, Zech; Heb. hasatan) | Satan | the Accuser (NT Satanas: Satan) |
-| Underworld (OT) | grave, hell, pit (mixed) | Sheol (default); grave/pit acceptable; never "hell" |
+| Underworld (OT) | grave, hell, pit (mixed) | Sheol (all 64 verses); never "hell" |
 | Hades (NT) | hell | Hades (always) \[BSB v3 already correct\] |
 | Gehenna (NT) | hell | Gehenna (always) |
 | Tartarus (NT) | hell | Tartarus (never "hell") |
@@ -420,7 +424,7 @@ Having established our hermeneutical framework, the following table summarizes t
 | Sky dome | expanse, vault, dome | firmament |
 | Divine beings | judges, rulers, mighty ones | gods, spirits, divine beings |
 | Asham offering | guilt offering | reparation offering |
-| Atonement cover | mercy seat | throne seat |
+| Throne seat | mercy seat | throne seat |
 | Helel ben Shachar (Isa 14:12) | Lucifer | Shining One, son of Dawn |
 | Virgin (Isa 7:14) | young woman | virgin (with note) |
 | Anointed cherub (Ezek 28\) | human king only | divine being who fell |
@@ -446,7 +450,7 @@ Having established our hermeneutical framework, the following table summarizes t
 | Time of reform (Heb 9:10) | time of reform | time of setting all things right |
 | Falls short (Heb 12:15) | falls short | falls short |
 | Restrainer (2 Thess 2:6-7) | what is now restraining / the one who now restrains | what restrains now / he who now restrains |
-| Stele (Lev 26:30) | lifeless remains | stele |
+| Stelae (Lev 26:30) | lifeless remains | stelae (with footnote) |
 | Ba'al of wing (Prov 1:17) | any bird | any bird (with footnote) |
 | Isaiah 57 wordplay | (standard reading) | (standard reading with explanatory footnote) |
 
@@ -494,7 +498,7 @@ We rendered all occurrences of *raqia* as "firmament" (not "expanse," "vault," "
 
 The Hebrew תְּהוֹם (*tehom*) refers to the primordial waters, the cosmic deep that existed before creation and still churns beneath the ordered world. It appears in Genesis 1:2 ("darkness was over the face of the deep"), in the flood narrative where "the fountains of the great deep" (תְּהוֹם רַבָּה, *tehom rabbah*) burst forth (Gen 7:11; 8:2), and throughout poetic texts describing Yahweh's mastery over chaotic waters (Psa 33:7; 104:6; Prov 8:27-28).
 
-We rendered תְּהוֹם consistently as "the deep" to preserve the cosmological vocabulary. This is not merely "ocean" or "sea" but the primordial abyss that Yahweh subdued at creation and restrains by decree.
+We render תְּהוֹם as "the deep" (plural "the deeps") wherever it names these waters: Gen 1:2; 7:11; 8:2; 49:25; Deut 33:13; Job 28:14; 38:16, 30; Ps 33:7; 104:6; Prov 3:20; 8:24, 27-28; Ezek 31:4, 15; Amos 7:4; Hab 3:10. Genesis 49:25 and Deuteronomy 33:13 share the phrase *tehom rovetset tachat* and read alike, "the deep that lies beneath." Where the word describes the depths of the sea at the crossing, or the depths of the earth, "depths" stays (Exod 15:5, 8; Ps 71:20; 106:9; 107:26; Isa 63:13). This is not merely "ocean" or "sea" but the primordial abyss that Yahweh subdued at creation and restrains by decree.
 
 ### Host of Heaven (צְבָא הַשָּׁמַיִם / tseva hashamayim)
 
@@ -526,7 +530,7 @@ The theological point is not that Jacob saw a literal Babylonian structure, but 
 | :---- | :---- | :---- |
 | Gen 28:12 | ladder | stairway |
 
-**Footnote in translation (Gen 28:12):** "Heb. *sullam*, a hapax; related to *salal*, 'to heap up, cast up (a ramp).' The imagery evokes the stairway of a temple or ziggurat, which Jacob identifies as 'the house of God' (v. 17)."
+**Footnote in translation (Gen 28:12):** "Heb. sullam, found only here, from salal, 'to heap up,' a ramp or stairway like the stairs of a temple tower. Jacob names the place 'the house of God' (v. 17)."
 
 ## Part 2: Divine Beings and Council
 
@@ -562,7 +566,9 @@ Traditional translations often render קְדֹשִׁים (*qedoshim*) and ἅγ�
 
 The words simply mean "set-apart ones" or "holy ones." In divine council contexts (Psa 89:5, 7; Deut 33:2-3; Zech 14:5), these are heavenly beings. In other contexts, they refer to Israel as God's set-apart people or to NT believers.
 
-We rendered קְדֹשִׁים and ἅγιοι as "holy ones" throughout (89 occurrences), preserving the term's flexibility and avoiding post-biblical baggage.
+We rendered קְדֹשִׁים and ἅγιοι as "holy ones" throughout (82 verses), preserving the term's flexibility and avoiding post-biblical baggage.
+
+A different word, חָסִיד (*ḥasid*, "loyal one," from *ḥesed*), is rendered "godly ones" (Ps 30:4; 31:23; 37:28; 50:5; 52:9; 79:2; 85:8; 97:10; 116:15; 132:9, 16; 145:10; 148:14; 149:1, 5, 9; Prov 2:8; 2 Chr 6:41). The one exception is Psalm 16:10, "Your Holy One," kept because Acts 2:27 and 13:35 quote it of Christ; a note there gives the Hebrew.
 
 | Context | Traditional | Our Rendering |
 | :---- | :---- | :---- |
@@ -580,7 +586,7 @@ In Job 1-2 and Zechariah 3, Hebrew has the definite article: הַשָּׂטָן 
 | Zech 3:1-2 | "the Accuser" |
 | 1 Chron 21:1 | "Satan" (capitalized) |
 
-**Note on 1 Chronicles 21:1:** The Hebrew lacks the definite article, indicating the term functions as a proper name rather than a title. We rendered this as "Satan" (capitalized). A footnote in the translation reads: "Heb. *satan*, without the definite article, indicating a proper name rather than a title. Rendered 'Satan' here, as distinct from Job 1-2 and Zechariah 3 where the article is present."
+**Note on 1 Chronicles 21:1:** The Hebrew lacks the definite article, so the word may function as a proper name rather than a title. We rendered this as "Satan" (capitalized). The footnote (quoted in full below) notes that the form may be a proper name or may refer to an unspecified adversary, and leaves the question open.
 
 **Note on the Job and Zechariah footnote:** The BSB includes a footnote at Job 1:6 reading "that is, the Accuser or the Adversary; here and throughout Job." The AAB replaces this with a footnote that explains the grammatical basis: "Heb. *hasatan*, 'accuser' or 'adversary' (lexical range). The definite article indicates a title, not a proper name. Rendered 'the Accuser' here and throughout Job and Zechariah 3, where the article is consistently present."
 
@@ -596,18 +602,18 @@ We maintained distinctions between the various underworld and afterlife terms:
 
 | Term | Our Rendering | Notes |
 | :---- | :---- | :---- |
-| שְׁאוֹל (Sheol) | "Sheol" (default); "grave," "pit," "the depths" where appropriate | Never "hell." |
+| שְׁאוֹל (Sheol) | "Sheol" in all 64 verses | Never "hell." |
 | ᾅδης (Hades) | "Hades" (always) | BSB v3 already correct; never "hell." |
 | γέεννα (Gehenna) | "Gehenna" (always) | Primary note at Matt 5:22; the others point to it. |
 | ταρταρόω (Tartarus) | "Tartarus" | Prison for rebellious divine beings; never "hell." |
-| ἄβυσσος (Abyss) | "the Abyss" | BSB v3 mostly correct; Rev 9:1–2 still need "pit of" removed. |
+| ἄβυσσος (Abyss) | "the Abyss" | BSB v3 mostly correct; the AAB removes "pit of" at Rev 9:1–2. |
 | נָחַם in Sheol (Ezek 31:16; 32:31) | "filled with regret" | Never "comforted." |
 
 **Note on Gehenna:** Gehenna (γέεννα) is the Hebrew *ge hinnom*, the Valley of Hinnom on Jerusalem's edge (Josh 15:8), where children were burned to Molech (2 Kgs 23:10; Jer 7:31) and which Jeremiah renamed the Valley of Slaughter, a place of unburied corpses (Jer 7:32-33). Isaiah ends his book with the corpses of the rebels, whose worm never dies and whose fire is never quenched (Isa 66:24); those are dead bodies, not living people, and Jesus takes up the words for Gehenna (Mark 9:48). Gehenna is the place of final judgment and death, the second death (Rev 20:14; 21:8). It is not where the dead are now: they wait in Sheol/Hades (Luke 16:23; Rev 20:13), and Hades itself is thrown into the lake of fire at the judgment (Rev 20:14).
 
 **Our policy:** We render all occurrences of γέεννα as "Gehenna." In modern English "hell" suggests a present realm of torment, ruled by Satan, where the dead already are. None of Scripture's terms describes that. Sheol/Hades is the present waiting place; Gehenna and the lake of fire are the judgment still to come. No one is yet in the place modern English calls "hell": it is where Satan and those who follow him will be cast (Rev 20:10, 15). Satan's present power is darkness and death (Acts 26:18; Luke 22:53; Heb 2:14), exercised through temptation, which leads to sin, which leads to sharing his fate (John 8:44; Rom 6:23). Footnotes at John 1:5, Matthew 6:13, and Hebrews 2:14 carry this.
 
-**Abyss note:** The Abyss (ἄβυσσος) appears in Revelation 9:1–2, 11; 11:7; 17:8; 20:1–3. BSB v3 has adopted "Abyss" throughout but retains the redundant "pit of" at 9:1–2. It functions as a prison for hostile spiritual beings and connects to the Tartarus concept in 2 Peter 2:4.
+**Abyss note:** The Abyss (ἄβυσσος) appears in Revelation 9:1–2, 11; 11:7; 17:8; 20:1–3. BSB v3 has adopted "Abyss" throughout but keeps the redundant "pit of" at 9:1–2, which the AAB removes. It functions as a prison for hostile spiritual beings and connects to the Tartarus concept in 2 Peter 2:4.
 
 ### Rephaim (רְפָאִים / repha'im)
 
@@ -636,15 +642,18 @@ We capitalized "Death" when the context treats it as a personified power rather 
 | Job 18:13 | "the firstborn of Death" |
 | Job 28:22 | "Abaddon and Death say..." |
 | Psalm 49:14 | "Death shall be their shepherd" |
-| Psalm 89:48 | "deliver his soul from the power of Death" |
+| Psalm 89:48 | "What man can live and never see Death?" |
 | Hosea 13:14 | "O Death, where are your plagues?" |
+| Isaiah 25:8 | "He will swallow up Death forever" |
+| Isaiah 28:15, 18 | "a covenant with Death" |
+| Jeremiah 9:21 | "Death has climbed in through our windows" |
 | Habakkuk 2:5 | "his greed is as wide as Death" |
 | 1 Corinthians 15:26, 54-55 | "The last enemy... is Death"; "O Death, where is your victory?" |
 | Revelation 1:18 | "keys of Death and Hades" |
 | Revelation 6:8 | "its rider's name was Death, and Hades followed him" |
 | Revelation 20:13-14 | "Death and Hades gave up the dead... thrown into the lake of fire" |
 
-This capitalization visually reinforces that Death is a defeated power, not merely a natural process, and connects OT personification to Paul's resurrection theology and Revelation's final vision.
+The AAB capitalizes Death wherever the text personifies it, across the whole canon and not only in Romans; Paul develops what the prophets already show (Isa 25:8 in 1 Cor 15:54). This capitalization visually reinforces that Death is a defeated power, not merely a natural process, and connects OT personification to Paul's resurrection theology and Revelation's final vision.
 
 ## Part 4: Spiritual Beings and Idolatry
 
@@ -736,7 +745,7 @@ Traditional translations render אָשָׁם as "guilt offering," but the offeri
 
 Earlier drafts of the AAB rendered אָשָׁם as "restitution offering." We have followed Milgrom (and Rillera) in adopting "reparation offering" instead, for a precise reason: several אָשָׁם cases involve trespass against the LORD's holy things (Lev 5:14–16), where no property can simply be returned to a wronged human party; the assessed value is paid to the sanctuary. "Restitution" implies a wronged party receiving their property back. "Reparation" covers amends for the breach itself, whether the wronged party is human or divine. Restitution of property, where possible, is a separate payment that accompanies the offering; it is not what the offering itself is.
 
-We rendered all 34 occurrences of אָשָׁם as "reparation offering."
+We rendered אָשָׁם as "reparation offering" wherever it names the offering (34 verses). Where it names the debt itself, the text reads "reparation" or "liability" (Lev 5:6-7; see the v0.29 notes).
 
 ### Throne Seat (כַּפֹּרֶת / *kapporet*)
 
@@ -756,11 +765,11 @@ We rendered cultic כִּפֶּר as "effect purgation" throughout (~82 verb for
 
 ### The Day of Purification (יוֹם הַכִּפֻּרִים / *yom hakkippurim*)
 
-Following from the rendering of כִּפֶּר, the festival traditionally called the "Day of Atonement" is rendered the "Day of Purification" (Lev 16 heading; Lev 23:27–28; 25:9; Num 29:7; Acts 27:9). The Hebrew name is plural, "day of purgations," and Leviticus 16 states the day's function explicitly: the sanctuary is purged "of the impurities of the Israelites and their transgressions" (16:16), "because on this day purgation will be made for you to cleanse you, and you will be clean from all your sins before the LORD" (16:30). The day cleanses God's house; the people's cleansing is its stated outcome. Footnotes at every occurrence carry the traditional name so no reader is stranded.
+Following from the rendering of כִּפֶּר, the festival traditionally called the "Day of Atonement" is rendered the "Day of Purification" (Lev 16 heading; Lev 23:27–28; 25:9; Num 29:7; Acts 27:9). The Hebrew name is plural, "day of purgations," and Leviticus 16 states the day's function explicitly: the sanctuary is purged "of the impurities of the Israelites and their transgressions" (16:16), "because on this day purgation will be made for you to cleanse you, and you will be clean from all your sins before the LORD" (16:30). The day cleanses God's house; the people's cleansing is its stated outcome. Footnotes at every occurrence carry or point to the traditional name so no reader is stranded.
 
 We considered "Day of Decontamination," which captures the Milgrom framing more transparently for a modern reader, since *kipper* / *kuppuru* is exactly the removal of a contaminating agent from a place. We kept "Day of Purification" in the text on two grounds: it names the day by its result, as "purification offering" names the *chattat*, while the verb "effect purgation" renders the act of *kipper* itself (see Lev 1:4), and "decontamination" clashes in register with the surrounding sacrificial vocabulary. Instead the footnotes carry the modern gloss, and they name what is being decontaminated: the defilement of **mortality**. Every source of ritual impurity belongs to mortal life, at its beginning and its end: childbirth and the discharges tied to begetting (Lev 12; 15), skin disease that leaves a person "like a stillborn infant" (Num 12:12), and above all the corpse (Num 19:11), since death is where mortality ends. To approach the living God, who neither dies nor begets, Israel set these aside (Lev 11:44; 19:2), and Israel's sins defile the sanctuary by the same logic (Lev 16:16). The blood cleanses God's house, not the worshipper's body, which is washed with water (Lev 15; Num 19); and it does not cleanse the land polluted by bloodshed, sexual sin, and idolatry (Num 35:33; Lev 18:24-28). Mortality itself is undone only in the resurrection, when the mortal puts on immortality (1 Cor 15:53-54). The purgative is blood because "the life is in the blood" (Lev 17:11): life applied against the encroachment of death. The day is the annual decontamination of God's house from the death that mortal, sinful people deposit on it.
 
-The footnotes also state what the day **cannot** do, because the law marks its own ceiling. The day purges only ritual impurity and inadvertent sin, the matters the purification offering exists to handle (Num 15:27–28). It does not address deliberate, high-handed sin, which has no sacrifice at all (Num 15:30–31) and which the day's own statute answers by cutting off whoever will not humble himself (Lev 23:29). It does not cleanse the polluted land, which is purged either by justice (Num 35:33) or by the removal of the people, when the land at last keeps its sabbath rest (Lev 26:34–35; 2 Chr 36:21). And it does not lift the guilt of deliberate sin from the offender; for that the law looks beyond the cult, to repentance, restitution, and the LORD's own pardon (Num 5:6–7; 2 Sam 12:13).
+The footnotes also state what the day **cannot** do, because the law marks its own ceiling. The day purges the sanctuary of all the people's sins, their rebellious acts included (Lev 16:16, 21). It does not forgive the unrepentant, defiant sinner, who "despised the word of the LORD" and is cut off (Num 15:30–31); the day's own statute cuts off whoever will not humble himself (Lev 23:29). It does not cleanse the polluted land, which is purged either by justice (Num 35:33) or by the removal of the people, when the land at last keeps its sabbath rest (Lev 26:34–35; 2 Chr 36:21). And it does not lift the guilt of deliberate sin from the offender; for that the law looks beyond the cult, to repentance, restitution, and the LORD's own pardon (Num 5:6–7; 2 Sam 12:13).
 
 The same chapter preserves a distinction most translations flatten. Two goats: one is the purification offering whose blood purges the sanctuary and which carries no sin; the other, the goat for Azazel, receives Israel's sins by a two-handed transfer with confession (the only sin transfer in the Torah) and is precisely *not* sacrificed: it is not slaughtered, its blood is never offered, and it is driven out of the camp. Sin transfer and sacrifice are mutually exclusive operations in Leviticus 16, performed on two different goats. The dispatch of the Azazel goat belongs to a recognized ANE ritual genre of elimination rites (Hittite rituals of Ashella, Ambazzi, and Uhhamuwa; Eblaite goat-dispatch rites), a genre distinct from altar sacrifice, and Leviticus 16 preserves exactly that genre distinction.
 
@@ -772,7 +781,7 @@ Hebrew often lets a nation, tribe, or house speak and be addressed as one person
 
 Where Hebrew speaks of or to a people, tribe, or house as one person, the AAB keeps the singular. Where Hebrew mixes singular and plural within one speech, the AAB keeps the mix. Where English cannot carry the singular without confusion, the AAB keeps the plural and footnotes the Hebrew singular. The singular is kept as the Hebrew's own wording; where a leader speaks through messengers (Deut 2:26-28), the "I" may be the leader speaking for the people, and the rendering does not decide between the two.
 
-The gods of the nations have houses too. Hebrew uses one word, *bet*, for the house of the LORD and for the house of Baal, Dagon, or Rimmon; a god's temple was his house, where he dwelt as head of a household of servants and worshipers. From v0.18 the AAB renders *bet* with a god's name as "house" throughout, as it already did for the house of the LORD, so that the rival households stand side by side as the text sets them (Ezra 1:7; 1 Sam 5:2-4). A footnote at Judges 9:4 explains, and later passages point back to it. Where the Hebrew has *hekhal* ("palace, temple"), "temple" stays.
+The gods of the nations have houses too. Hebrew uses one word, *bet*, for the house of the LORD and for the house of Baal, Dagon, or Rimmon; a god's temple was his house, where he dwelt as head of a household of servants and worshipers. From v0.18 the AAB renders *bet* with a god's name as "house" throughout, as it does for the house of the LORD (v0.30 brought 2 Chr 33:7 and 34:8 into line), so that the rival households stand side by side as the text sets them (Ezra 1:7; 1 Sam 5:2-4). A footnote at Judges 9:4 explains, and later passages point back to it. Where the Hebrew has *hekhal* ("palace, temple"), "temple" stays.
 
 The same household logic appears in "son of the house" (ben bayit), a member of the household who is not the head's own offspring. Genesis 15:3-4 sets "a son of my house" against an heir from Abram's own body, and the AAB now keeps the phrase.
 
@@ -804,7 +813,7 @@ The "bulls of Bashan" therefore belong to the Rephaim and the cult of the venera
 
 ### Ascension Offering (עֹלָה / *olah*)
 
-Traditional translations render עֹלָה as "burnt offering." The Hebrew word means "that which ascends," from עָלָה (*alah*, "to go up"); it names the offering's ascent to God in smoke, not its burning. The evidence that "burnt offering" mistranslates the name is internal to the Hebrew Bible. Hebrew has a separate word for "wholly burnt," כָּלִיל (*kalil*, Deut 13:16; 33:10; Ps 51:19), and 1 Samuel 7:9 uses both together: עוֹלָה כָּלִיל, "a whole ascension offering." If עֹלָה meant "burnt offering," *kalil* would be redundant there. The two words carry two distinct ideas: עֹלָה names the direction, כָּלִיל the disposal. Judges 13:20 puns on the name: as the flame *went up* (עָלָה) from the altar, the angel of the LORD *ascended* (עָלָה) in the flame of the עֹלָה, a triple wordplay invisible in any translation that says "burnt offering."
+Traditional translations render עֹלָה as "burnt offering." The Hebrew word means "that which ascends," from עָלָה (*alah*, "to go up"); it names the offering's ascent to God in smoke, not its burning. The evidence that "burnt offering" mistranslates the name is internal to the Hebrew Bible. Hebrew has a separate word for "wholly burnt," כָּלִיל (*kalil*, Deut 13:16; 33:10; Ps 51:19), and 1 Samuel 7:9 uses both together: עוֹלָה כָּלִיל, "a whole ascension offering." If עֹלָה meant "burnt offering," *kalil* would be redundant there. The two words carry two distinct ideas: עֹלָה names the direction, כָּלִיל the disposal. Judges 13:19-20 puns on the name: Manoah offers the עֹלָה on the rock (v. 19), and as the flame *went up* (עָלָה) from the altar, the Angel of the LORD *ascended* (עָלָה) in the flame (v. 20; the עֹלָה is named again in v. 23), a wordplay invisible in any translation that says "burnt offering."
 
 The burning emphasis entered through the LXX's ὁλοκαύτωμα ("wholly burnt"), thence the Vulgate's *holocaustum* and Tyndale's "burnt offering." It is the Greek interpretation, not the Hebrew name. The comparative evidence sharpens the point: Ugaritic, the closest cognate cult, named its equivalent offering *šrp*, from the verb "to burn." Israel's neighbors named this rite by its burning; Israel named it by its ascent.
 
@@ -911,7 +920,7 @@ The "sons of Israel" reading has no documented attestation before the second cen
 
 **Our rendering:** "sons of God"
 
-**Footnote in translation (Deut 32:8):** "Heb. (DSS, 4QDeutj): *bene elohim*, 'sons of God.' The MT reads *bene yisrael*, 'sons of Israel,' an anachronism since Israel did not yet exist at Babel. The LXX renders 'angels of God,' an interpretive translation of the same underlying text the DSS preserves. The 'sons of Israel' reading has no documented attestation before the 2nd century AD; every known pre-2nd-century witness reads 'sons of God.' The 2nd-cent. Jewish Greek versions (Aquila, Symmachus, Theodotion) all follow the MT."
+**Footnote in translation (Deut 32:8):** "DSS; LXX according to the number of the angels of God; MT according to the number of the sons of Israel." The fuller argument above stays in the Brief.
 
 ### Genesis 46:27 and Exodus 1:5, Seventy or Seventy-Five
 
@@ -923,7 +932,7 @@ The shift from seventy-five to seventy in the MT is likely connected to the broa
 
 **Our rendering:** seventy-five at both verses.
 
-**Footnote in translation (Gen 46:27 and Exod 1:5):** "The LXX, DSS (Exod 1:5), and Acts 7:14 read seventy-five. The MT reads seventy. We follow the reading attested by the NT (Acts 7:14)."
+**Footnote in translation (Gen 46:27):** "The Greek (LXX), Acts 7:14, and the Dead Sea Scrolls at Exod 1:5 read seventy-five; the standard Hebrew text reads seventy, with 'two' above. The AAB follows the reading the New Testament attests (Acts 7:14) and keeps the Greek count of nine with it, so the numbers agree. See note on Exod 1:5." A second note at the start of the verse gives the Greek *psychai ennea*, "nine persons," and the Greek list at 46:20.
 
 ### Noah's Tent (Genesis 9:21-22)
 
@@ -973,6 +982,24 @@ This section clarifies the limits of the project.
 The AAB has not been revised against a dataset of literary structures. Its renderings therefore may not always preserve these structures accurately: a repeated Hebrew or Greek word may be rendered two ways and so lose the link the author built, a chiasm may be obscured by English word order, or a paragraph break may cut across a unit the author meant to hold together. A systematic review of literary structure is planned, and it will lead to revisions in future drafts.
 
 ## Complete Verse Catalog
+
+### Public Draft v0.31 (November 2026\)
+
+- Seed: "seed" where the verse carries the promise of the coming Christ. The promise to David: 2 Sam 7:12; 22:51; 1 Chr 17:11; Ps 18:50; 89:4, 29, 36; Jer 33:22, 26; John 7:42; Acts 13:23; Rom 1:3; 2 Tim 2:8. The promise to Abraham: Exod 32:13; 33:1; Deut 1:8; 4:37; 10:15; 11:9; 34:4; Josh 24:3; 2 Chr 20:7; Ps 105:6; Isa 41:8; Luke 1:55; John 8:33, 37; Acts 7:5-6; Rom 11:1; 2 Cor 11:22; Heb 2:16; Gen 24:60 ("your seed will possess the gate of those who hate him," as in 22:17). Elsewhere natural English stays (1 Kgs 2:33).
+- Revelation 2-3: "I know your works" throughout the letters (2:2, 5, 19, 22, 23; 3:1, 2, 8, 15), and 2:26 "keeps My works." Rev 14:12 "keep faith with Jesus," with a note on *pistis* as loyalty.
+- The deep: Ps 33:7; Prov 3:20; 8:24 "deeps"; Gen 49:25 and Deut 33:13 "the deep that lies beneath"; Job 28:14 "The deep says."
+- Death capitalized where personified: Isa 25:8; 28:15, 18; Jer 9:21. 2 Chr 33:7 and 34:8 "house."
+- John 9: v. 41 "you would have no sin ... your sin remains," with a note: a wrong done unknowingly must still be set right, one who truly could not have known is not counted guilty, and one who could have known and neglected it is without excuse; "have no sin" also at 15:22, 24 and "has the greater sin" at 19:11. Closer to the Greek at 9:6, 15, 16, 27, 31, 33, 39, with a *kyrie* note at 9:36.
+- Liability and bearing, remaining verses: Ps 32:5 "the iniquity of my sin" (*ʿāwōn* twice in the verse); the Isa 27:9 LXX note reads "lawlessness"; Job 21:19 "God lays up his iniquity for his children"; Ezek 14:10 "like the iniquity of the prophet"; the Jer 30:11 note adds that God's just discipline is how He saves Israel (Heb 12:10); Heb 10:2 "consciousness of sins," 10:22 "evil conscience."
+- Offerings: Num 19:9 "it is a purification offering"; 1 Kgs 18:34, 38 and Jer 19:5 "ascension offering(s)"; Ezek 6:13; 20:28 "soothing aroma."
+- Rulers: Col 2:15; Rom 8:38; 1 Cor 15:24; Eph 1:21 render *archē* "ruler(s)."
+- Leviticus 10: v. 6 "weep over the burning that the LORD has kindled"; v. 17 "He gave it to you to bear the iniquity of the congregation, to effect purgation for them," two purposes side by side as in the Hebrew, in place of "by effecting purgation"; a note at v. 2 on the fire that "ate" them; the v. 17 note says the priests eat the offering on the people's behalf, that no one ate an offering made for his own sin, and that Moses accepted Aaron's answer.
+- Repetitions the authors built: Gen 2:3; 17:14, 23-25; Exod 12:42 ("a night of watching for the LORD," twice); 23:7; Lev 14:48; Josh 2:17, 19, 20; Ps 39:5-6; 74:10; Isa 61:3; Ezek 1:26; 24:9; Nah 1:4, 9; 3:15; Job 21:19 "his iniquity" (*ʾawen*); Luke 1:74; 4:8 and Matt 4:10 "alone"; John 5:31-32; 8:13-14, 17, 26 "true"; 21:6, 11; Rom 7:21; 1 Tim 3:12; 2 Pet 3:10-12 "dissolved"; Rev 9:10; 21:23; 22:5. 2 Thess 2:6 "And you know what restrains now"; 2 Thess 1:9 "from the presence of the Lord and from the glory of His might," with a note on *apo*.
+- Notes the Brief already quoted are now in the text: Gen 28:12 (*sullam*), 1 Cor 8:5 and 2 Thess 2:4 ("called gods"), Rom 7:5 (*sarx*, with pointers at Rom 8:3 and Gal 5:16). New or completed notes at Ps 16:10 (*ḥasid*), Matt 16:18 (Hades, with a pointer at 11:23), 1 Chr 21:1, and 1 Sam 29:9.
+- Repetitions found through cross-reference pairs: Ps 27:4-5 "seek" and "hide" carried across the psalm's turn to vv. 8-9 (matching Ps 31:20), with a note at v. 8 ("Seek My face"); Jer 34:15, 17 "liberty" as in v. 8 (*dᵉrôr*, the Jubilee word of Lev 25:10); Ps 40:8 "I desire to do Your will," answering "You did not desire" in v. 6; Matt 21:32 "you did not change your minds later," echoing v. 29; 1 Sam 15:29 "regret," the word of vv. 11 and 35, with a note; Num 23:19 keeps "change His mind," with a note on the shared word.
+- Leviticus 26:30 "the stelae of your idols" (plural, as the Hebrew), with a note on the repeated *peger*.
+- Headings: "The Seventh Day" is now a subheading under "The Creation" (Gen 1:1-2:3 is one account).
+- Brief: statements on headings, the *tehom* rendering, Death across the canon, the Ps 16:10 exception, and what the Day of Purification does (it purges all the people's sins from the sanctuary, Lev 16:16, and does not forgive the defiant, Num 15:30-31). Corrections to the *ḥaṭṭāʾt* rationale, the *ḥasid* rows and "holy ones" count, the counts for *ʾasham*, firmament, Sheol, and seed, quotations that no longer matched the text, stale change-log rows, the ESV comparison (the ESV reads "Abaddon" throughout and "hell" only at Matt 16:18), and links in the table of contents.
 
 ### Public Draft v0.30 (November 2026\)
 
@@ -1224,7 +1251,6 @@ The following table lists every BSB to AAB textual change in canonical order.
 | Genesis 1:15 | expanse | firmament |
 | Genesis 1:17 | expanse | firmament |
 | Genesis 1:20 | expanse | firmament |
-| Genesis 46:27 | seventy | seventy-five (fn: The LXX, DSS (Exod 1:5), and Acts 7:14 read seventy-five. The MT reads seventy. We follow the reading attested by the NT (Acts 7:14).) |
 | Genesis 3:5 | you will be like God | you will be like gods (fn: Heb. כֵּאלֹהִים, ke'elohim, 'like elohim/divine beings.' The same word used for members of the assembly of heavenly beings. Genesis 3:22 confirms: "the man has become like one of us.") |
 | Genesis 3:22 | like one of Us | like one of us (fn: "One of us" reflects the assembly of heavenly beings who surround God's throne. The sons of God were present at creation and shouted for joy when God laid the foundations of the earth (Job 38:7). The serpent's promise in v. 5, that the man and woman would become "like gods" (ke'elohim), is confirmed here by God himself.) |
 | Genesis 6:4 | "in those days—and afterward as well—when the sons of God had relations with the daughters of men. And they bore them children who became the mighty men of old, men of renown" | "in those days, and also afterward, when the sons of God went in to the daughters of man, who bore children to them. These were the mighty men who were of old, the men of renown" (fn: The reading of "sons of God" as supernatural beings is the unbroken position of every documented interpreter through c. 221 AD. The Sethite interpretation appears first in Julius Africanus (c. 221 AD). Augustine popularized it in City of God (c. 413–426 AD). The DSS and Second Temple sources confirm the supernatural reading as that of the biblical authors themselves.) |
@@ -1330,7 +1356,7 @@ The following table lists every BSB to AAB textual change in canonical order.
 | Leviticus 19:21 | guilt offering | reparation offering |
 | Leviticus 19:22 | guilt offering | reparation offering |
 | Leviticus 23:19 | sin offering | purification offering |
-| Leviticus 26:30 | lifeless remains | stele |
+| Leviticus 26:30 | lifeless remains | stelae (fn: Heb. peger repeated; Ugaritic pgr, memorial stele) |
 | Numbers 6:11 | sin offering | purification offering |
 | Numbers 6:12 | guilt offering | reparation offering |
 | Numbers 6:14 | sin offering | purification offering |
@@ -1383,7 +1409,6 @@ The following table lists every BSB to AAB textual change in canonical order.
 | 1 Kings 2:9 | Sheol/grave | Sheol |
 | 2 Kings 12:16 | sin/guilt offering | purification/reparation offering |
 | 1 Chronicles 28:11 | mercy seat | throne seat |
-| 2 Chronicles 6:41 | godly ones | holy ones |
 | 2 Chronicles 29:21 | sin offering | purification offering |
 | 2 Chronicles 29:23 | sin offering | purification offering |
 | 2 Chronicles 29:24 | sin offering | purification offering |
@@ -1400,7 +1425,6 @@ The following table lists every BSB to AAB textual change in canonical order.
 | Job 2:2 | Satan | the Accuser |
 | Job 2:3 | Satan | the Accuser |
 | Job 2:4 | Satan | the Accuser |
-| Job 2:5 | Satan | the Accuser |
 | Job 2:6 | Satan | the Accuser |
 | Job 2:7 | Satan | the Accuser |
 | Job 7:9 | Sheol/grave | Sheol |
@@ -1420,35 +1444,35 @@ The following table lists every BSB to AAB textual change in canonical order.
 | Psalm 18:5 | Sheol/grave | Sheol |
 | Psalm 19:1 | skies | firmament |
 | Psalm 30:3 | Sheol/grave | Sheol |
-| Psalm 30:4 | saints | holy ones |
+| Psalm 30:4 | saints | godly ones |
 | Psalm 31:5 | I commit my spirit | I commit my life (fn: Heb. ruach; act of trust) |
 | Psalm 31:17 | Sheol/grave | Sheol |
-| Psalm 31:23 | saints | holy ones |
+| Psalm 31:23 | saints | godly ones |
 | Psalm 34:9 | saints | holy ones |
-| Psalm 37:28 | saints | holy ones |
+| Psalm 37:28 | saints | godly ones |
 | Psalm 40:6 | sin offering | purification offering |
 | Psalm 49:15 | Sheol/grave | Sheol |
 | Psalm 55:15 | Sheol/grave | Sheol |
-| Psalm 85:8 | saints | holy ones |
+| Psalm 85:8 | saints | godly ones |
 | Psalm 86:13 | Sheol/grave | Sheol |
 | Psalm 88:3 | Sheol/grave | Sheol |
 | Psalm 88:10 | the dead/shades | the Rephaim |
 | Psalm 89:48 | Sheol / death | Sheol / Death |
-| Psalm 97:10 | saints | holy ones |
+| Psalm 97:10 | saints | godly ones |
 | Psalm 110:3 | dew of your youth | dew of your youth (fn: The LXX reads "I have begotten you from the womb before the morning star," echoing Ps 2:7 and linking this psalm to the eternal generation of the Son. The MT reads "the dew of your youth," removing all begetting language. The LXX reading has no documented attestation as a later addition; the 2nd-cent. Jewish Greek versions (Aquila, Symmachus, Theodotion) all follow the MT. Hebrews quotes Psalm 110 repeatedly in the context of the Son's eternal priesthood and superiority over angels (Heb 1:5; 5:5; 7).) |
 | Psalm 116:3 | Sheol/grave | Sheol |
-| Psalm 116:15 | saints | holy ones |
-| Psalm 132:9 | saints | holy ones |
-| Psalm 132:16 | saints | holy ones |
+| Psalm 116:15 | saints | godly ones |
+| Psalm 132:9 | saints | godly ones |
+| Psalm 132:16 | saints | godly ones |
 | Psalm 139:8 | Sheol/grave | Sheol |
 | Psalm 141:7 | Sheol/grave | Sheol |
-| Psalm 145:10 | saints | holy ones |
+| Psalm 145:10 | saints | godly ones |
 | Psalm 146:4 | when his spirit departs... his plans perish | when his breath (fn: Heb. ruach) departs... his plans perish (fn: Heb. ʿeshtonotav) |
-| Psalm 148:14 | saints | holy ones |
+| Psalm 148:14 | saints | godly ones |
 | Psalm 150:1 | heavens | firmament |
 | Proverbs 1:12 | Sheol/grave | Sheol |
 | Proverbs 1:17 | any bird | any bird (fn: Heb. *ba'al kanaph*; "lord of wing") |
-| Proverbs 2:8 | saints | holy ones |
+| Proverbs 2:8 | saints | godly ones |
 | Proverbs 2:18 | the departed spirits (footnote removed) | the Rephaim |
 | Proverbs 5:5 | Sheol/grave | Sheol |
 | Proverbs 7:27 | Sheol/grave | Sheol |
@@ -1466,7 +1490,7 @@ The following table lists every BSB to AAB textual change in canonical order.
 | Isaiah 13:21 | ostriches / wild goats / howling creatures | Ostriches (fn: Heb. benot ya'anah; LXX σειρῆνες, 'sirens'; shared note) / goat demons (fn: Heb. שְׂעִירִים, se'irim; LXX δαιμόνια) / keening creatures (fn: Heb. אֹחִים, ohim) |
 | Isaiah 13:22 | hyenas / jackals | Howlers (fn: Heb. אִיִּים, iyyim; LXX ὀνοκένταυρος) / jackals (fn: Heb. tannim; main note) |
 | Isaiah 14:9 | the spirits of the dead | the Rephaim |
-| Isaiah 14:12 | Day Star/Lucifer | morning star, son of the dawn (fn: Heb. הֵילֵל בֶּן־שָׁחַר, helel ben shachar; Shachar attested as dawn deity in Ugaritic texts) |
+| Isaiah 14:12 | Day Star/Lucifer | O Shining One, son of Dawn (fn: Heb. helel ben shachar; Ugarit, about 1400-1200 BC; Zaphon; Rev 22:16) |
 | Isaiah 26:14 | the departed spirits | the Rephaim |
 | Isaiah 26:19 | her dead | the Rephaim |
 | Isaiah 34:13 | jackals / ostriches | jackals / ostriches (fns: Heb. tannim, benot ya'anah; see notes on 13:21-22) |
@@ -1510,10 +1534,10 @@ The following table lists every BSB to AAB textual change in canonical order.
 | Daniel 12:3 | heavens | Firmament (fn: Heb. raqia. See also Genesis 1:6-8) |
 | Zechariah 3:1 | Satan | the Accuser (fn: Heb. hasatan, "accuser" or "adversary" (lexical range). See Job 1:6; also in verse 2\) |
 | Zechariah 3:2 | Satan | the Accuser |
-| Matthew 23:33 | hell | hell (fn: Gk. *gehenna*) |
+| Matthew 23:33 | hell | Gehenna |
 | Matthew 27:52 | saints | holy ones |
 | Luke 8:55 | her spirit returned | her life (fn: Greek pneuma) returned |
-| Luke 22:31 | Satan | the Accuser (fn: "Satan" equally valid; the AAB keeps the link to the heavenly accuser of Job 1-2 and Zechariah 3) |
+| Luke 22:31 | Satan | Satan (fn: Gk. Satanas) |
 | Luke 23:46 | I commit my spirit | I commit my life (fn: Gk. *pneuma*; act of trust. Cites Psalm 31:5) |
 | John 15:3 | clean | pruned |
 | Acts 2:27 | my soul | me |
@@ -1522,14 +1546,14 @@ The following table lists every BSB to AAB textual change in canonical order.
 | Acts 9:41 | saints | holy ones |
 | Acts 26:10 | saints | holy ones |
 | Romans 1:7 | saints | holy ones |
-| Romans 3:25 | atoning sacrifice | atonement offering |
+| Romans 3:25 | atoning sacrifice | place of purgation (fn: Gk. hilasterion, the throne seat) |
 | Romans 5:12 | sin entered... death through sin... death was passed | Sin entered... Death through Sin... Death was passed |
-| Romans 5:13 | sin was in the world... sin is not taken | Sin was in the world... Sin is not taken |
+| Romans 5:13 | sin was in the world... sin is not taken | Sin was in the world... sin is not taken |
 | Romans 5:14 | death reigned | Death reigned |
 | Romans 5:17 | death reigned | Death reigned |
-| Romans 5:20 | sin increased | Sin increased |
-| Romans 5:21 | sin reigned in death | Sin reigned in Death |
-| Romans 6:1 | continue in sin | continue in Sin |
+| Romans 5:20 | sin increased | sin increased (capitalized v0.20 to v0.23) |
+| Romans 5:21 | sin reigned in death | Sin reigned in death |
+| Romans 6:1 | continue in sin | continue in sin (capitalized v0.20 to v0.23) |
 | Romans 6:2 | died to sin | died to Sin |
 | Romans 6:6 | our old self... body of sin... slaves to sin | our old man... body of Sin... slaves to Sin |
 | Romans 6:7 | freed from sin | justified from Sin |
@@ -1539,25 +1563,25 @@ The following table lists every BSB to AAB textual change in canonical order.
 | Romans 6:12 | let sin reign | let Sin reign |
 | Romans 6:13 | to sin as instruments | to Sin as instruments |
 | Romans 6:14 | sin shall not be | Sin shall not be |
-| Romans 6:16 | slaves to sin leading to death | slaves to Sin leading to Death |
+| Romans 6:16 | slaves to sin leading to death | slaves to Sin leading to death |
 | Romans 6:17 | slaves to sin | slaves to Sin |
 | Romans 6:18 | free from sin | free from Sin |
 | Romans 6:20 | slaves to sin | slaves to Sin |
 | Romans 6:22 | free from sin | free from Sin |
-| Romans 6:23 | wages of sin is death | wages of Sin is Death |
+| Romans 6:23 | wages of sin is death | wages of Sin is death |
 | Romans 7:2 | law of marriage | law of the husband |
-| Romans 7:7 | mindful of sin... Is the law sin | mindful of Sin... Is the law Sin |
+| Romans 7:7 | mindful of sin... Is the law sin | mindful of Sin... Is the law sin |
 | Romans 7:8 | sin, seizing... sin is dead | Sin, seizing... Sin is dead |
 | Romans 7:9 | sin sprang to life | Sin sprang to life |
 | Romans 7:11 | sin, seizing | Sin, seizing |
-| Romans 7:13 | sin might be exposed as sin... sin, it produced death | Sin might be exposed as Sin... Sin, it produced death |
+| Romans 7:13 | sin might be exposed as sin... sin, it produced death | Sin might be exposed as sin... Sin might become utterly sinful |
 | Romans 7:14 | slave to sin | slave to Sin |
-| Romans 7:17 | sin living in me | Sin living in me (lowercase again from v0.24) |
-| Romans 7:20 | sin living in me | Sin living in me (lowercase again from v0.24) |
-| Romans 7:23 | law of sin | law of Sin (lowercase again from v0.22) |
-| Romans 7:25 | law of sin | law of Sin (lowercase again from v0.22) |
-| Romans 8:2 | law of sin and death | law of Sin and Death (lowercase again from v0.22) |
-| Romans 8:3 | offering for sin... condemned sin | offering for Sin... condemned Sin (both lowercase again by v0.25) |
+| Romans 7:17 | sin living in me | sin living in me (capitalized v0.20 to v0.23) |
+| Romans 7:20 | sin living in me | sin living in me (capitalized v0.20 to v0.23) |
+| Romans 7:23 | law of sin | law of sin (capitalized v0.20 to v0.21) |
+| Romans 7:25 | law of sin | law of sin (capitalized v0.20 to v0.21) |
+| Romans 8:2 | law of sin and death | law of sin and death (capitalized v0.20 to v0.21) |
+| Romans 8:3 | offering for sin... condemned sin | offering for sin... condemned sin (capitalized v0.20 to v0.24; fn: sin as a power) |
 | Romans 8:27 | saints | holy ones |
 | Romans 12:13 | saints | holy ones |
 | Romans 15:25 | saints | holy ones |
@@ -1565,7 +1589,7 @@ The following table lists every BSB to AAB textual change in canonical order.
 | Romans 15:31 | saints | holy ones |
 | Romans 16:2 | saints | holy ones |
 | Romans 16:15 | saints | holy ones |
-| Romans 16:20 | Satan | the Accuser (fn: "Satan" equally valid; the AAB keeps the link to the heavenly accuser of Job 1-2 and Zechariah 3) |
+| Romans 16:20 | Satan | Satan (fn: Gk. Satanas) |
 | 1 Corinthians 6:1 | saints | holy ones |
 | 1 Corinthians 6:2 | saints | holy ones |
 | 1 Corinthians 8:5 | so-called gods | beings called gods |
@@ -1620,14 +1644,14 @@ The following table lists every BSB to AAB textual change in canonical order.
 | Hebrews 10:8 | sin offering | purification offering |
 | Hebrews 12:15 | falls short of | falls away from (reverted in v0.28) |
 | Hebrews 13:24 | saints | holy ones |
-| James 3:6 | hell | hell (fn: Gk. *gehenna*) |
+| James 3:6 | hell | Gehenna (fn: Gk. geenna; see note on Matt 5:22) |
 | Jude 3 | saints | holy ones |
 | Revelation 5:8 | saints | holy ones |
 | Revelation 8:3 | saints | holy ones |
 | Revelation 8:4 | saints | holy ones |
 | Revelation 9:1 | bottomless pit/abyss | the Abyss |
 | Revelation 9:2 | bottomless pit/abyss | the Abyss |
-| Revelation 12:9 | called the devil and Satan | called the devil and the Accuser (fn: "Satan" equally valid; the AAB keeps the link to the heavenly accuser of Job 1-2 and Zechariah 3) |
+| Revelation 12:9 | called the devil and Satan | called the devil and Satan (fn: Gk. Satanas) |
 | Revelation 11:18 | saints | holy ones |
 | Revelation 13:7 | saints | holy ones |
 | Revelation 13:10 | saints | holy ones |
@@ -1637,7 +1661,7 @@ The following table lists every BSB to AAB textual change in canonical order.
 | Revelation 18:20 | saints | holy ones |
 | Revelation 18:24 | saints | holy ones |
 | Revelation 19:8 | saints | holy ones |
-| Revelation 20:2 | the devil and Satan | the devil and the Accuser (fn: "Satan" equally valid; the AAB keeps the link to the heavenly accuser of Job 1-2 and Zechariah 3) |
+| Revelation 20:2 | the devil and Satan | the devil and Satan (fn: Gk. Satanas) |
 | Revelation 20:9 | saints | holy ones |
 | **Sacrificial System: Levitical Framing (v0.7)** |  |  |
 | All עֹלָה occurrences (281 verses, incl. Mark 12:33; Heb 10:6, 8) | burnt offering | ascension offering (fn at Gen 8:20: Heb. olah, 'that which ascends'; kalil datum; Judges 13:20 wordplay) |
@@ -1648,7 +1672,7 @@ The following table lists every BSB to AAB textual change in canonical order.
 | All כַּפֹּרֶת occurrences + Heb 9:5 (23 verses) | mercy seat (AAB v0.6: atonement cover) | throne seat (fn at Exod 25:17: enthroned between the cherubim) |
 | Day of Atonement (Lev 16 heading; Lev 23:27–28; 25:9; Num 29:7; Acts 27:9) | Day of Atonement | Day of Purification (fn at Lev 23:27: yom hakkippurim, 'day of purgations') |
 | Genesis 8:20–21 | (no footnotes) | (footnotes on olah and nichoach added) |
-| Exodus 30:15–16 | atonement money / to atone for your lives | ransom money / to effect purgation for your lives (fn: kofer, non-cultic ransom register) |
+| Exodus 30:15–16 | atonement money / to atone for your lives | ransom money / to make ransom for your lives (fn at 30:16: kipper in its ransom sense; it does not purge sin) |
 | Leviticus 16:21 | (no footnote) | (footnote: two-handed sin transfer; the Azazel goat is not sacrificed) |
 | Leviticus 16:30 | atonement will be made | purgation will be made (fn on the Day of Purification) |
 | Leviticus 17:11 | to make atonement for your souls... makes atonement for the soul | to effect purgation for your lives... effects purgation by means of the life (fn: life, not death, effects purgation) |
@@ -1895,6 +1919,68 @@ The following table lists every BSB to AAB textual change in canonical order.
 | Lamentations 5:7 | we bear their punishment | we carry the consequences of their iniquities |
 | Isaiah 53:6, 11, 12 | laid upon Him / bear their iniquities / bore the sin of many | caused … to fall on Him / carry the consequences of their iniquities / bore the consequences of the sin of many |
 | Leviticus 1:4; 4:20; 10:17; Numbers 15:25; Exodus 20:5; Numbers 14:33; Deuteronomy 5:9; Jeremiah 32:18; Ezekiel 4:4; 18:20; Isaiah 53:10; Hebrews 9:28; 1 Peter 2:24; Galatians 3:13 | (fn) | (fns added or revised: purgation, forgiveness, bearing iniquity, the generations) |
+| 2 Samuel 7:12; 22:51; 1 Chronicles 17:11; Psalm 18:50; 89:4, 29, 36; Jeremiah 33:22, 26; John 7:42; Acts 13:23; 2 Timothy 2:8 | descendant(s) / offspring / line / descended from | seed |
+| Exodus 32:13; 33:1; Deuteronomy 1:8; 4:37; 10:15; 11:9; 34:4; Joshua 24:3; 2 Chronicles 20:7; Psalm 105:6; Isaiah 41:8; Luke 1:55; John 8:33, 37; Acts 7:5, 6; Romans 11:1; 2 Corinthians 11:22; Hebrews 2:16 | descendant(s) / offspring | seed |
+| Genesis 24:60 | May your offspring possess the gates of their enemies | May your seed possess the gate of those who hate him |
+| Revelation 2:2, 5, 19, 22, 23; 3:1, 2, 8, 15 | deeds | works |
+| Revelation 2:26 | continues in My work | keeps My works |
+| Revelation 14:12 | the faith of Jesus | keep faith with Jesus (fn: Gk. ten pistin Iesou; loyalty under pressure) |
+| 2 Chronicles 33:7; 34:8 | temple | house |
+| Psalm 33:7; Proverbs 3:20; 8:24 | depths / watery depths | deeps |
+| Genesis 49:25; Deuteronomy 33:13 | the depths below / the deep waters that lie beneath | the deep that lies beneath |
+| Job 28:14 | The ocean depths say | The deep says |
+| Isaiah 25:8; 28:15, 18; Jeremiah 9:21 | death | Death |
+| Psalm 16:10 | (fn: Cited in Acts 13:35) | (fn: Heb. hasid, 'loyal one'; cited of Christ in Acts 2:27 and 13:35) |
+| 2 Thessalonians 1:9 | separated from the presence of the Lord and the glory of His might | from the presence of the Lord and from the glory of His might (fn: Gk. apo; Isa 2:10, 19, 21) |
+| Matthew 16:18; 11:23 | (no footnote) | (fn: Gk. hades, the realm of the dead, not Gehenna; Rev 1:18; pointer at 11:23) |
+| John 9:41; 15:22, 24 | you would not be guilty of sin / your guilt remains | you would have no sin / your sin remains (fn at 9:41: ignorance and guilt; pointer at 15:22) |
+| John 19:11 | is guilty of greater sin | has the greater sin |
+| John 9:6, 15, 16, 27, 31, 33, 39 | made some mud / listen / perform such signs / could do no such thing / so that the blind may see | made mud from the saliva, and anointed / hear / do such signs / could do nothing / so that those who do not see may see |
+| John 9:36 | (no footnote) | (fn: Gk. kyrie, rendered "Lord" in v. 38) |
+| Colossians 2:15; Romans 8:38; 1 Corinthians 15:24; Ephesians 1:21 | powers / principalities / dominion / rule | rulers / ruler |
+| Psalm 32:5 | the guilt of my sin | the iniquity of my sin |
+| Numbers 19:9 | this is for purification from sin | it is a purification offering |
+| 1 Kings 18:34, 38; Jeremiah 19:5 | offering / sacrifice / offerings | ascension offering(s) |
+| Ezekiel 6:13; 20:28 | fragrant incense | soothing aroma |
+| Genesis 2:3 | from all the work of creation that He had accomplished | from all His work that God had created and made |
+| Genesis 17:14, 23, 24, 25 | circumcised / was thirteen | circumcised in the flesh of the foreskin / was thirteen years old |
+| Exodus 12:42 | Because the LORD kept a vigil that night … to be a vigil to the LORD | It was a night of watching for the LORD … This same night is for the LORD, a night of watching |
+| Romans 1:3 | who was a descendant of David | who was born of the seed of David |
+| Exodus 23:7 | acquit the guilty | acquit the wicked |
+| Leviticus 14:48 | the mildew is gone | the mildew has been healed (fn: Heb. nirpa) |
+| Joshua 2:17, 19, 20 | not be bound by / innocent / released from | clear of / clear |
+| Psalm 39:5, 6 | each man at his best exists as but a breath / bustles in vain | every man, even standing firm, is but a vapor / bustles about for vapor |
+| Psalm 74:10 | taunt / revile | mock / spurn |
+| Isaiah 61:3 | a crown of beauty | a headdress (fn: Heb. peer tahat epher) |
+| Ezekiel 1:26 | on the throne high above was a figure like that of a man | on the likeness of the throne, high above, was a likeness with the appearance of a man |
+| Ezekiel 24:9 | Yes | Therefore |
+| Nahum 1:4, 9; 3:15 | wilts / Affliction / consume | withers / Distress / devour |
+| Luke 1:74 | from hostile hands | from the hand of our enemies |
+| Luke 4:8; Matthew 4:10 | serve Him only | serve Him alone |
+| John 5:31, 32; 8:13, 14, 17, 26 | valid / truthful | true |
+| John 21:6, 11 | haul / dragged | draw / drew |
+| Romans 7:21 | So this is the principle I have discovered | So I find this law |
+| 1 Timothy 3:12 | a good manager of his children and of his own household | managing his children and his own household well |
+| 2 Peter 3:10, 11, 12 | destroyed (fn: Or dissolved) | dissolved |
+| Revelation 9:10; 21:23; 22:5 | injure / illuminates / shine on | harm / gives it light / give them light |
+| 2 Thessalonians 2:6 | And now you know what now restrains | And you know what restrains now |
+| Genesis 28:12; 1 Corinthians 8:5; 2 Thessalonians 2:4; Romans 7:5 | (no footnote) | (fns: sullam; legomenoi theoi; panta legomenon theon; sarx, with pointers at Rom 8:3 and Gal 5:16) |
+| 1 Chronicles 21:1; 1 Samuel 29:9 | (fn) | (fn completed; fn added on malak elohim) |
+| Leviticus 26:43 | pay the penalty for | make amends for |
+| Psalm 32:5; Isaiah 27:9 | guilt | iniquity (LXX note at Isa 27:9: lawlessness) |
+| Hebrews 10:2, 22 | felt the guilt of their sins / a guilty conscience | had any consciousness of sins / an evil conscience (fn: Gk. syneidesis) |
+| Leviticus 10:6 | mourn on account of the fire that the LORD has ignited | weep over the burning that the LORD has kindled |
+| Leviticus 10:17 | it was given to you to take away the guilt of the congregation by making atonement for them | He gave it to you to bear the iniquity of the congregation, to effect purgation for them |
+| Leviticus 10:2, 17 | (fn) | (fns: the fire "ate" them, 9:24; the priests eat on the people's behalf, Exod 28:29; Moses accepts Aaron's answer, vv. 19-20) |
+| Psalm 27:4 | this is what I desire / and seek Him in His temple | this is what I will seek / and to inquire in His temple |
+| Psalm 27:5 | He will hide me in His shelter; He will conceal me under the cover of His tent | He will conceal me in His shelter; He will hide me in the secret place of His tent |
+| Psalm 27:8 | (no footnote) | (fn: Heb. 'Seek My face') |
+| Jeremiah 34:15, 17 | freedom | liberty (fn at 34:17: deror, Lev 25:10) |
+| Psalm 40:8 | I delight to do Your will | I desire to do Your will |
+| Matthew 21:32 | you did not repent and believe him | you did not change your minds later and believe him |
+| Numbers 23:19 | (no footnote) | (fn: Heb. niham, 'regret'; echoed in 1 Sam 15:29) |
+| 1 Samuel 15:29 | does not lie or change His mind … that He should change His mind | does not lie or regret … that He should regret (fn: niham, vv. 11, 35; Num 23:19) |
+| Genesis 2:1 (heading) | The Seventh Day (main heading) | The Seventh Day (subheading under The Creation) |
 | Nahum 1:3 | leave the guilty unpunished | clear the guilty (fn: see Exod 34:7) |
 | Jeremiah 30:11; 46:28 | will by no means leave you unpunished | will by no means clear you (fn) |
 | Ezekiel 14:10 | bear their punishment … the punishment of the inquirer | bear their iniquity … the iniquity of the inquirer (fn) |
@@ -1942,15 +2028,15 @@ Ezekiel 40:39, 42:13, 43:19, 43:21, 43:22, 43:25, 44:27, 44:29, 45:17, 45:19, 45
 
 Hebrews 10:6, 10:8
 
-**Rationale:** The Hebrew חַטָּאת derives from a root meaning "to purify/cleanse" in the piel stem. The blood is applied to sanctuary furniture, not the offerer. Required for ritual impurity (childbirth, skin disease) with no moral component. "Sin offering" imports post-biblical soteriology; "purification offering" reflects the Hebrew semantic range and ritual function per Milgrom's Anchor Bible Commentary.
+**Rationale:** The rendering rests on what the offering does, not on its etymology (see above). The blood of the חַטָּאת goes on the sanctuary's objects, the horns of the altar and the throne seat, never on the offerer (Lev 4:6-7, 25; 16:14-16). The offering is required for ritual impurity that carries no moral fault, such as childbirth and skin disease (Lev 12:6-8; 14:19). Its work is to purge God's house so He can keep living among His people (Lev 16:16). "Sin offering" names a transaction the ritual does not perform; "purification offering" names what it does.
 
 #### Reparation Offering (אָשָׁם / asham)
 
 **BSB rendering:** "guilt offering" → **AAB rendering:** "reparation offering"
 
-**35 verses:**
+**34 verses:**
 
-Leviticus 5:6, 5:15, 5:16, 5:18, 5:19, 6:6, 6:17, 7:1, 7:2, 7:5, 7:7, 7:37, 14:12, 14:13, 14:14, 14:17, 14:21, 14:24, 14:25, 14:28, 19:21, 19:22
+Leviticus 5:15, 5:16, 5:18, 5:19, 6:6, 6:17, 7:1, 7:2, 7:5, 7:7, 7:37, 14:12, 14:13, 14:14, 14:17, 14:21, 14:24, 14:25, 14:28, 19:21, 19:22
 
 Numbers 6:12, 18:9
 
@@ -1960,7 +2046,7 @@ Numbers 6:12, 18:9
 
 Ezra 10:19
 
-Proverbs 14:9
+Isaiah 53:10
 
 Ezekiel 40:39, 42:13, 44:29, 46:20
 
@@ -2008,15 +2094,11 @@ Third, *salach* appears exclusively with God as subject throughout the Hebrew Bi
 
 **BSB rendering:** "saints" → **AAB rendering:** "holy ones"
 
-**89 verses:**
+**82 verses** (the Old Testament verses where *qedoshim* already reads "holy ones" in the BSB, such as Ps 89:5, 7 and Zech 14:5, are counted but not listed):
 
-**Old Testament: "saints" or "godly ones" still in BSB (Psalm 16:3 already "holy ones"; the remaining OT passages below still need changing):**
+**Old Testament (*qedoshim*; BSB "saints"):**
 
-2 Chronicles 6:41 (BSB v3: "godly ones")
-
-Psalm 30:4, 31:23, 34:9, 37:28, 85:8, 97:10, 116:15, 132:9, 132:16, 145:10, 148:14
-
-Proverbs 2:8
+Psalm 16:3, 34:9
 
 Daniel 7:18, 7:21, 7:22, 7:25, 7:27, 8:24
 
@@ -2072,7 +2154,7 @@ Zechariah 3:1, 3:2 (twice in v.2)
 
 **BSB rendering:** "expanse" → **AAB rendering:** "firmament"
 
-**17 verses:**
+**15 verses:**
 
 Genesis 1:6, 1:7 (twice), 1:8, 1:14, 1:15, 1:17, 1:20
 
@@ -2088,7 +2170,7 @@ Daniel 12:3
 
 #### Sheol (שְׁאוֹל)
 
-**BSB rendering:** various ("Sheol," "grave," "pit") → **AAB rendering:** "Sheol" (default)
+**BSB rendering:** various ("Sheol," "grave," "pit") → **AAB rendering:** "Sheol" (all 64 verses)
 
 **Verses:**
 
@@ -2286,7 +2368,7 @@ This formula is the most quoted theological formula in the Hebrew Bible, appeari
 
 The Hebrew verb נֹשֵׂא (*nasa*) means to lift, carry, or bear a physical load. It is not a word for forgiveness. Its semantic range covers carrying objects (Isa 46:7), bearing burdens (Exod 18:22), and carrying guilt where one party takes up what belongs to another (Lev 16:22; Isa 53:4, 11-12). The standard Hebrew word for divine pardon is סָלַח (*salach*), which appears exclusively with God as subject and is precisely what an author would reach for if forgiveness were the intended meaning. The author did not reach for it here.
 
-The most important evidence is internal to Numbers 14 itself. In the verse immediately before Moses cites the formula, his explicit petition reads: "Pardon (*salach*) the iniquity of this people" (v.19). Moses uses the forgiveness word to name what he is asking for, then cites the formula which uses *nasa* instead. These are distinct acts in the same passage: *salach* is the outcome Moses requests; *nasa* is the character attribute grounding his confidence the request can be granted. The author had *salach* available and chose differently. Rendering both as "forgiving" collapses a distinction the text preserves with care.[^6]
+The most important evidence is internal to Numbers 14 itself. In the verse immediately after Moses cites the formula, his explicit petition reads: "Pardon (*salach*) the iniquity of this people" (v.19). Moses cites the formula, which uses *nasa*, and then uses the forgiveness word to name what he is asking for. These are distinct acts in the same passage: *salach* is the outcome Moses requests; *nasa* is the character attribute grounding his confidence the request can be granted. The author had *salach* available and chose differently. Rendering both as "forgiving" collapses a distinction the text preserves with care.[^6]
 
 The Leviticus 16 scapegoat passage uses *nasa* in its most concrete cultic form: the goat bears (*nasa*) all the iniquities of Israel into the wilderness. This is transference, not cancellation. The guilt does not cease to exist; it is carried out of the community's presence. Isaiah 53 deploys the same vocabulary at the height of prophetic theology: "he bore (*nasa*) the sin of many" (v.12). The Exodus 34 formula, the scapegoat ritual, and the Servant passage are structurally unified by this word. "Forgiving" severs these connections.
 
@@ -2350,9 +2432,9 @@ Following 4QDeutq and LXX.
 
 **BSB rendering:** "offspring" → **AAB rendering:** "seed"
 
-**1 verse (in this category):**
+**About 60 verses.** The Abrahamic promises: Gen 12:7; 13:15-16; 15:5, 13, 18; 17:7-10, 19; 21:12; 22:17-18; 24:7, 60; 26:3-4, 24; 28:4, 13-14; 32:12; 35:12; 48:4; Exod 32:13; 33:1; Deut 1:8; 4:37; 10:15; 11:9; 34:4; Josh 24:3; 2 Chr 20:7; Ps 105:6; Isa 41:8; Luke 1:55; John 8:33, 37; Acts 3:25; 7:5-6; Rom 4:13, 16, 18; 9:7-8; 11:1; 2 Cor 11:22; Heb 2:16; 11:18. The promise to David: 2 Sam 7:12; 22:51; 1 Chr 17:11; Ps 18:50; 89:4, 29, 36; Jer 33:22, 26; John 7:42; Acts 13:23; Rom 1:3; 2 Tim 2:8.
 
-Genesis 26:4
+The rule is not wooden. "Seed" stands where the verse carries the promise of the coming Christ or a link the author built; elsewhere "offspring" or "descendants" stays for readability (for example 1 Kgs 2:33, Solomon's words on Joab's bloodguilt).
 
 **Rationale:** The Hebrew זֶרַע (*zera*) means "seed" and carries significant theological weight in messianic promises. Rendering it as "offspring" loses the verbal and conceptual connection to Genesis 3:15 ("seed of the woman"), Galatians 3:16 (where Paul argues the singular "seed" points to Christ), and the entire seedline theology that runs from Genesis to Revelation. "Seed" preserves the intertextual links the biblical authors intended.
 
@@ -2376,11 +2458,13 @@ The direction of holiness contagion matters. The Hebrew יִקְדָּשׁ can b
 
 In the Azazel context, the goat is not making atonement in the substitutionary sense but rather carrying away impurity. "Expiation" (removal/cleansing) is more precise than "atonement" (covering/reconciliation) for this ritual function.
 
-#### Leviticus 26:30 (Stele)
+#### Leviticus 26:30 (Stelae)
 
-**BSB rendering:** "lifeless remains" → **AAB rendering:** "stele"
+**BSB rendering:** "lifeless remains" → **AAB rendering:** "stelae"
 
-The Hebrew גִּלּוּלִים refers to the standing stones or pillars associated with pagan worship. "Stele" preserves the concrete ANE referent rather than abstracting to "remains."
+The word in question is the second פִּגְרֵי (*pigrê*, "corpses of"), not גִּלּוּלִים (*gillulim*, "idols"): the Hebrew reads "your corpses on the corpses of your idols." Ugaritic *pgr* can name a memorial stele, which is the basis for "stele." The repeated word also makes a point: the idols are as dead as their worshipers.
+
+**Footnote (v0.30):** "Heb. peger repeated, 'your corpses on the corpses of your idols': the idols are as dead as their worshipers. In Ugaritic, a language of Israel's neighbors, pgr can mean a memorial stele."
 
 #### Proverbs 1:17 (Ba'al of Wing)
 
@@ -2388,7 +2472,7 @@ The Hebrew גִּלּוּלִים refers to the standing stones or pillars assoc
 
 Hebrew בַּעַל כָּנָף literally means "lord/master of wing." While "bird" captures the sense, a footnote alerts readers to the unusual construction. The term בַּעַל conveys mastery or lordship, suggesting perhaps a reference to mythological winged creatures (cf. the Anzu bird in Mesopotamian literature) rather than common fowl.
 
-**Footnote:** "Heb. *ba'al kanaph*, lit. 'lord of wing.' The unusual phrasing may evoke ANE mythological imagery."
+**Footnote:** "Heb. ba'al kanaph; 'lord of wing.'"
 
 #### Isaiah 57:5–13 (Death Cult Wordplay)
 
@@ -2468,11 +2552,11 @@ When translations render λεγόμενοι θεοί as "so-called gods," they:
 
 **The Translation:**
 
-The AAB renders 1 Corinthians 8:5: "For even if there are beings called gods, whether in heaven or on earth (as there are many gods and many lords)..."
+The AAB renders 1 Corinthians 8:5: "For even if there are beings called gods, whether in heaven or on earth (as there are many called gods and lords)..."
 
 The participial phrase "what are called gods" preserves λεγόμενοι without either dropping the word or importing skepticism. It leaves open exactly what Paul leaves open: that these beings bear the designation "gods" and are real, while remaining subordinate to the one God.
 
-**Footnote added (1 Cor 8:5):** "Gk. λεγόμενοι θεοί: 'what are called gods,' not 'so-called gods.' The skepticism implied by 'so-called' is not present in the Greek. Paul is subordinating these beings, not dismissing their existence. He makes their reality explicit in the same sentence ('as there are many gods and many lords') and elsewhere describes them as beings with whom believers must not have fellowship (1 Cor 10:20), as powers defeated by Christ at the cross (Col 2:15), and as rulers and authorities against whom the church still struggles (Eph 6:12). The biblical claim is not that these beings do not exist but that Yahweh alone is the uncreated God to whom all others owe allegiance (Ps 82:1, 6–8; Deut 32:8–9)."
+**Footnote added (1 Cor 8:5):** "Gk. legomenoi theoi, 'called gods.' Paul treats these beings as real and under God: believers must not share their table (10:20), Christ disarmed them at the cross (Col 2:15), and the LORD alone is God over them (Deut 32:8-9; Ps 82:1, 6-8)."
 
 **2 Thessalonians 2:4** presents the same issue. The man of lawlessness "opposes and exalts himself above everything called a god \[πάντα λεγόμενον θεόν\] or object of worship."
 
@@ -2480,7 +2564,7 @@ The participial phrase "what are called gods" preserves λεγόμενοι witho
 
 The Antichrist figure sets himself above real spiritual powers, not above entities that do not exist. A figure exalting himself above beings who do not exist is no figure at all. The force of the passage depends on those powers being real.
 
-**Footnote added (2 Thess 2:4):** "Gk. πάντα λεγόμενον θεόν: 'everything called a god,' same participial construction as 1 Corinthians 8:5. The man of lawlessness exalts himself above genuine spiritual powers, including the divine council members through whom nations are governed (Deut 32:8–9; Dan 10:13, 20–21). His claim to supremacy is blasphemous precisely because those powers are real. Compare Daniel 11:36–37."
+**Footnote added (2 Thess 2:4):** "Gk. panta legomenon theon, 'everything called a god,' the same wording as 1 Cor 8:5. He sets himself above the real powers through whom the nations are ruled (Deut 32:8-9; Dan 10:13, 20-21; compare Dan 11:36-37)."
 
 This correction matters because it allows readers to encounter Paul's actual theology rather than a sanitized version that removes the spiritual warfare dimension of the New Testament.
 
@@ -2496,7 +2580,7 @@ The grammatical shift from neuter (τὸ κατέχον, v.6) to masculine (ὁ 
 
 **NIV rendering:** "They will be punished with everlasting destruction and shut out from the presence of the Lord and from the glory of his might."
 
-**AAB rendering:** "They will pay the penalty of eternal destruction from the presence of the Lord and from the glory of his strength."
+**AAB rendering:** "They will suffer the penalty of eternal destruction, from the presence of the Lord and from the glory of His might."
 
 **The issue:** The Greek preposition ἀπό followed by a genitive of source means "from," not "away from." The ESV's "away from" and the NIV's "shut out from" are not translations of ἀπό; they are translations of a theological conclusion about the nature of hell. The preposition carries no spatial sense of exile on its own. That sense has been inserted.
 
@@ -2504,7 +2588,7 @@ The grammatical shift from neuter (τὸ κατέχον, v.6) to masculine (ὁ 
 
 **Why the traditional rendering matters:** The "away from" translation has functioned as a proof text for hell as a place of geographic exile from God. That doctrine may or may not be true, but it cannot be read off this verse without importing what the preposition does not say. The AAB renders what Paul wrote. The theological debate belongs in the commentary, not the translation.
 
-**Footnote added:** "Gk. ἀπό: 'from,' indicating source or origin. The traditional 'away from' is an interpretive expansion not required by the Greek. See Isaiah 2:10, 19, 21 for the probable background, where destruction proceeds from the Lord's presence rather than away from it."
+**Footnote added:** "Gk. apo, 'from,' marking where the destruction comes from: the Lord's own presence. Isaiah uses the same picture when the terror of the LORD and the splendor of His majesty drive the wicked into the rocks (Isa 2:10, 19, 21)."
 
 #### Hebrews 1:2 (A Son)
 
@@ -2662,15 +2746,15 @@ Greek *psychē* in Mark 8:35 is rendered "life" ("whoever loses his *life* for m
 
 #### Deuteronomy 6:5 (Footnote at the Shema)
 
-**Footnote added:** "Heb. *nephesh*. Often translated 'soul,' nephesh does not refer to an immaterial component separable from the body (a Greek concept foreign to Hebrew thought). Nephesh means the whole person: one's life, self, being, vitality, appetite. To love God with all your nephesh is to love Him with your whole life."
+**Footnote added:** "Heb. nephesh, often translated 'soul.' Nephesh means the whole person: one's life, self, being, vitality, appetite. To love God with all your nephesh is to love Him with your whole life."
 
 #### Matthew 10:28 (Footnote on Body/Soul)
 
-**Footnote added:** "Gk. *psychē*. Jesus contrasts what humans can do (kill the body) with what God alone can do (destroy both body and psychē in Gehenna). This does not teach Platonic dualism (an immortal soul trapped in a disposable body). Rather, it affirms God's ultimate authority over the whole person."
+**Footnote added:** "Gk. psychē. The word often means 'life' or 'self,' but here Jesus sets it against the body: people can kill the body, yet the person lives on (Luke 23:43; Rev 6:9). For that inner self the AAB keeps 'soul.' Only God can destroy both, the whole person, body and soul, in Gehenna (see note on Matt 5:22)."
 
 #### 1 Thessalonians 5:23 (Footnote on Spirit/Soul/Body)
 
-**Footnote added:** "This tripartite language ('spirit, soul, and body') expresses totality, like 'heart, soul, mind, and strength' in Deut. 6:5the Shema. Paul prays for the whole person to be sanctified, not three separable components."
+**Footnote added:** "This tripartite language ('spirit, soul, and body') expresses totality, like 'heart, soul, mind, and strength' in Deut. 6:5. Paul prays for the whole person to be sanctified, not three separable components."
 
 #### Ecclesiastes: הֶבֶל Rendered "Vapor" Throughout
 
@@ -2686,7 +2770,7 @@ The Hebrew שִׁדָּה וְשִׁדּוֹת (*shiddah wəshiddot*) is a hapax
 
 #### 1 Chronicles 21:1 (Satan Without the Article)
 
-**Footnote added:** "Heb. *śāṭān* without the definite article. In Job and Zechariah, *haśśāṭān* (with article) is rendered 'the Accuser' as a title describing a function. Here the anarthrous form may function as a proper name."
+**Footnote added:** "Heb. satan without the definite article. In Job and Zechariah, hasatan (with article) is rendered 'the Accuser' as a title describing a function. Here the anarthrous form may function as a proper name or refer to an unspecified adversary; the ambiguity is preserved."
 
 This is related to the Accuser/Satan distinction but placed here because the footnote clarifies a transitional case.
 
@@ -2710,7 +2794,7 @@ Modern translations render παλαιὸς ἄνθρωπος as "old self" and �
 | Rom 6:6 | "our old self was crucified" | "our old man was crucified" |
 | Eph 4:22 | "put off your old self" | "put off the old man" |
 | Eph 4:24 | "put on the new self" | "put on the new man" |
-| Col 3:9 | "you have put off the old self" | "you have put off the old man" |
+| Col 3:9 | "you have taken off the old self" | "you have taken off the old man" |
 | Col 3:10 | "have put on the new self" | "have put on the new man" |
 
 #### Romans 6:7: δικαιόω as "Justified"
@@ -2832,9 +2916,9 @@ Given these distinct senses, why not translate contextually (e.g., "family" in G
 
 **The Study Note**
 
-At key passages (Rom 7:5; 8:3-9; Gal 5:16-24), the AAB includes a study note:
+At Romans 7:5 the AAB includes a study note, with pointers to it at Romans 8:3 and Galatians 5:16:
 
-*Gk. sarx, "flesh." Paul uses this word with several distinct senses: (1) physical flesh/tissue, (2) family/kinship, (3) the domain of the fallen world under Satan's rule, and (4) human frailty/mortality. Here the context indicates sense \[X\]. The connection between senses is theologically significant: fallen humanity (flesh as mortality) belongs to the wrong household (flesh as family) until transferred to Christ's household through death and resurrection.*
+*Gk. sarx, 'flesh.' Paul uses it for the body, for family and descent (9:3), for human weakness, and for life under the rule of Sin. Here it is that last sense: the old life under Sin, which the believer leaves by dying with Christ (7:4, 6; 8:9).*
 
 This approach honors both the source language and the reader: we translate what Paul wrote while equipping readers to understand what he meant.
 
@@ -2845,11 +2929,11 @@ This approach honors both the source language and the reader: we translate what 
 | Category | Count |
 | :---- | :---- |
 | Purification offering (חַטָּאת) | 114 |
-| Holy ones (קְדֹשִׁים / ἅγιοι) | 89 |
-| Sheol (שְׁאוֹל) | 60+ |
+| Holy ones (קְדֹשִׁים / ἅγιοι) | 82 |
+| Sheol (שְׁאוֹל) | 64 |
 | Pauline terminology (old man, justified, Sin/Death) | 44 |
-| Restitution offering (אָשָׁם) | 34 |
-| Atonement cover (כַּפֹּרֶת) | 23 |
+| Reparation offering (אָשָׁם) | 34 |
+| Throne seat (כַּפֹּרֶת) | 23 |
 | Firmament (רָקִיעַ) | 15 |
 | The Accuser (הַשָּׂטָן) | 14 |
 | Death personified (pre-Pauline) | 4 |
@@ -2864,7 +2948,7 @@ This approach honors both the source language and the reader: we translate what 
 | Azazel (עֲזָאזֵל) | 4 |
 | Tartarus (ταρταρόω) | 1 |
 | Lilith (לִילִית) | 1 |
-| Messianic vocabulary (seed) | 1 |
+| Messianic vocabulary (seed) | about 60 |
 | Stairway (סֻלָּם) | 1 |
 | **Subtotal: Text Changes** | **see rows above** |
 
@@ -2897,9 +2981,9 @@ This is a public draft. We have done our best to get the terminology and decisio
 
 We will improve this translation based on feedback. Every correction, every refinement, every version will remain public domain. The goal is not to create "our" Bible but to create a Bible that faithfully represents what the original authors wrote, and to give it away.
 
-For more on why public domain matters and our call to scholars and teachers, see the introduction: [A Word to Readers: Translation Is Not Commentary](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#a-word-to-readers-translation-is-not-commentary).
+For more on why public domain matters and our call to scholars and teachers, see the introduction: [A Word to Readers: Translation Is Not Commentary](#a-word-to-readers-translation-is-not-commentary).
 
-**Status:** Awaiting feedback. See [How to Add Your Voice](https://docs.google.com/document/d/1nDnDNr5jyD2FIPS4AgbP8J4NDM-vPq-BhrAcn4Qlg1I/edit#how-to-add-your-voice).
+**Status:** Awaiting feedback. See [How to Add Your Voice](#how-to-add-your-voice).
 
 ## AAB vs ESV vs NIV Comparison
 
@@ -2915,7 +2999,7 @@ Most readers will not be familiar with the Berean Standard Bible (BSB) that serv
 | רָקִיעַ (raqia) | solid dome | firmament | expanse | vault | ESV/NIV avoid Hebrew meaning; NIV closer |
 | **Underworld Geography** |  |  |  |  |  |
 | שְׁאוֹל (Sheol) | realm of dead | Sheol | Sheol / grave | grave / realm of the dead | ESV more consistent than NIV |
-| ᾅδης (Hades) | Greek underworld | Hades | Hades / hell | Hades / hell | BSB v3 now correct; ESV/NIV still inconsistent |
+| ᾅδης (Hades) | Greek underworld | Hades | Hades (hell once, Matt 16:18) | Hades / hell | BSB v3 now correct; ESV has "the gates of hell" at Matt 16:18, with "Hades" in a footnote |
 | γέεννα (Gehenna) | place of judgment | Gehenna | hell | hell | AAB alone keeps the source term |
 | ταρταρόω (Tartarus) | divine prison | Tartarus | hell | hell | ESV/NIV lose specificity |
 | ἄβυσσος (Abyss) | chaotic deep | the Abyss | bottomless pit | Abyss | NIV matches AAB |
@@ -2937,7 +3021,7 @@ Most readers will not be familiar with the Berean Standard Bible (BSB) that serv
 | שְׁלָמִים (shelamim) | well-being, fellowship meal | well-being offering | peace offering | fellowship offering | AAB follows Milgrom/NRSV; NIV partially captures the meal |
 | רֵיחַ נִיחוֹחַ (reach nichoach) | soothing, restful aroma | soothing aroma | pleasing aroma | pleasing aroma | AAB alone preserves the Noah/nichoach wordplay (Gen 8:21) |
 | כִּפֶּר (kipper) | to purge, wipe clean | effect purgation | make atonement | make atonement | AAB follows Milgrom; Akkadian kuppuru, 'to wipe' |
-| יוֹם הַכִּפֻּרִים (yom hakkippurim) | day of purgations | Day of Purification | Day of Atonement | Day of Atonement | AAB alone; footnoted with traditional name at every occurrence |
+| יוֹם הַכִּפֻּרִים (yom hakkippurim) | day of purgations | Day of Purification | Day of Atonement | Day of Atonement | AAB alone; footnotes at every occurrence carry or point to the traditional name |
 | ἱλασμός (hilasmos, 1 Jn 2:2; 4:10) | purgation, cleansing | purification offering | propitiation | atoning sacrifice | AAB renders the LXX kipper register; ESV imports appeasement |
 | נֹשֵׂא (*nasa*, Exod 34:7) | bearing | bearing iniquity | forgiving | forgiving | AAB alone; all modern translations use "forgiving" |
 | פֹּקֵד (*paqad*, Exod 34:7) | sovereign attention | visits | visits | punishes | BSB v3 also correct; NIV/NLT alone use "punishes" |
@@ -2975,10 +3059,10 @@ One mark of a reliable translation is rendering the same source-language term co
 
 | Source Term | AAB | ESV | NIV |
 | :---- | :---- | :---- | :---- |
-| שְׁאוֹל (Sheol, 60+x) | Sheol (100%) | Sheol / grave / pit (mixed) | grave / realm of dead / death (rarely Sheol) |
-| ᾅדης (Hades, 10x) | Hades (100%) | Hades 6x / hell 4x | Hades 2x / hell 8x |
+| שְׁאוֹל (Sheol, 64x) | Sheol (100%) | Sheol / grave / pit (mixed) | grave / realm of dead / death (rarely Sheol) |
+| ᾅדης (Hades, 10x) | Hades (100%) | Hades 9x / hell 1x (Matt 16:18, fn Hades) | Hades 2x / hell 8x |
 | γέεννα (Gehenna, 12x) | Gehenna (100%) | hell (100%) | hell (100%) |
-| אֲבַדּוֹן (Abaddon, 7x) | Abaddon (100%) | Abaddon 2x / Destruction 5x | Abaddon 1x / various 6x |
+| אֲבַדּוֹן (Abaddon, 7x) | Abaddon (100%) | Abaddon (100%) | Abaddon 1x / various 6x |
 | נֶפֶשׁ (nephesh, 750+x) | varies by context | soul / life / person (inconsistent) | soul / life / you / throat (inconsistent) |
 | ψυχή (psychē, 100+x) | life (where dualism implied) | soul / life (inconsistent even within pericopes) | soul / life (inconsistent) |
 | חַטָּאת (chattat, 114x) | purification offering (100%) | sin offering (100%) | sin offering (100%) |
@@ -3008,8 +3092,8 @@ The low agreement rate is not because the AAB is idiosyncratic. It reflects the 
 
 | Area | Notes |
 | :---- | :---- |
-| Hades (all occurrences) | BSB v3 now renders Hades consistently; ESV/NIV still inconsistent |
-| Abaddon (all occurrences) | BSB v3 now renders Abaddon consistently; ESV/NIV still inconsistent |
+| Hades (all occurrences) | BSB v3 now renders Hades consistently; the ESV has "hell" once (Matt 16:18) |
+| Abaddon (all occurrences) | BSB v3 now renders Abaddon consistently, as the ESV does; the NIV does not |
 
 ### Where AAB and ESV Agree Against NIV
 
@@ -3049,7 +3133,7 @@ The low agreement rate is not because the AAB is idiosyncratic. It reflects the 
 
 ### Overall Assessment
 
-**The ESV** is well-crafted with elegant prose and broad acceptance. But it perpetuates translation choices from Tyndale (1530s) without revisiting whether they reflect the Hebrew and Greek. More troubling, it is internally inconsistent: Hades/hell, Abaddon/Destruction, ψυχή as "life" then "soul" in adjacent verses. A translation claiming to be "essentially literal" should not render the same term differently based on theological comfort.
+**The ESV** is well-crafted with elegant prose and broad acceptance. But it perpetuates translation choices from Tyndale (1530s) without revisiting whether they reflect the Hebrew and Greek. More troubling, it is internally inconsistent: ψυχή as "life" then "soul" in adjacent verses, and "the gates of hell" at Matthew 16:18 where every other occurrence of ᾅδης reads "Hades." A translation claiming to be "essentially literal" should not render the same term differently based on theological comfort.
 
 **The NIV** prioritizes readability and sometimes captures meaning better than the ESV (e.g., "vault" for רָקִיעַ is closer than "expanse"). But it frequently interprets rather than translates: "sons of Israel" in Deut 32:8 follows the inferior MT against DSS/LXX evidence; "angels" for בְּנֵי הָאֱלֹהִים in Job 1:6 is interpretation, not translation; "one new humanity" in Eph 2:15 imports modern categories into Paul's ἄνθρωπος.
 
