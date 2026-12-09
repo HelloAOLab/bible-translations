@@ -2,7 +2,7 @@
 
 ## Translation Brief
 
-**Status: Public Draft v0.31 | Awaiting Feedback**
+**Status: Public Draft v0.32 | Awaiting Feedback**
 
 [**Submit an Endorsement**](https://forms.gle/Ks6KiQ2mhezhXcXf9) · [**Submit a Critique**](https://forms.gle/ePNV2F7V6zMcz98MA)
 
@@ -59,6 +59,8 @@ This translation prioritizes readability while making targeted corrections where
 
 **Our Commitments:** We affirm the Chicago Statement on Biblical Inerrancy (1978) in full. We affirm *sola scriptura*: the Old and New Testaments (the 66-book Protestant canon[^1]) are the sole infallible authority for faith and practice.[^2] These are not peripheral convictions; they are the foundation on which this work stands.
 
+**Biblical Ethics:** We affirm that the moral teaching of Scripture binds every person. God made humanity male and female (Gen 1:27; Matt 19:4). There are two sexes, and each person is the man or woman God made. Marriage is the union of one man and one woman for life (Gen 2:24; Matt 19:5-6). Sexual relations belong within marriage, and homosexual practice is sin (Lev 18:22; Rom 1:26-27; 1 Cor 6:9-10). Every human life is sacred from conception, because every person bears the image of God (Gen 9:6; Ps 139:13). Paul applies the law of Leviticus 18 to the nations. He names this sin among the Gentiles, who did not have the law of Moses (Rom 1:26-27), and among the Corinthians before they came to Christ (1 Cor 6:9-11). The word he uses in 1 Cor 6:9 and 1 Tim 1:10, *arsenokoitai*, is built from the Greek of Lev 18:22 and 20:13. Leviticus itself says the nations were defiled and driven out for these practices (Lev 18:24-28). Any student of the Bible should know these things, and in our day they need to be stated. God offers the same grace to every sinner who turns to Christ. "And that is what some of you were. But you were washed, you were sanctified, you were justified, in the name of the Lord Jesus Christ and by the Spirit of our God" (1 Cor 6:11).
+
 **Audience:** General readers, ministry contexts, church use. People who want accuracy but don't want to feel like they're reading a different Bible. We preserved the familiar feel of modern translations while making surgical corrections where it matters most. The text keeps the reading level of the BSB, and the footnotes are written for an ordinary reader at about an eighth-grade level.
 
 **Textual Base:** Old Testament: the Masoretic Text as preserved in the Leningrad Codex, with departures listed under Text-Critical Adoptions. New Testament: the critical Greek text behind the BSB; footnotes give the Nestle (NE), Westcott-Hort (WH), Byzantine (BYZ), and Textus Receptus (TR) readings where they differ. The text follows English versification, and the AAB counts the books as 70 (note 1).
@@ -67,7 +69,7 @@ This translation prioritizes readability while making targeted corrections where
 
 **Interpretive Commitments:** The AAB keeps the main text close to the Hebrew and Greek, and it takes positions in its notes. These are the positions that shape it, each with the section that argues it:
 - The New Testament is the inspired interpreter of the Old, and Scripture does not contradict itself (Decision Procedure).
-- The Levitical offerings purge God's sanctuary so that He can dwell among His people, and Christ's death is read through that system rather than through later categories (Part 6). The notes give the traditional terms ("sin offering," "make atonement") and say why the AAB departs from them.
+- The Levitical offerings purge God's sanctuary so that He can dwell among His people, and Christ's death is read through that system rather than through later categories (Part 6). On how the rites work, the AAB follows Milgrom and Rillera. Part 6 lists where it parts from Milgrom ("Following Milgrom, With Limits"). The notes give the traditional terms ("sin offering," "make atonement") and say why the AAB departs from them.
 - A person's identity comes from the father's house, and justification is God's verdict that admits a person into His family (The Family as One; Part 7).
 - *Pistis Christou* is Christ's own faithfulness. Faith alone saves, and saving faith goes on to obey (Part 7; the note at Heb 6:4).
 - God rules among a council of heavenly beings; the sons of God of Genesis 6 are heavenly beings, and the gods of the nations rule under God (Part 2).
@@ -866,6 +868,11 @@ The New Testament applies the whole repertoire to Jesus, and the AAB's rendering
 
 Through all of it the New Testament's stated relation between Jesus's death and believers is participatory: baptized into his death (Rom 6:3–8), co-crucified (Gal 2:19–20), conformed to his death (Phil 3:10), sharing the cup (1 Cor 10:16). The translation restores the Levitical categories the NT authors were actually using and states its reading of them in the footnotes, which also give the traditional alternatives.
 
+**Following Milgrom, With Limits.** Jacob Milgrom's commentary on Leviticus is the standard work on the book. We think he was largely right about how the offerings work in Leviticus. The purification offering cleanses God's sanctuary, and the blood purges by means of the life (Lev 17:11). The animal is not punished in the offerer's place. On these points the AAB follows Milgrom and Rillera. We part from Milgrom in three places.
+- We receive Leviticus as the word God gave through Moses. We do not divide it into Priestly and Holiness sources as Milgrom did.
+- Milgrom taught that Lev 18:22 binds only Israel, and only in the land. Paul applies it to the nations. He names the sin among the Gentiles (Rom 1:26-27) and among the Corinthians before they came to Christ (1 Cor 6:9-11), using a word built from the Greek of Lev 18:22 and 20:13. Leviticus itself says the nations were defiled and driven out for these practices (Lev 18:24-28).
+- Some scholars, Milgrom among them, read *kipper* at Lev 17:11 as "ransom." The AAB notes the link to *kofer*, "ransom," where Scripture makes it (Exod 30:15-16). Where the text describes blood cleansing the sanctuary, the AAB keeps "purgation."
+
 **Key sources:** Jacob Milgrom, *Leviticus 1–16*, Anchor Bible (1991); Andrew Remington Rillera, *Lamb of the Free* (Cascade, 2024); Yitzhaq Feder, *Blood Expiation in Hittite and Biblical Ritual* (SBL, 2011); David P. Wright, *The Disposal of Impurity* (Scholars Press, 1987); David M. Moffitt, *Atonement and the Logic of Resurrection in the Epistle to the Hebrews* (Brill, 2011); Jonathan Klawans, *Impurity and Sin in Ancient Judaism* (Oxford, 2000); Michael S. Heiser, *The Unseen Realm* (Lexham, 2015), on the throne seat; J. David Schloen, *The House of the Father as Fact and Symbol* (Eisenbrauns, 2001); Peter Leithart and Everett Fox on the ascension offering.
 
 
@@ -997,6 +1004,11 @@ This section clarifies the limits of the project.
 The AAB has not been revised against a dataset of literary structures. Its renderings therefore may not always preserve these structures accurately: a repeated Hebrew or Greek word may be rendered two ways and so lose the link the author built, a chiasm may be obscured by English word order, or a paragraph break may cut across a unit the author meant to hold together. A systematic review of literary structure is planned, and it will lead to revisions in future drafts.
 
 ## Complete Verse Catalog
+
+### Public Draft v0.32 (December 2026\)
+
+- Brief: a Biblical Ethics statement in the Overview. It affirms that God made humanity male and female, that marriage is one man and one woman, that homosexual practice is sin, and that human life is sacred from conception. It shows from Paul that the law of Leviticus 18 binds the nations (Rom 1:26-27; 1 Cor 6:9-11), and it closes with the grace of 1 Cor 6:11. A new section in Part 6, "Following Milgrom, With Limits," says where the AAB follows Milgrom and Rillera and where it parts from Milgrom.
+- Lev 18:22: a new note that Paul applies the law to the nations, with his word *arsenokoitai* built from the Greek of this verse.
 
 ### Public Draft v0.31 (November 2026\)
 
@@ -1955,6 +1967,7 @@ The following table lists every BSB to AAB textual change in canonical order.
 | John 9:36 | (no footnote) | (fn: Gk. kyrie, rendered "Lord" in v. 38) |
 | Colossians 2:15; Romans 8:38; 1 Corinthians 15:24; Ephesians 1:21 | powers / principalities / dominion / rule | rulers / ruler |
 | Psalm 32:5 | the guilt of my sin | the iniquity of my sin |
+| Leviticus 18:22 | (no footnote) | (fn: Paul applies the law to the nations; arsenokoitai from the Greek of this verse) |
 | Numbers 19:9 | this is for purification from sin | it is a purification offering |
 | 1 Kings 18:34, 38; Jeremiah 19:5 | offering / sacrifice / offerings | ascension offering(s) |
 | Ezekiel 6:13; 20:28 | fragrant incense | soothing aroma |
