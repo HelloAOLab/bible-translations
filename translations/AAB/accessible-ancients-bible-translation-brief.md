@@ -2,7 +2,7 @@
 
 ## Translation Brief
 
-**Status: Public Draft v0.31 | Awaiting Feedback**
+**Status: Public Draft v0.32 | Awaiting Feedback**
 
 [**Submit an Endorsement**](https://forms.gle/Ks6KiQ2mhezhXcXf9) · [**Submit a Critique**](https://forms.gle/ePNV2F7V6zMcz98MA)
 
@@ -59,6 +59,8 @@ This translation prioritizes readability while making targeted corrections where
 
 **Our Commitments:** We affirm the Chicago Statement on Biblical Inerrancy (1978) in full. We affirm *sola scriptura*: the Old and New Testaments (the 66-book Protestant canon[^1]) are the sole infallible authority for faith and practice.[^2] These are not peripheral convictions; they are the foundation on which this work stands.
 
+**Biblical Ethics:** We affirm the moral teaching of Scripture as binding on every person. God made humanity male and female (Gen 1:27; Matt 19:4): there are two sexes, and each person is the man or woman God made. Marriage is the union of one man and one woman for life (Gen 2:24; Matt 19:5-6). Sexual relations belong within that marriage alone, and homosexual practice is sin (Lev 18:22; Rom 1:26-27; 1 Cor 6:9-10). Leviticus names the nations as defiled by these same practices (Lev 18:24-28), so its sexual laws were never for Israel alone. These things should be plain to any student of the Bible, but in our day they need to be stated, so we state them. Scripture offers the same grace to every sinner who turns to Christ: "And that is what some of you were. But you were washed, you were sanctified, you were justified, in the name of the Lord Jesus Christ and by the Spirit of our God" (1 Cor 6:11).
+
 **Audience:** General readers, ministry contexts, church use. People who want accuracy but don't want to feel like they're reading a different Bible. We preserved the familiar feel of modern translations while making surgical corrections where it matters most. The text keeps the reading level of the BSB, and the footnotes are written for an ordinary reader at about an eighth-grade level.
 
 **Textual Base:** Old Testament: the Masoretic Text as preserved in the Leningrad Codex, with departures listed under Text-Critical Adoptions. New Testament: the critical Greek text behind the BSB; footnotes give the Nestle (NE), Westcott-Hort (WH), Byzantine (BYZ), and Textus Receptus (TR) readings where they differ. The text follows English versification, and the AAB counts the books as 70 (note 1).
@@ -67,7 +69,7 @@ This translation prioritizes readability while making targeted corrections where
 
 **Interpretive Commitments:** The AAB keeps the main text close to the Hebrew and Greek, and it takes positions in its notes. These are the positions that shape it, each with the section that argues it:
 - The New Testament is the inspired interpreter of the Old, and Scripture does not contradict itself (Decision Procedure).
-- The Levitical offerings purge God's sanctuary so that He can dwell among His people, and Christ's death is read through that system rather than through later categories (Part 6). The notes give the traditional terms ("sin offering," "make atonement") and say why the AAB departs from them.
+- The Levitical offerings purge God's sanctuary so that He can dwell among His people, and Christ's death is read through that system rather than through later categories (Part 6). On how the rites work, the AAB follows Milgrom and Rillera; it does not follow Milgrom's source theory or his reading of Leviticus 18 (see "Following Milgrom, With Limits" in Part 6). The notes give the traditional terms ("sin offering," "make atonement") and say why the AAB departs from them.
 - A person's identity comes from the father's house, and justification is God's verdict that admits a person into His family (The Family as One; Part 7).
 - *Pistis Christou* is Christ's own faithfulness. Faith alone saves, and saving faith goes on to obey (Part 7; the note at Heb 6:4).
 - God rules among a council of heavenly beings; the sons of God of Genesis 6 are heavenly beings, and the gods of the nations rule under God (Part 2).
@@ -866,6 +868,11 @@ The New Testament applies the whole repertoire to Jesus, and the AAB's rendering
 
 Through all of it the New Testament's stated relation between Jesus's death and believers is participatory: baptized into his death (Rom 6:3–8), co-crucified (Gal 2:19–20), conformed to his death (Phil 3:10), sharing the cup (1 Cor 10:16). The translation restores the Levitical categories the NT authors were actually using and states its reading of them in the footnotes, which also give the traditional alternatives.
 
+**Following Milgrom, With Limits.** Jacob Milgrom's commentary on Leviticus is the standard work on the book, and on one question we think he was largely right: how the offerings do and do not work. The purification offering cleanses God's sanctuary, the blood purges by means of the life (Lev 17:11), and the system is not built on the punishment of a substitute. On that question the AAB follows Milgrom and Rillera. We do not accept everything Milgrom held:
+- We receive Leviticus as the word God gave through Moses, and we do not follow Milgrom's division of it into Priestly and Holiness sources.
+- Milgrom argued that the prohibition of Leviticus 18:22 binds only Israel, and only in the land. Leviticus itself says the nations were defiled by these practices and driven out for them (Lev 18:24-28), and Paul names the same sin among the nations (Rom 1:26-27; 1 Cor 6:9-11). The law binds every person (see Biblical Ethics in the Overview).
+- Where Milgrom or other scholars read *kipper* as "ransom," as some do at Lev 17:11, the AAB notes the link to *kofer* where Scripture makes it (Exod 30:15-16) and keeps "purgation" where the text describes the blood cleansing the sanctuary.
+
 **Key sources:** Jacob Milgrom, *Leviticus 1–16*, Anchor Bible (1991); Andrew Remington Rillera, *Lamb of the Free* (Cascade, 2024); Yitzhaq Feder, *Blood Expiation in Hittite and Biblical Ritual* (SBL, 2011); David P. Wright, *The Disposal of Impurity* (Scholars Press, 1987); David M. Moffitt, *Atonement and the Logic of Resurrection in the Epistle to the Hebrews* (Brill, 2011); Jonathan Klawans, *Impurity and Sin in Ancient Judaism* (Oxford, 2000); Michael S. Heiser, *The Unseen Realm* (Lexham, 2015), on the throne seat; J. David Schloen, *The House of the Father as Fact and Symbol* (Eisenbrauns, 2001); Peter Leithart and Everett Fox on the ascension offering.
 
 
@@ -997,6 +1004,10 @@ This section clarifies the limits of the project.
 The AAB has not been revised against a dataset of literary structures. Its renderings therefore may not always preserve these structures accurately: a repeated Hebrew or Greek word may be rendered two ways and so lose the link the author built, a chiasm may be obscured by English word order, or a paragraph break may cut across a unit the author meant to hold together. A systematic review of literary structure is planned, and it will lead to revisions in future drafts.
 
 ## Complete Verse Catalog
+
+### Public Draft v0.32 (December 2026\)
+
+- Brief: a Biblical Ethics statement in the Overview (male and female, marriage, sexual ethics, homosexual practice as sin, with Lev 18:24-28 showing the law was not for Israel alone, and the grace of 1 Cor 6:11). A new section in Part 6, "Following Milgrom, With Limits," says where the AAB follows Milgrom and Rillera (how the rites work) and where it does not (the source theory, his reading of Lev 18:22, and *kipper* as "ransom"). The Interpretive Commitments point to it.
 
 ### Public Draft v0.31 (November 2026\)
 
