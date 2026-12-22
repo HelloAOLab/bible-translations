@@ -28,7 +28,7 @@ The Accessible Ancients Bible (AAB), a public-domain translation derived from th
 |---|---|---|
 | kipper (verb) | effect purgation | make atonement |
 | chattat | purification offering | sin offering |
-| asham | reparation offering | guilt offering |
+| asham | reparation offering; "reparation" or "liability" for the debt itself (Lev 5:6-7; Num 5:7-8) | guilt offering |
 | olah | ascension offering | burnt offering |
 | shelamim | well-being offering | peace offering |
 | kapporet | throne seat (object) | mercy seat, atonement cover |
@@ -41,10 +41,10 @@ The Accessible Ancients Bible (AAB), a public-domain translation derived from th
 | chasid | godly ones | holy ones, saints |
 | bene elim / bene ha-elohim | sons of God | heavenly beings |
 | nephesh / psychē | life, self, person | soul (kept only where it means the inner self) |
-| sarx | flesh | sinful nature |
+| sarx | flesh where it names the old life under Sin (Rom 7-8; 1 Cor 3; Gal 5); natural English elsewhere ("illness," Gal 4:13) | sinful nature |
 | pistis Christou (genitive) | the faithfulness of Christ | faith in Christ |
 | raqia | firmament | expanse |
-| tehom | the deep / the deeps ("depths" only for the sea crossing and the depths of the earth) | depths, ocean depths |
+| tehom | the deep / the deeps ("depths" only for the sea at the crossing or in a storm and the depths of the earth; plain English at Deut 8:7; Ps 36:6; 78:15) | depths, ocean depths |
 | zera / sperma in the promises to Abraham and David | seed (not wooden: natural English where the verse is not the promise) | offspring, descendants |
 | archē (spiritual powers) | ruler(s) | principalities, dominion |
 | teraphim | household gods by context ("idols" at Ezek 21:21; Zech 10:2); main note Gen 31:19 | one word everywhere |
