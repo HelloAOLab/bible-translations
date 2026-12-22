@@ -448,7 +448,7 @@ Having established our hermeneutical framework, the following table summarizes t
 | Old man / new man (Paul) | old self / new self | old man / new man |
 | Justified from Sin (Rom 6:7) | freed from sin | justified from Sin |
 | Law of the husband (Rom 7:2) | law of marriage | law of the husband |
-| Sin/Death personified (Rom 5-8) | sin, death | Sin, Death (capitalized) |
+| Sin/Death personified (Rom 3:9; 5-7; 1 Cor 15) | sin, death | Sin, Death (capitalized) |
 | Seed (זֶרַע) | offspring | seed (preserving Christological connection) |
 | Accusation (Dan 6:24) | falsely accused | maliciously accused |
 | salach (Lev 4:20 etc.) | forgiven | forgiven (unchanged; footnote on covenantal scope) |
@@ -750,7 +750,7 @@ Traditional translations render חַטָּאת as "sin offering," but this misco
 
 **English "sin" cannot carry the Hebrew semantic range.** The Hebrew root *ḥāṭāʾ* (חטא, "to sin") carried a semantic range that included both moral failure and ritual contamination without moral component. An ancient Israelite held both uses simultaneously without confusion. English "sin" exclusively denotes moral failure. Translating חַטָּאת as "sin offering" does not render the Hebrew into English; it actively imports a category the Hebrew was not always invoking. A woman reading that she must bring a "sin offering" after childbirth either concludes that giving birth is morally defiling or that the text has gone wrong. The translation is the problem.
 
-These three lines converge in the underlying logic of the system. Impurity of any kind, moral or ritual, creates a condition incompatible with the presence of a holy God, and it must be purged. The usual purgative is blood, because blood carries life (Lev 17:11). A destitute offerer may bring flour (Lev 5:11-13). God then bears (*nasa* / נשׂא, "to carry, lift") the iniquity forward. Wrath is the consequence of that condition going unresolved, not the primary category the ritual addresses. The חַטָּאת restores fitness for life in God's household and sacred space.
+These three lines converge in the underlying logic of the system. Impurity of any kind, moral or ritual, creates a condition incompatible with the presence of a holy God, and it must be purged. The usual purgative is blood, because blood carries life (Lev 17:11). A destitute offerer may bring flour (Lev 5:11-13). God then forgives: He bears (*nasa* / נשׂא, "to carry, lift") the iniquity away. Wrath is the consequence of that condition going unresolved, not the primary category the ritual addresses. The חַטָּאת restores fitness for life in God's household and sacred space.
 
 **Milgrom's translation survives the challenge to his etymology.** Jacob Milgrom's Anchor Bible Commentary on Leviticus (1991–2001) argued that חַטָּאת derives from the Piel stem (*ḥiṭṭēʾ* / חטּא, "to purify, de-sin, decontaminate") rather than the Qal, and that "purification offering" follows from this derivation. Joseph Lam has since demonstrated that חַטָּאת follows a common Semitic *qaṭal(a)t* noun pattern and that the noun's dominant usage meaning "sin" renders the Piel derivation insufficient as a translation driver. Lam's critique stands. We do not rest our rendering on Milgrom's etymological case. We rest it on where the blood goes, who is required to bring the offering, and what English "sin" communicates to a reader who has never read Leviticus in Hebrew. Those arguments are independent of the etymology debate and sufficient without it.
 
