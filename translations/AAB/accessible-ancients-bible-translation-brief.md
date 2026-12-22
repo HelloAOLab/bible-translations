@@ -2,7 +2,7 @@
 
 ## Translation Brief
 
-**Status: Public Draft v0.32 | Awaiting Feedback**
+**Status: Public Draft v0.33 | Awaiting Feedback**
 
 [**Submit an Endorsement**](https://forms.gle/Ks6KiQ2mhezhXcXf9) · [**Submit a Critique**](https://forms.gle/ePNV2F7V6zMcz98MA)
 
@@ -553,7 +553,7 @@ The following section addresses how we rendered terms for spiritual beings other
 
 ### Elohim and Divine Council Language
 
-*Elohim* names beings of the spirit realm: God, a single divine being, the gods of the nations, the heavenly host, and the spirits of the dead (1 Sam 28:13). It can be singular or plural, and context decides which is meant. It is never used of an ordinary living human being. Where Moses is made "like God" to Pharaoh and to Aaron (Exod 4:16; 7:1), he stands in God's place toward them; he is not called a divine being. Psalm 82 addresses heavenly beings, not human judges: they are sentenced to die like mortals (82:7), a sentence carried out at the last judgment (Isa 24:21-22; Rev 20:10, 14), and Jesus argues from the psalm on that basis (John 10:34-36). Read through Hebrews 1:8-9, as the Decision Procedure directs, the one human called elohim is Jesus, who is both God and man (Ps 45:6). The AAB therefore never reduces *elohim* to "judges," "rulers," or "mighty ones."
+*Elohim* names beings of the spirit realm: God, a single divine being, the gods of the nations, the heavenly host, and the spirits of the dead (1 Sam 28:13). It can be singular or plural, and context decides which is meant. It is never used of an ordinary living human being. Where Moses is made "like God" to Pharaoh and to Aaron (Exod 4:16; 7:1), he stands in God's place toward them; he is not called a divine being. Psalm 82 addresses heavenly beings, not human judges: they are sentenced to die like mortals (82:7), a sentence carried out at the last judgment (Isa 24:21-22; Rev 20:10, 14), and Jesus argues from the psalm on that basis (John 10:34-36). Read through Hebrews 1:8-9, as the Decision Procedure directs, the one human called elohim is Jesus, who is both God and man (Ps 45:6). The AAB therefore never reduces *elohim* to "judges," "rulers," or "mighty ones." The related plural *elim* is "gods" at Exodus 15:11 and Psalm 58:1.
 
 **Angel (*mal'ak*, *angelos*).** Both words mean "messenger," one who is sent; they name a task, not a kind of being. Of about 213 uses of *mal'ak* in the Hebrew Bible, roughly half are human messengers (Gen 32:3; Num 20:14), including prophets and priests (Hag 1:13; Mal 2:7). Scripture's names for heavenly beings by nature and rank are others: *elohim*, sons of God, holy ones, the host of heaven, cherubim, seraphim. The Angel of the LORD stands apart from ordinary messengers: again and again He speaks as God Himself, and those who see Him say they have seen God (Gen 16:13; 22:11-16; 31:11-13; Exod 3:2-6; 23:21; Judg 6:22; 13:22), yet He is sent by the LORD (Exod 23:20) and distinct from Him (Zech 3:1-2). He is Jesus, the Son, before His incarnation (John 1:18; 8:56-58), the "Messenger of the covenant" (Mal 3:1); His appearances are Christophanies, visible appearances of the Son before He was born as a man. Where the text identifies the angel of the LORD with God, the AAB capitalizes "Angel" and His pronouns, as it does for God (Gen 16; 21:17; 22:11-18; 31:11-13; 32:24-30; 48:16; Exod 3:2; 14:19; 23:20-23; 32:34; Num 20:16; 22:22-35; Judg 2:1-4; 6:11-22; 13:3-21; Isa 63:9; Hos 12:4; Zech 1:11-12; 3:1-6; 12:8; Acts 7:30-38), in the destroying Angel (2 Sam 24:16-17; 1 Chr 21; 2 Kgs 19:35; 2 Chr 32:21; Isa 37:36) and the Destroyer of Egypt's firstborn (Exod 12:23; Heb 11:28), in Judges 5:23, and in Psalms 34:7 and 35:5-6. In 2 Kings 1:3, 15 the angel stays lowercase; the Hebrew does not make the angel's identity clear. So do "an angel" in Exodus 33:2, which God sends in place of going up among the people Himself (33:3), and "His angel" in Genesis 24:7, 40. The Destroyer of 1 Corinthians 10:10 is capitalized: Paul has just named Christ as the rock that went with Israel and the one they tested (10:4, 9). At 1 Kings 19 the angel who feeds Elijah stays lowercase, and the note at 19:9 identifies the personal "word of the LORD" who speaks to him as the Word of John 1. A created messenger, the interpreting angel of Zechariah, the idiom "like the angel of God" (2 Sam 14:17; 19:27), and the New Testament's "an angel of the Lord" stay lowercase. Gen 18:1, Josh 5:15 and Judg 13:18 carry notes tying further appearances to Genesis 16:7; Judg 13:18 notes that the Angel's name, "Wonderful," is the name of the child in Isa 9:6. The AAB explains this at Genesis 16:7. The word "angel" itself broadened by stages. Some psalms, and Job, already use "angels" as a class term in parallel with the heavenly host (Ps 103:20-21; 148:2; Job 4:18). In the Persian period, from the late 500s BC, Zechariah's interpreting angel (Zech 1:9) and Daniel's named and ranked beings (Dan 8:16; 10:13) make angels characters in their own right. By the Hellenistic period, about 250 to 100 BC, "angel" is the general term: the Greek Old Testament renders "sons of God" as "angels of God" (Job 1:6; 2:1; Deut 32:8) and *elohim* as "angels" (Ps 8:5; 97:7; 138:1), and 1 Enoch (oldest parts about 300 to 200 BC), Jubilees (about 150 BC), and the Dead Sea Scrolls use it as the ordinary word for the heavenly host. In the New Testament *angelos* usually means a heavenly being but can still mean a human messenger (Luke 7:24; 9:52; Jas 2:25; Mark 1:2). Later rabbinic Hebrew narrowed *mal'akh* to heavenly beings alone and used *shaliach*, from the same root "to send," for a human agent. Hebrews reads "angels" at 1:6 and 2:7 because it quotes the Greek Old Testament, which already carried the broadened sense; the AAB's Hebrew-based renderings at Ps 8:5 ("heavenly beings") and Ps 97:7 and 138:1 ("gods") give the older word behind it. The AAB renders *mal'ak* "messenger" where the sender is human and "angel" where the messenger is heavenly; in a non-Israelite's mouth it renders what the speaker means, as with Achish's "a messenger of the gods" (1 Sam 29:9), with a note on the word's history at Matthew 1:20; the "an angel of the Lord" there is a created messenger who speaks about God, not the Angel of the LORD who speaks as God.
 
@@ -636,7 +636,7 @@ The Hebrew word רְפָאִים (*repha'im*) appears in two distinct contexts: 
 
 These two uses are connected. In the biblical worldview, the mighty warrior-kings of old, the Rephaim, descended to Sheol at death and became its inhabitants. This echoes Ugaritic texts where *rpum* refers to deified royal ancestors summoned in funerary rituals. Isaiah 14:9 makes this connection explicit: "Sheol beneath is stirred up to meet you... it rouses the Rephaim to greet you, all who were leaders of the earth."
 
-Modern translations typically render *repha'im* in underworld contexts as "the dead," "the departed," or "the shades." These generic terms obscure the specific theological vocabulary and sever the connection to the giant lineage. More importantly, they flatten Isaiah 26:14, 19, which is a resurrection polemic. The prophet declares that the pagan Rephaim "will not rise" (v. 14), but Yahweh's dead "shall live; their bodies shall rise" (v. 19). The contrast depends on the reader recognizing *repha'im* as a specific category of underworld inhabitants, not a generic term for "dead people."
+Modern translations typically render *repha'im* in underworld contexts as "the dead," "the departed," or "the shades." These generic terms obscure the specific theological vocabulary and sever the connection to the giant lineage. More importantly, they flatten Isaiah 26:14, 19, which is a resurrection polemic. The prophet declares that the pagan Rephaim "will not rise" (v. 14), but Yahweh's dead "will live; their bodies will rise" (v. 19). Isaiah is speaking of rising to live with God's people. All the dead rise to face judgment, and the second death follows for the wicked (John 5:28-29; Rev 20:12-15). The contrast depends on the reader recognizing *repha'im* as a specific category of underworld inhabitants, not a generic term for "dead people."
 
 Preserving "Rephaim" in all eight poetic occurrences maintains the biblical vocabulary, preserves intertextual connections, and allows the resurrection polemic of Isaiah 26 to land with full force.
 
@@ -848,7 +848,7 @@ Traditional translations render the formula "pleasing aroma." The Hebrew נִי�
 
 The five offerings of Leviticus 1–7 are differentiated, not interchangeable (Rillera, *Lamb of the Free*, following Milgrom). The ascension offering entreats and attracts the divine presence and effects purgation for the offerer in the general sense of Lev 1:4; the grain offering renders tribute (no blood, no death; its existence alone falsifies any definition of sacrifice that requires a victim's death); the well-being offering constitutes fellowship in a shared meal; the purification and reparation offerings deal with particular sins and impurities. Which offering a New Testament text evokes determines what theological work the image can do.
 
-The system also states its own ceiling: sacrifice covers inadvertent sin and impurity, while the person who sins "with a high hand" (בְּיָד רָמָה, Num 15:30, footnoted) has no sacrifice; defiant covenant-breaking is answered by God Himself, and its remedy is the forgiveness and new heart that God alone provides (Jer 31:31–34; Ezek 36:25–27). This is the gap the new covenant's "forgiveness of sins" language fills; it is covenant-renewal language, not sacrificial-mechanism language.
+The system also states its own ceiling: sacrifice covers impurity, sins done unknowingly, and deliberate wrongs the offender confesses and repays (Lev 6:1-7), while the person who sins "with a high hand" (בְּיָד רָמָה, Num 15:30, footnoted) has no sacrifice; defiant covenant-breaking is answered by God Himself, and its remedy is the forgiveness and new heart that God alone provides (Jer 31:31–34; Ezek 36:25–27). This is the gap the new covenant's "forgiveness of sins" language fills; it is covenant-renewal language, not sacrificial-mechanism language.
 
 The comparative evidence is decisive on what the Levitical cult is not. The ANE possessed genuine ritual substitution: the Mesopotamian substitute king (*šar pūḫi*) absorbed the king's portended fate and was put to death; *namburbi* rituals transferred evil onto figurines and animals that were destroyed. That penalty-transfer machinery was available, named, and practiced in Israel's environment, and the altar cult of Leviticus conspicuously declines to build on it. Where Israel preserves the transfer-and-disposal genre at all, it is the non-sacrificial Azazel goat. The nearest functional analogue to the purification offering is the Hittite *zurki* blood rites (Feder), which run in the purgation direction: blood treats contaminated and consecrated things, not condemned persons.
 
@@ -974,14 +974,14 @@ We adopted these variants into the main text based on manuscript evidence:
 | Deut 32:43 | (shorter) | Include "Bow down to him, all you gods" | 4QDeutq, LXX |
 | Gen 46:27 | seventy | seventy-five | LXX, DSS, Acts 7:14 |
 | Exod 1:5 | seventy | seventy-five | LXX, DSS, Acts 7:14 |
-| 1 Sam 10:27–11:1 | (shorter) | Include Nahash backstory | 4QSama |
+| 1 Sam 10:27–11:1 | (shorter) | Include the paragraph on Nahash's cruelty | 4QSama; cf. Josephus, *Antiquities* 6.68-71 |
 | John 5:3b–4 | (omitted) | Include the waiting clause and the angel stirring the water | Diatessaron (2nd c.), Tertullian, Old Latin, Syriac; cf. Rev 16:5; 22:1-2 |
 
 We adopt text-critical variants only where the manuscript evidence is strong, the MT reading creates a demonstrable problem (anachronism, internal contradiction, or loss of a theologically significant framework; the last is a theological criterion, stated plainly because the AAB reads the canon as one consistent witness, see Decision Procedure), and at least one of the following conditions is met: the variant is attested in the DSS, the NT cites a form of the text that presupposes the variant, or the MT reading is otherwise unattested before the second century AD. For New Testament variants the same restraint applies, with one added consideration: where a passage is missing from the earliest Greek manuscripts but the tradition is attested in second- and third-century witnesses and the surrounding narrative depends on it, the AAB includes it and sets out the manuscript evidence in a footnote without arguing the case either way. John 5:3b-4 is the one such case.
 
 The discovery of the Dead Sea Scrolls in the late 1940s showed that the Greek text of Deuteronomy 32:8 and 32:43 had been translating a Hebrew text far older than anything then available. Before those scrolls were found, a reader could, perhaps, reasonably have supposed the Greek had embellished. We now have that Hebrew in hand, and the oldest sources available to us agree with what had been presumed to be the later Greek reading. Adopting these readings therefore does not mean trusting a Greek translation over the Hebrew, but adopting the reading of the oldest Hebrew texts we have access to.
 
-**Vowel pointing.** The Masoretic vowel marks were added to the consonantal text in the early medieval period. The AAB keeps them except where the consonants plainly allow another reading and the context and the rest of Scripture support it. Each such case is footnoted with the Masoretic reading: Genesis 9:21 ("her tent") and Exodus 11:1 ("as a bride").
+**Vowel pointing.** The Masoretic vowel marks were added to the consonantal text in the early medieval period. The AAB keeps them except where the consonants plainly allow another reading and the context and the rest of Scripture support it. Each such case is footnoted with the Masoretic reading: Genesis 9:21 ("her tent"), Exodus 11:1 ("as a bride"), and Psalm 58:1 ("O gods"). At Psalm 58:1 the letters are אלם, which spell *elim*, "gods," at Exodus 15:11. The vowel marks read *elem*, "silence." The psalm asks those it addresses whether they judge people uprightly, as Psalm 82 does, and closes with the God who judges the earth (58:11).
 
 ## What This Translation Does Not Do
 
@@ -1004,6 +1004,14 @@ This section clarifies the limits of the project.
 The AAB has not been revised against a dataset of literary structures. Its renderings therefore may not always preserve these structures accurately: a repeated Hebrew or Greek word may be rendered two ways and so lose the link the author built, a chiasm may be obscured by English word order, or a paragraph break may cut across a unit the author meant to hold together. A systematic review of literary structure is planned, and it will lead to revisions in future drafts.
 
 ## Complete Verse Catalog
+
+### Public Draft v0.33 (December 2026\)
+
+- Who rises: the notes at Isa 14:9, 26:14, and 26:19 now say what the rest of the AAB says. All the dead rise to face judgment, the second death follows for the wicked, and the LORD's people live forever (John 5:28-29; Rev 20:12-15). The Brief's two paragraphs on Isa 26 say the same.
+- 1 Sam 10:27: the paragraph on Nahash, listed under Text-Critical Adoptions, is now in the text. Until now it stood only in a footnote. A new note gives the evidence.
+- 1 Cor 8:5 "as indeed there are many gods and many lords," in place of "as there are many called gods and lords." The Greek has "called" only in the first half of the verse. The 8:4 note follows.
+- *Nasa*, "bear": the Brief now agrees with the notes. Said of God, bearing iniquity means that He forgives it. The offerings also cover deliberate wrongs that are confessed and repaid (Lev 6:1-7). Num 14:19 "just as You have borne it for them," the word of verse 18, with a note.
+- Ps 58:1 "O gods? Do you judge the sons of men uprightly?" in place of "O rulers? Do you judge uprightly, O sons of men?" The letters are those of "gods" (*elim*) in Exod 15:11, and the vowel-pointing rule now lists the verse.
 
 ### Public Draft v0.32 (December 2026\)
 
@@ -2024,6 +2032,12 @@ The following table lists every BSB to AAB textual change in canonical order.
 | Job 31:33; Isaiah 27:9; Jeremiah 2:22; 14:20; 16:17; 18:23; 50:20; Lamentations 2:14; 4:13; Ezekiel 21:23, 24; Hosea 9:9 | guilt | iniquity |
 | Genesis 42:21 | we are being punished | we are guilty (fn: Heb. ʾashemim) |
 | Exodus 20:7; Deuteronomy 5:11 | will not leave anyone unpunished | will not hold anyone guiltless (fn at Exod 20:7) |
+| Isaiah 14:9; 26:14; 26:19 | (AAB earlier notes: the wicked dead will not rise) | (fns: all rise to face judgment; the second death follows for the wicked; v0.33) |
+| 1 Samuel 10:27 | (Nahash paragraph in a footnote) | Now Nahash, king of the Ammonites, had viciously oppressed the people of Gad and Reuben ... settled in Jabesh-gilead (fn: 4QSama) |
+| 1 Corinthians 8:5 | (AAB earlier: as there are many called gods and lords) | as indeed there are many gods and many lords (8:4 note revised) |
+| Exodus 34:7; Numbers 14:18 | forgiving iniquity | bearing iniquity (changed in an earlier draft; row added in v0.33) |
+| Numbers 14:19 | just as You have forgiven them | just as You have borne it for them (fn: Heb. nasa, as in v. 18) |
+| Psalm 58:1 | O rulers? Do you judge uprightly, O sons of men? | O gods? Do you judge the sons of men uprightly? (fn: elim, as in Exod 15:11) |
 
 **Total: see category rows above \+ 3 footnote-only additions**
 
@@ -2113,11 +2127,11 @@ Numbers 15:25, 15:26, 15:28
 
 But "forgiven" in this context means something precise that the English word can obscure. Three things define what *salach* does and does not mean here.
 
-First, its scope is limited to unintentional sins (*shegagah*). Numbers 15:30-31 is explicit: the person who sins with a high hand, deliberately and defiantly, "blasphemes the LORD" and "shall be cut off." There is no sacrificial remedy for intentional rebellion. The Levitical system addresses inadvertent violations of covenant, not defiant ones.
+First, its scope. The offerings cover sins done unknowingly (*shegagah*, Lev 4:2), and they also cover deliberate wrongs, such as fraud, that the offender confesses and repays (Lev 6:1-7). Numbers 15:30-31 marks the limit. The person who sins with a high hand "blasphemes the LORD" and "shall be cut off." Open defiance has no offering.
 
-Second, its mechanism is covering and bearing, not discharge. The priest performs *kipper* (the covering or purging of the sacred space from contamination), and *salach* follows as the declared outcome. The *salach* declaration rests on *kipper* and *nasa*, not on the cancellation of the underlying debt. The difference between managing a problem under forbearance and resolving it is what the system's own calendar reveals: Yom Kippur is required annually precisely because the regular sacrificial sequence, and the *salach* declarations that conclude it, do not achieve permanent resolution.
+Second, its basis. The priest performs *kipper*, purging the sanctuary of the contamination the sin caused, and then God forgives. Forgiveness is God's own act. He releases the person from what he owes (Lev 4:20; 6:7), and He also forgives where no sacrifice is offered (Ps 32:5; 51:16-17). The Day of Purification comes every year because the people's sins defile the sanctuary again each year (Lev 16:16, 34). Hebrews reads that repetition as the sign that those sacrifices could not make the worshippers perfect (Heb 10:1-4).
 
-Third, *salach* appears exclusively with God as subject throughout the Hebrew Bible. It is never used of human forgiveness. This is the word the author of Exodus 34:6-7 did not use when describing God's bearing of iniquity as a character attribute, choosing *nasa* instead. The two words describe related but distinct acts: *nasa* is what God does in taking up the weight; *salach* is the covenant status that results. See the note on Exodus 34:6-7.
+Third, *salach* appears exclusively with God as subject throughout the Hebrew Bible. It is never used of human forgiveness. This is the word the author of Exodus 34:6-7 did not use when describing God's bearing of iniquity as a character attribute, choosing *nasa* instead. The two words describe related but distinct acts: *nasa* shows God lifting the iniquity and carrying it away; *salach* is the plain word for His pardon. See the note on Exodus 34:6-7.
 
 ### Holy Ones (קְדֹשִׁים / ἅγιοι)
 
@@ -2289,7 +2303,7 @@ Proverbs 2:18, 9:18, 21:16
 
 Isaiah 14:9, 26:14, 26:19
 
-**Rationale:** Isaiah 26:14, 19 is a resurrection polemic: the Rephaim "will not rise," but Yahweh's dead will. Preserving the term makes this contrast visible and maintains connection to the giant clans.
+**Rationale:** Isaiah 26:14, 19 is a resurrection polemic: the Rephaim "will not rise" to live with God's people, but Yahweh's dead will. All rise to face judgment (John 5:28-29; Rev 20:12-13). Preserving the term makes this contrast visible and maintains connection to the giant clans.
 
 #### Death Personified (מָוֶת / θάνατος)
 
@@ -2389,17 +2403,17 @@ Leviticus 16:8, 16:10 (twice), 16:26
 
 **BSB rendering (Num 14:18):** "forgiving iniquity and transgression... He punishes the children for the sin of the fathers to the third and fourth generation."
 
-**AAB rendering (Num 14:18):** "bearing iniquity and transgression... He visits the iniquity of the fathers upon the children to the third and fourth generation."
+**AAB rendering (Num 14:18):** "bearing iniquity and transgression... He will visit the iniquity of the fathers upon their children to the third and fourth generation."
 
 This formula is the most quoted theological formula in the Hebrew Bible, appearing in whole or part in Numbers 14:18, Psalms 86, 103, and 145, Joel 2:13, Jonah 4:2, Micah 7:18, Nahum 1:3, and Nehemiah 9:17. It is God's own self-disclosure at Sinai, spoken after the golden calf incident as his name is proclaimed. Every translation decision made here propagates through every downstream citation.
 
 **nasa: "bearing," not "forgiving"**
 
-The Hebrew verb נֹשֵׂא (*nasa*) means to lift, carry, or bear a physical load. It is not a word for forgiveness. Its semantic range covers carrying objects (Isa 46:7), bearing burdens (Exod 18:22), and carrying guilt where one party takes up what belongs to another (Lev 16:22; Isa 53:4, 11-12). The standard Hebrew word for divine pardon is סָלַח (*salach*), which appears exclusively with God as subject and is precisely what an author would reach for if forgiveness were the intended meaning. The author did not reach for it here.
+The Hebrew verb נֹשֵׂא (*nasa*) means to lift, carry, or bear a load. It covers carrying objects (Isa 46:7), bearing burdens (Exod 18:22), and carrying the iniquity of others (Lev 16:22; Isa 53:12). Said of God, with iniquity as its object, it means that He forgives: He lifts the wrong away. Where a person asks for pardon or gives thanks for it, the AAB renders the word "forgive" (Gen 50:17; Exod 10:17; Ps 32:1, 5). In the formula of God's Name it keeps the picture, "bearing iniquity," and a note gives the sense. The plain Hebrew word for divine pardon is סָלַח (*salach*), which appears only with God as subject. The formula uses *nasa*, so the reader should be able to see it.
 
-The most important evidence is internal to Numbers 14 itself. In the verse immediately after Moses cites the formula, his explicit petition reads: "Pardon (*salach*) the iniquity of this people" (v.19). Moses cites the formula, which uses *nasa*, and then uses the forgiveness word to name what he is asking for. These are distinct acts in the same passage: *salach* is the outcome Moses requests; *nasa* is the character attribute grounding his confidence the request can be granted. The author had *salach* available and chose differently. Rendering both as "forgiving" collapses a distinction the text preserves with care.[^6]
+Numbers 14 sets the two words side by side. Moses cites the formula, which uses *nasa* (v. 18). He asks God to "pardon" (*salach*) the iniquity of the people, and he gives his ground with *nasa* again: "just as You have borne it for them ever since they left Egypt" (v. 19). God answers with *salach*: "I have pardoned them as you requested" (v. 20). Moses asks for pardon because God has borne this people's iniquity all along. Rendering both words "forgive" hides the link between verse 18 and verse 19.[^6]
 
-The Leviticus 16 scapegoat passage uses *nasa* in its most concrete cultic form: the goat bears (*nasa*) all the iniquities of Israel into the wilderness. This is transference, not cancellation. The guilt does not cease to exist; it is carried out of the community's presence. Isaiah 53 deploys the same vocabulary at the height of prophetic theology: "he bore (*nasa*) the sin of many" (v.12). The Exodus 34 formula, the scapegoat ritual, and the Servant passage are structurally unified by this word. "Forgiving" severs these connections.
+The Leviticus 16 scapegoat passage uses *nasa* in its most concrete cultic form: the goat bears (*nasa*) all the iniquities of Israel into the wilderness. This is transference, not cancellation. The guilt does not cease to exist; it is carried out of the community's presence. Isaiah 53 deploys the same vocabulary at the height of prophetic theology: "He bore (*nasa*) the consequences of the sin of many" (v. 12). The Exodus 34 formula, the scapegoat ritual, and the Servant passage are structurally unified by this word. "Forgiving" severs these connections.
 
 The rendering of *nasa* as "bearing" is the AAB's most significant departure from major modern translations, all of which render this word "forgiving" in this context. The case for "bearing" rests on the Hebrew alone.
 
@@ -2417,13 +2431,13 @@ The Numbers 14 narrative confirms the reading directly. The rebellious generatio
 
 The BSB renders עָוֺן (*avon*) correctly as "iniquity" in the first clause and then as "sin" in the second clause of the same verse. These are the same word. The three sin terms (*avon*, *pesha*, *chatta'ah*) are distinct and used with precision throughout the Hebrew Bible. Rendering the same word two different ways within the same liturgical formula is an internal inconsistency the AAB corrects by using "iniquity" in both clauses.
 
-The distinction matters because bearing and forgiveness are not synonymous acts in the Levitical system. The mechanism words of that system are *nasa* and *kipper*, bearing and covering. The declared covenant outcome of the sacrificial sequence is *salach* (Lev 4:20, 4:26, 4:31, 5:10, and throughout), but the mechanism producing that declaration is not discharge of the underlying debt. It is the management of the covenant relationship through covering and bearing under God's sovereign forbearance.
+Three words need to be kept apart. *Kipper* is what the priest does: he purges the sanctuary. *Salach* is what God does for the person: He pardons (Lev 4:20, 4:26, 4:31, 5:10, and throughout). *Nasa* shows how He does it: He lifts the iniquity and carries it away (Mic 7:18-19).
 
-The system's own structure reveals this limit. Yom Kippur is required annually. If the *salach* declarations of the regular sacrificial sequence achieved permanent resolution, annual repetition would be unnecessary. The Levitical calendar is the Hebrew system's own confession that it is managing a problem rather than resolving it.
+The calendar shows what the system was waiting for. The Day of Purification came every year, and Hebrews calls those sacrifices "an annual reminder of sins" (Heb 10:3).
 
-The prophets confirm what the calendar implies. Jeremiah 31:34 presents the forgiveness of iniquity and the non-remembrance of sin as the distinctive feature of the new covenant: "I will forgive their iniquity and remember their sin no more." If the Mosaic system had been achieving this, there would be nothing new to announce. Isaiah 43:25 and 44:22 declare forgiveness from God's own initiative and character rather than as a description of what the sacrificial mechanism accomplishes. The promise of forgiveness is unambiguous throughout the Old Testament; what the canon does not yet disclose is the ground on which that promise can be permanently kept.
+The prophets promise more. The forgiveness God gave under Moses was real (Lev 4:20). Jeremiah 31:34 promises a new covenant in which it is complete: "I will forgive their iniquities and will remember their sins no more." Hebrews draws the conclusion: "where these have been forgiven, an offering for sin is no longer needed" (Heb 10:18). Isaiah 43:25 and 44:22 rest forgiveness on God's own initiative and character.
 
-"Bearing" in Exodus 34:7 names the act accurately. God is not deceiving Israel when covenant status *salach* is declared after sacrifice. But the means by which bearing finally becomes discharge, the mechanism that permanently resolves what the Levitical system carried forward under forbearance, awaits the New Testament for its disclosure. Paul recognizes this in Romans 3:25, using the rare Greek πάρεσις (*paresis*, passing over or deferral) rather than ἄφεσις (*aphesis*, discharge or remission) to describe God's treatment of former sins. The sins of the old administration were not discharged; they were carried forward. What was carried forward is what the cross finally resolves.
+"Bearing" in Exodus 34:7 names the act accurately. God forgave Israel, and He bore the iniquity Himself. The New Testament shows how He could do this and still be just. Paul says that God in His forbearance "had passed over the sins committed beforehand" (Rom 3:25), using πάρεσις (*paresis*, passing over), and that He set Christ forward "so as to be just and to justify" (Rom 3:26). What God had borne, the cross resolves.
 
 #### Genesis 9:21 (Noah's Tent)
 
@@ -2581,7 +2595,7 @@ When translations render λεγόμενοι θεοί as "so-called gods," they:
 
 **The Translation:**
 
-The AAB renders 1 Corinthians 8:5: "For even if there are beings called gods, whether in heaven or on earth (as there are many called gods and lords)..."
+The AAB renders 1 Corinthians 8:5: "For even if there are beings called gods, whether in heaven or on earth (as indeed there are many gods and many lords)..."
 
 The participial phrase "what are called gods" preserves λεγόμενοι without either dropping the word or importing skepticism. It leaves open exactly what Paul leaves open: that these beings bear the designation "gods" and are real, while remaining subordinate to the one God.
 
@@ -3095,7 +3109,7 @@ One mark of a reliable translation is rendering the same source-language term co
 | נֶפֶשׁ (nephesh, 750+x) | varies by context | soul / life / person (inconsistent) | soul / life / you / throat (inconsistent) |
 | ψυχή (psychē, 100+x) | life (where dualism implied) | soul / life (inconsistent even within pericopes) | soul / life (inconsistent) |
 | חַטָּאת (chattat, 114x) | purification offering (100%) | sin offering (100%) | sin offering (100%) |
-| נֹשֵׂא (*nasa*, Exod 34:7; Num 14:18; Isa 53 etc.) | bearing (100%) | forgiving / bore (inconsistent by context) | forgiving / bore (inconsistent by context) |
+| נֹשֵׂא (*nasa*, Exod 34:7; Num 14:18-19; Mic 7:18) | bearing / borne | forgiving / bore (inconsistent by context) | forgiving / bore (inconsistent by context) |
 | סָלַח (*salach*, 10+ Levitical uses) | forgiven (100%) | forgiven (100%) | forgiven (100%) |
 
 **The ESV's internal inconsistency is particularly notable** because it markets itself as "essentially literal." A translation claiming word-for-word fidelity should not render the same Greek term differently based on theological context. Yet the ESV translates ψυχή as "life" in Mark 8:35 but "soul" in the very next verses (8:36-37). Same word, same pericope, different translation. This is not literalism; it is interpretation disguised as translation.
@@ -3224,6 +3238,6 @@ Scholars who disagree substantially with our approach are also welcome to submit
 
 [^4]: Later Jewish tradition sometimes identifies her with Naamah (Gen 4:22), but this is not found in the canonical text.
 
-[^5]: **On "forgiven" (סָלַח, *salach*) in the Levitical system.** The declaration *wᵉnislach lahem*, "and it shall be forgiven them," is a genuine covenant pardon. The AAB renders *salach* as "forgiven" throughout because that is what the word means, and the pardon declared is real. Israel is genuinely restored to covenant standing before God through this act.
+[^5]: **On "forgiven" (סָלַח, *salach*) in the Levitical system.** The declaration *wᵉnislach lahem*, "and it shall be forgiven them," is a genuine covenant pardon. The AAB renders *salach* as "forgiven" throughout Leviticus because that is what the word means, and the pardon declared is real. Israel is genuinely restored to covenant standing before God through this act.
 
-[^6]: **On "bearing" and the question of forgiveness.** Some lexicons list "forgive" as a contextual meaning of *nasa* when it takes *avon* as its object, on the grounds that the act of bearing guilt can function as a metonym for its outcome. This reading is not fabricated, but it makes a translation decision that the AAB declines: replacing the image with one possible outcome of the image, rendering the weight-bearing act itself invisible.
+[^6]: **On "bearing" and the question of forgiveness.** Some lexicons list "forgive" as a contextual meaning of *nasa* when it takes *avon* as its object, on the grounds that the act of bearing guilt can function as a metonym for its outcome. That meaning is real, and the AAB notes give it (Exod 34:7; Lev 10:17; Num 14:19). In the formula of God's Name the text keeps the image, so the reader can see God carrying the weight.
