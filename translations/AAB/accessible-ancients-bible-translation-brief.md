@@ -1022,7 +1022,7 @@ The AAB has not been revised against a dataset of literary structures. Its rende
 - Who rises: the notes at Isa 14:9, 26:14, and 26:19 now say what the rest of the AAB says. All the dead rise to face judgment, the second death follows for the wicked, and the LORD's people live forever (John 5:28-29; Rev 20:12-15). The Brief's two paragraphs on Isa 26 say the same.
 - 1 Sam 10:27: the paragraph on Nahash, listed under Text-Critical Adoptions, is now in the text. Until now it stood only in a footnote. A new note gives the evidence.
 - 1 Cor 8:5 "as indeed there are many gods and many lords," in place of "as there are many called gods and lords." The Greek has "called" only in the first half of the verse. The 8:4 note follows.
-- *Nasa*, "bear": the Brief now agrees with the notes. Said of God, bearing iniquity means that He forgives it. The offerings also cover deliberate wrongs that are confessed and repaid (Lev 6:1-7). Num 14:19 "just as You have borne it for them," the word of verse 18, with a note.
+- *Nasa*, "bear": the Brief now agrees with the notes. Said of God, bearing iniquity means that He forgives it. The offerings also cover deliberate wrongs that are confessed and repaid (Lev 6:1-7). Num 14:19 "just as You have borne it for them," the word of verse 18, with a note. The section on Rom 3:25 now says the same: God truly forgave Israel, and at the cross He dealt with their sins for good.
 - Luke 10:1, 17 "seventy," with "seventy-two" in the note, the section heading changed to match, and a section on the evidence under Specific Passages.
 - Settled renderings carried to the verses that had missed them: 1 Cor 1:2 "called to be holy ones"; Lev 16:20 "effecting purgation"; Ps 51:19 "ascension offerings and whole offerings"; Gal 3:5 "by works of the law, or by hearing with faith," as in 3:2; Neh 9:8, 1 Chr 16:13, and Rom 9:7 "seed"; 1 Sam 2:9 and Ps 149:1 "godly ones"; 1 Pet 3:20 "only eight"; Ps 135:6, Ps 148:7, Jonah 2:5, and Ezek 31:4 "the deep(s)."
 - Death capitalized where personified: Ps 18:4-5; 55:15; 2 Sam 22:5-6; Acts 2:24; 2 Tim 1:10; Rev 9:6. Ps 116:3 "The cords of Death," the same Hebrew as Ps 18:4.
@@ -2499,7 +2499,7 @@ The calendar shows what the system was waiting for. The Day of Purification came
 
 The prophets promise more. The forgiveness God gave under Moses was real (Lev 4:20). Jeremiah 31:34 promises a new covenant in which it is complete: "I will forgive their iniquities and will remember their sins no more." Hebrews draws the conclusion: "where these have been forgiven, an offering for sin is no longer needed" (Heb 10:18). Isaiah 43:25 and 44:22 rest forgiveness on God's own initiative and character.
 
-"Bearing" in Exodus 34:7 names the act accurately. God forgave Israel, and He bore the iniquity Himself. The New Testament shows how He could do this and still be just. Paul says that God in His forbearance "had passed over the sins committed beforehand" (Rom 3:25), using πάρεσις (*paresis*, passing over), and that He set Christ forward "so as to be just and to justify" (Rom 3:26). What God had borne, the cross resolves.
+"Bearing" in Exodus 34:7 names the act accurately. God forgave Israel, and He bore the iniquity Himself. The New Testament shows how He could do this and still be just. Paul says that God in His forbearance "had passed over the sins committed beforehand" (Rom 3:25), using πάρεσις (*paresis*, passing over), and that He set Christ forward "so as to be just and to justify" (Rom 3:26). At the cross He dealt with those sins for good.
 
 #### Genesis 9:21 (Noah's Tent)
 
@@ -2604,7 +2604,9 @@ The Greek verb καθαίρει (v.2, "he prunes") and adjective καθαροί 
 
 **BSB rendering:** "atoning sacrifice" → **AAB rendering:** "place of purgation"
 
-Greek ἱλαστήριον (*hilasterion*) is the same word the LXX uses for כַּפֹּרֶת (throne seat). Paul is making a deliberate typological move: Christ is the antitype of the throne seat, the place where God's presence meets humanity and where the accumulated iniquity carried forward under the old administration is finally terminated rather than deferred. "Place of purgation" preserves that connection and names the function Paul applies to Christ (see Part 6). The OT system bore iniquity forward under forbearance (*paresis* / πάρεσις); the cross is where what was carried is discharged completely.
+Greek ἱλαστήριον (*hilasterion*) is the word the LXX uses for the כַּפֹּרֶת, the throne seat. There God met with His people, and there the high priest brought the blood each year to purge the sanctuary (Exod 25:22; Lev 16:14-16). Paul says that Christ is now that place. "Place of purgation" keeps the connection and names what happens there (see Part 6).
+
+Paul also speaks of the sins of the past. God truly forgave Israel. In His forbearance He passed over their former sins (*paresis* / πάρεσις, Rom 3:25) and bore their iniquity Himself. At the cross He dealt with those sins for good, and He showed that He had been just to forgive them (Rom 3:26).
 
 #### 1 Corinthians 8:5–6 and 2 Thessalonians 2:4 (So-Called Gods)
 
