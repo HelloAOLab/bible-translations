@@ -1,6 +1,6 @@
 # Accessible Ancients Bible
 
-**Status: Public Draft v0.9 | Awaiting Feedback**
+**Status: Public Draft v0.33 | Awaiting Feedback**
 
 [**Submit an Endorsement**](https://forms.gle/Ks6KiQ2mhezhXcXf9) · [**Submit a Critique**](https://forms.gle/ePNV2F7V6zMcz98MA)
 
@@ -38,6 +38,6 @@ See the complete [Translation Brief](./accessible-ancients-bible-translation-bri
 
 #### Footnotes
 
-[^1]: 66 is not a significant number in Scripture, but 70 is. If Psalms is treated as five books (as the internal divisions indicate), the total is 70, a far more meaningful number biblically. But one battle at a time.
+[^1]: The AAB counts these same books as 70, treating Psalms as the five books its own closing doxologies mark (Ps 41:13; 72:19; 89:52; 106:48).
 
-[^2]: The books commonly called the Apocrypha were not considered Scripture by the wider Jewish or Christian communities in antiquity. The Jewish canon was settled without them; Jerome explicitly distinguished them from canonical books; no ecumenical council of the undivided church defined them as Scripture. The Council of Trent (1546) was a late, contested response to the Reformation. A few early writers favored including 1 Enoch, and Jude 14-15 quotes from it, but no wider movement succeeded in expanding the canon.
+[^2]: The books commonly called the Apocrypha were not received as Scripture by the Jewish community, and the church in antiquity was divided over them: regional councils at Hippo (393) and Carthage (397), with Augustine, listed several of them, while Jerome distinguished them from the canonical books. The Jewish canon was settled without them, and no ecumenical council of the undivided church defined them as Scripture. The Council of Trent (1546) was a late, contested response to the Reformation. A few early writers favored including 1 Enoch, and Jude 14-15 quotes from it, but no wider movement succeeded in expanding the canon.

@@ -36,11 +36,11 @@ State a condition that still holds in the present, as a standing reality bounded
 
 ## 9. Explain the chosen rendering, and reintroduce no rejected reading
 
-Explain the rendering the translation chose and its basis. Do not bring back a reading the translation has deliberately moved away from, and do not import a mechanism no passage states. The Romans 3:25 note explains hilasterion as the place of purgation and names propitiation nowhere, because the translation left it; no ransom note makes Satan a seller who is paid, because no passage activates that.
+Explain the rendering the translation chose and its basis. Do not bring back a reading the translation has deliberately moved away from, and do not import a mechanism no passage states. The Romans 3:25 note names ‘propitiation’ once, as the rendering most readers know, and then explains hilasterion as the place of purgation; no ransom note makes Satan a seller who is paid, because no passage activates that.
 
 ## 10. On a contested rendering, name the common reading and give the reason the AAB chose otherwise
 
-Where the AAB renders a contested word or phrase against a rendering most readers know from other translations, the note says so and gives the reason for the AAB's choice. A reader who meets an unfamiliar rendering should be able to see that a choice was made and why, rather than take it for an error. State the reason as the positive textual basis for the AAB's reading, not as an apology for departing. Two limits keep this from undoing rules 3 and 9. The note carries a reason and never a bare floating alternative, so it informs instead of hedging. And it marks a difference in translation, not a rejected theology: where the common reading's content is a mechanism the text does not carry, the AAB renders cleanly and does not platform it. So the first Day of Purification note can say the day is commonly called the Day of Atonement and that the AAB renders it otherwise because the day's work is purging the house (Lev 16:16-19) and "atonement" is a later English word laid over kipper, whose sense is to purge; while the Romans 3:25 note explains "place of purgation" and names propitiation nowhere, because that rendering would carry a wrath-appeasement the text does not. A further distinction: where a common rendering is not wrong in itself but is often misconstrued, name it and note the misreading without treating the misreading as the term's meaning, then give the AAB's reason. So the 1 John 2:2 note can say 'atoning sacrifice' is often misheard as the appeasing of an angry God while the word itself names cleansing, without claiming the term must mean appeasement.
+Where the AAB renders a contested word or phrase against a rendering most readers know from other translations, the note says so and gives the reason for the AAB's choice. A reader who meets an unfamiliar rendering should be able to see that a choice was made and why, rather than take it for an error. State the reason as the positive textual basis for the AAB's reading, not as an apology for departing. Two limits keep this from undoing rules 3 and 9. The note carries a reason and never a bare floating alternative, so it informs instead of hedging. And it marks a difference in translation, not a rejected theology: where the common reading's content is a mechanism the text does not carry, the AAB renders cleanly and does not platform it. So the first Day of Purification note can say the day is commonly called the Day of Atonement and that the AAB renders it otherwise because the day's work is purging the house (Lev 16:16-19) and "atonement" is a later English word laid over kipper, whose sense is to purge; while the Romans 3:25 note names the common rendering, ‘propitiation,’ says in a few words what it means, and gives the reason the AAB reads "place of purgation." A further distinction: where a common rendering is not wrong in itself but is often misconstrued, name it and note the misreading without treating the misreading as the term's meaning, then give the AAB's reason. So the 1 John 2:2 note can say 'atoning sacrifice' is often misheard as the appeasing of an angry God while the word itself names cleansing, without claiming the term must mean appeasement.
 
 ## 11. Keep the registers distinct
 
@@ -58,7 +58,7 @@ Some lines are settled and every relevant note must hold them, each carrying its
 
 ## 13. Ground in Scripture and the words of the text, not in later authority
 
-Ground every proposition in Scripture and, where it helps a reader, in the plain sense of the original-language words. Do not rest a reader-facing claim on later theologians or church history. Constructive support is the canon and, at the furthest reach, the witness of the first two centuries.
+Ground every proposition in Scripture and, where it helps a reader, in the plain sense of the original-language words. Do not rest a reader-facing claim on later theologians or church history. Constructive support is the canon and, at the furthest reach, the witness of the first two centuries. Outside books and inscriptions (1 Enoch, the Targums, Qumran texts, the tablets from Ugarit) may be cited only as early witnesses. Label each one "not Scripture" and give a rough date and place. Ancient translations and early writers may also be cited, with a date, as witnesses to the wording of a verse. Do not name modern scholars or lexicons in a footnote.
 
 ## 14. Gloss original-language terms plainly, and cross-link a word across its uses
 
@@ -74,7 +74,7 @@ When the same proposition appears in more than one note, state it the same way a
 
 ## 17. Formatting
 
-Use no em dashes except inside a direct quotation. Use no horizontal dividers.
+Use no em dashes except inside a direct quotation. Use no horizontal dividers. Write "see note on" for every pointer. Give Hebrew and Greek words in plain transliteration (asham, avon, chattat, teraphim). Use curly single quotation marks for glosses and quotations.
 
 ## Public Domain
 
