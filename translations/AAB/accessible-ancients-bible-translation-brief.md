@@ -1019,7 +1019,7 @@ The AAB has not been revised against a dataset of literary structures. Its rende
 
 ### Public Draft v0.34 (December 2026\)
 
-- The day of the Passover: a new note at John 18:28 says that all four Gospel accounts are true and gives two ways they fit together. The John 1:29 note now uses John's own words, "the day of Preparation for the Passover" (John 19:14), in place of "He dies at the hour the lambs are slain," so the note holds on either reading.
+- The day of the Passover: a new note at John 18:28 gives two ways the four Gospel accounts fit together. The John 1:29 note now uses John's own words, "the day of Preparation for the Passover" (John 19:14), in place of "He dies at the hour the lambs are slain," so the note holds on either reading.
 
 ### Public Draft v0.33 (December 2026\)
 
