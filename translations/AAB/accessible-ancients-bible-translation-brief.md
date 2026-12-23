@@ -2,7 +2,7 @@
 
 ## Translation Brief
 
-**Status: Public Draft v0.33 | Awaiting Feedback**
+**Status: Public Draft v0.34 | Awaiting Feedback**
 
 [**Submit an Endorsement**](https://forms.gle/Ks6KiQ2mhezhXcXf9) · [**Submit a Critique**](https://forms.gle/ePNV2F7V6zMcz98MA)
 
@@ -1016,6 +1016,10 @@ This section clarifies the limits of the project.
 The AAB has not been revised against a dataset of literary structures. Its renderings therefore may not always preserve these structures accurately: a repeated Hebrew or Greek word may be rendered two ways and so lose the link the author built, a chiasm may be obscured by English word order, or a paragraph break may cut across a unit the author meant to hold together. A systematic review of literary structure is planned, and it will lead to revisions in future drafts.
 
 ## Complete Verse Catalog
+
+### Public Draft v0.34 (December 2026\)
+
+- The day of the Passover: a new note at John 18:28 says that all four Gospel accounts are true and gives two ways they fit together. The John 1:29 note now uses John's own words, "the day of Preparation for the Passover" (John 19:14), in place of "He dies at the hour the lambs are slain," so the note holds on either reading.
 
 ### Public Draft v0.33 (December 2026\)
 
@@ -2084,6 +2088,8 @@ The following table lists the changes from the BSB to the AAB. The first part fo
 | Acts 2:41 | about three thousand | about three thousand people (fn; row added in v0.33) |
 | Ezekiel 27:36; 28:19 | will be no more | will be no more forever (row added in v0.33) |
 | Ezekiel 45:19 | the doorposts of the temple | the doorposts of the house (fn; row added in v0.33) |
+| John 1:29 | (AAB earlier note: He dies at the hour the lambs are slain) | (fn: He is condemned on the day of Preparation for the Passover, John 19:14) |
+| John 18:28 | (no footnote) | (fn: the Passover in John and in the other Gospels; Mark 14:12-16; Luke 22:1, 15) |
 
 **Total: see category rows above; added and revised footnotes are logged as "(fn)" rows**
 
