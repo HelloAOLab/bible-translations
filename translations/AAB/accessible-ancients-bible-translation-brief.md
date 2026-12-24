@@ -2,7 +2,7 @@
 
 ## Translation Brief
 
-**Status: Public Draft v0.33 | Awaiting Feedback**
+**Status: Public Draft v0.34 | Awaiting Feedback**
 
 [**Submit an Endorsement**](https://forms.gle/Ks6KiQ2mhezhXcXf9) · [**Submit a Critique**](https://forms.gle/ePNV2F7V6zMcz98MA)
 
@@ -863,7 +863,7 @@ The New Testament applies the whole repertoire to Jesus, and the AAB's rendering
 | Rom 3:25; Heb 9:5 | ἱλαστήριον | The throne seat (kapporet); purgation site | "throne seat" (Heb 9:5); "place of purgation" (Rom 3:25), with footnote |
 | Heb 2:17 | ἱλάσκεσθαι | Kipper; purgation/cleansing | "make purification," with footnote |
 | Heb 13:11–13 | περὶ ἁμαρτίας carcass outside the camp | Purification offering disposal | "purification offering," with footnote |
-| Rom 8:3; 2 Cor 5:21 | περὶ ἁμαρτίας / ἁμαρτία | Purification offering idiom (contested) | Rom 8:3 "as an offering for sin," with the idiom in a note; the 2 Cor 5:21 note reads the verse of the incarnation |
+| Rom 8:3; 2 Cor 5:21 | περὶ ἁμαρτίας / ἁμαρτία | Purification offering idiom (contested) | Rom 8:3 "as an offering for sin," with the idiom in a note; the 2 Cor 5:21 note reads the verse of the incarnation and the cross |
 | 1 John 2:2; 4:10 | ἱλασμός | Kipper; cleansing, not appeasement (cf. 1 John 1:7, 9) | "purification offering," with footnotes |
 | Eph 5:2 | Fragrant offering | Ascension/gift register | Footnote |
 | 1 Pet 2:21–25 (Isa 53) | Servant bearing sin | Burden-bearing (nasa), non-cultic | "bearing iniquity" renderings (Exod 34:7; Num 14:18; Isa 53) |
@@ -873,7 +873,7 @@ Through all of it the New Testament's stated relation between Jesus's death and 
 **Following Milgrom, With Limits.** Jacob Milgrom's commentary on Leviticus is the standard work on the book. We think he was largely right about how the offerings work in Leviticus. The purification offering cleanses God's sanctuary, and the blood purges by means of the life (Lev 17:11). The animal is not punished in the offerer's place. On these points the AAB follows Milgrom and Rillera. We part from Milgrom in four places.
 - We receive Leviticus as the word God gave through Moses. We do not divide it into Priestly and Holiness sources as Milgrom did.
 - Milgrom taught that Lev 18:22 binds only Israel, and only in the land. Paul applies it to the nations. He names the sin among the Gentiles (Rom 1:26-27) and among the Corinthians before they came to Christ (1 Cor 6:9-11), using a word built from the Greek of Lev 18:22 and 20:13. Leviticus itself says the nations were defiled and driven out for these practices (Lev 18:24-28).
-- Some scholars, Milgrom among them, read *kipper* at Lev 17:11 as "ransom." The AAB notes the link to *kofer*, "ransom," where Scripture makes it (Exod 30:15-16). Where the text describes blood cleansing the sanctuary, the AAB keeps "purgation."
+- Some scholars, Milgrom among them, read *kipper* at Lev 17:11 as "ransom." The AAB notes the link to *kofer*, "ransom," where Scripture makes it (Exod 30:15-16), and its note at Lev 17:11 says that the verse shares the ransom wording, "for your lives." Where the text describes blood cleansing the sanctuary, the AAB keeps "purgation."
 - Milgrom reads Lev 6:18 and 6:27 as holiness that spreads by touch ("become holy"). With Levine and Hartley, the AAB reads a rule about who and what may touch the most holy things ("must be holy"), there and at Exod 29:37 and 30:29.
 
 **Key sources:** Jacob Milgrom, *Leviticus 1–16*, Anchor Bible (1991); Baruch A. Levine, *Leviticus* (JPS, 1989); John E. Hartley, *Leviticus* (Word, 1992); Andrew Remington Rillera, *Lamb of the Free* (Cascade, 2024); Yitzhaq Feder, *Blood Expiation in Hittite and Biblical Ritual* (SBL, 2011); David P. Wright, *The Disposal of Impurity* (Scholars Press, 1987); David M. Moffitt, *Atonement and the Logic of Resurrection in the Epistle to the Hebrews* (Brill, 2011); Jonathan Klawans, *Impurity and Sin in Ancient Judaism* (Oxford, 2000); Michael S. Heiser, *The Unseen Realm* (Lexham, 2015), on the throne seat; J. David Schloen, *The House of the Father as Fact and Symbol* (Eisenbrauns, 2001); Peter Leithart and Everett Fox on the ascension offering.
@@ -1016,6 +1016,16 @@ This section clarifies the limits of the project.
 The AAB has not been revised against a dataset of literary structures. Its renderings therefore may not always preserve these structures accurately: a repeated Hebrew or Greek word may be rendered two ways and so lose the link the author built, a chiasm may be obscured by English word order, or a paragraph break may cut across a unit the author meant to hold together. A systematic review of literary structure is planned, and it will lead to revisions in future drafts.
 
 ## Complete Verse Catalog
+
+### Public Draft v0.34 (December 2026\)
+
+- The day of the Passover: a new note at John 18:28 gives two ways the four Gospel accounts fit together. The John 1:29 note now uses John's own words, "the day of Preparation for the Passover" (John 19:14), in place of "He dies at the hour the lambs are slain," so the note holds on either reading.
+- Romans 7:4 and 2 Corinthians 11:2 notes: the old bond in Paul's figure is the law, as the verse says ("you also died to the law"). The sentences that said sin ties a person to Satan until a death ends the tie are removed (footnote policy, rules 7 and 11).
+- 2 Corinthians 5:21 note: the verse speaks of the incarnation and the cross. The sinless Son entered our mortal condition and died for us. The note now says that verses 15 and 21 share the word *hyper*, not the whole phrase.
+- Romans 6:5 note: the Spirit joins believers to Christ (1 Cor 12:13), and water baptism pictures it.
+- Isaiah 53:12 note: the verses cited for bearing the results of sin are now ones where innocent people bear what others did (Num 14:33; Ezek 4:4-6), with the same verb, *nasa*.
+- Joshua 7:25 "stoned him with stones, and they burned them with fire and stoned them with stones," as the Hebrew reads, in place of the BSB's "to death. Then they stoned the others and burned their bodies." A new note says that the Hebrew leaves open who "them" is.
+- Leviticus 17:11 note: adds that "for your lives" is also the wording of the ransom in Exod 30:15-16, so the life in the blood ransoms a life. The rendering stays "effect purgation."
 
 ### Public Draft v0.33 (December 2026\)
 
@@ -1796,7 +1806,7 @@ The following table lists the changes from the BSB to the AAB. The first part fo
 | Luke 22:31; Revelation 12:9; 20:2 | the Accuser (fn: "Satan" equally valid...) | Satan (fn: Gk. Satanas; per-verse notes) |
 | Leviticus 16:10; 16:30; 23:27 (notes) | inadvertent sin only; death-contamination | God's house cleansed; rebellious acts included; the land not cleansed; mortality as the source of impurity |
 | Romans 8:3 | in the likeness of sinful man, as an offering for Sin | in the likeness of sinful flesh, as an offering for sin (v0.20 to v0.21: concerning Sin; fn: peri hamartias, the purification offering) |
-| 2 Corinthians 5:21 | (fn: Or a purification offering... solidarity, not a transfer of punishment) | (fn: the incarnation; the last Adam; hyper = for our sake, v. 15) |
+| 2 Corinthians 5:21 | (fn: Or a purification offering... solidarity, not a transfer of punishment) | (fn: the incarnation; the last Adam; hyper = for our sake, v. 15; replaced in v0.34, see below) |
 | Romans 5:12 | (no footnote) | (fn: Sin and Death as powers; Heb 2:14; 1 Cor 15:22, 26) |
 | Footnotes (Gen 8:20; 16:7; 18:1; 22:2; 24:64; 34:7; 46:27; Exod 1:5; 3:14; 11:1; Lev 16:5; 23:27; Ps 51:7; Isa 13:21-22; 34:13-14; 53:10; Jer 50:39; Mal 1:7; Ezek 41:22; John 1:5; 5:3; Rom 3:25; 7:4; Rev 5:9) | (misquotations, wrong citations, stale wording) | (corrected; see v0.20 catalog) |
 | **v0.19** |  |  |
@@ -1907,7 +1917,7 @@ The following table lists the changes from the BSB to the AAB. The first part fo
 | Matthew 20:28 | (no footnote) | (fn: Gk. lytron; God owns every person by creation, Ezek 18:4; Satan holds them as a jailer, Luke 4:6; Heb 2:14-15; Jesus as kinsman breaks his hold, Matt 12:29; Luke 11:21-22; Rev 5:9) |
 | 1 Timothy 2:6 | (no footnote) | (fn: Gk. antilytron; captor is Satan; Jesus as kinsman-redeemer, Heb 2:14-15) |
 | Revelation 5:9 | (no footnote) | (fn: Gk. agorazo; holy ones acquired for God out of the nations Satan held captive; Luke 4:6 = delegated power, not title) |
-| 2 Corinthians 11:2 | (no footnote) | (fn: Paul presents the bride to Christ, Eph 5:25-32; Rev 19:7; sin ties a person to Satan, the prophets' adultery, John 8:44; Rom 6:16; Hos 2:2-13; Ezek 16:32; only a death ends the tie, Rom 7:1-4) |
+| 2 Corinthians 11:2 | (no footnote) | (fn: Paul presents the bride to Christ, Eph 5:25-32; Rev 19:7; sin ties a person to Satan, the prophets' adultery, John 8:44; Rom 6:16; Hos 2:2-13; Ezek 16:32; only a death ends the tie, Rom 7:1-4; replaced in v0.34, see below) |
 | Romans 1:6 | (no footnote) | (fn: before Christ, held captive by Satan, John 8:44; 1 John 3:8; 5:19; gospel = transfer out of his power, Acts 26:18; Col 1:13) |
 | Romans 6:5 | (no footnote) | (fn: Gk. symphytoi; death shared not substituted; transfer passes through death into resurrection) |
 | Romans 7:4 | (no footnote) | (fn: law of marriage releases at death, vv. 2-3; shared death dissolves the bond; transfer out of Satan's power into God's, Acts 26:18) |
@@ -2084,6 +2094,14 @@ The following table lists the changes from the BSB to the AAB. The first part fo
 | Acts 2:41 | about three thousand | about three thousand people (fn; row added in v0.33) |
 | Ezekiel 27:36; 28:19 | will be no more | will be no more forever (row added in v0.33) |
 | Ezekiel 45:19 | the doorposts of the temple | the doorposts of the house (fn; row added in v0.33) |
+| John 1:29 | (AAB earlier note: He dies at the hour the lambs are slain) | (fn: He is condemned on the day of Preparation for the Passover, John 19:14) |
+| John 18:28 | (no footnote) | (fn: the Passover in John and in the other Gospels; Mark 14:12-16; Luke 22:1, 15) |
+| Romans 7:4; 2 Corinthians 11:2 | (AAB earlier notes: sin ties a person to Satan until a death ends the tie) | (fns: the old bond is the law; the believer belongs to Christ; v0.34) |
+| 2 Corinthians 5:21 | (fn: the incarnation) | (fn: the incarnation and the cross; v0.34) |
+| Romans 6:5 | (fn: joined to Him in baptism) | (fn: joined by the Spirit, which water baptism pictures; v0.34) |
+| Isaiah 53:12 | (fn: Lev 24:15; Num 9:13) | (fn: Num 14:33; Ezek 4:4-6; v0.34) |
+| Joshua 7:25 | stoned him to death. Then they stoned the others and burned their bodies | stoned him with stones, and they burned them with fire and stoned them with stones (fn: Heb. "them") |
+| Leviticus 17:11 | (fn: life, not death, effects purgation) | (fn: adds the ransom wording shared with Exod 30:15-16; v0.34) |
 
 **Total: see category rows above; added and revised footnotes are logged as "(fn)" rows**
 
