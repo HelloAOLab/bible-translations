@@ -1806,7 +1806,7 @@ The following table lists the changes from the BSB to the AAB. The first part fo
 | Luke 22:31; Revelation 12:9; 20:2 | the Accuser (fn: "Satan" equally valid...) | Satan (fn: Gk. Satanas; per-verse notes) |
 | Leviticus 16:10; 16:30; 23:27 (notes) | inadvertent sin only; death-contamination | God's house cleansed; rebellious acts included; the land not cleansed; mortality as the source of impurity |
 | Romans 8:3 | in the likeness of sinful man, as an offering for Sin | in the likeness of sinful flesh, as an offering for sin (v0.20 to v0.21: concerning Sin; fn: peri hamartias, the purification offering) |
-| 2 Corinthians 5:21 | (fn: Or a purification offering... solidarity, not a transfer of punishment) | (fn: the incarnation; the last Adam; hyper = for our sake, v. 15) |
+| 2 Corinthians 5:21 | (fn: Or a purification offering... solidarity, not a transfer of punishment) | (fn: the incarnation; the last Adam; hyper = for our sake, v. 15; replaced in v0.34, see below) |
 | Romans 5:12 | (no footnote) | (fn: Sin and Death as powers; Heb 2:14; 1 Cor 15:22, 26) |
 | Footnotes (Gen 8:20; 16:7; 18:1; 22:2; 24:64; 34:7; 46:27; Exod 1:5; 3:14; 11:1; Lev 16:5; 23:27; Ps 51:7; Isa 13:21-22; 34:13-14; 53:10; Jer 50:39; Mal 1:7; Ezek 41:22; John 1:5; 5:3; Rom 3:25; 7:4; Rev 5:9) | (misquotations, wrong citations, stale wording) | (corrected; see v0.20 catalog) |
 | **v0.19** |  |  |
@@ -1917,7 +1917,7 @@ The following table lists the changes from the BSB to the AAB. The first part fo
 | Matthew 20:28 | (no footnote) | (fn: Gk. lytron; God owns every person by creation, Ezek 18:4; Satan holds them as a jailer, Luke 4:6; Heb 2:14-15; Jesus as kinsman breaks his hold, Matt 12:29; Luke 11:21-22; Rev 5:9) |
 | 1 Timothy 2:6 | (no footnote) | (fn: Gk. antilytron; captor is Satan; Jesus as kinsman-redeemer, Heb 2:14-15) |
 | Revelation 5:9 | (no footnote) | (fn: Gk. agorazo; holy ones acquired for God out of the nations Satan held captive; Luke 4:6 = delegated power, not title) |
-| 2 Corinthians 11:2 | (no footnote) | (fn: Paul presents the bride to Christ, Eph 5:25-32; Rev 19:7; sin ties a person to Satan, the prophets' adultery, John 8:44; Rom 6:16; Hos 2:2-13; Ezek 16:32; only a death ends the tie, Rom 7:1-4) |
+| 2 Corinthians 11:2 | (no footnote) | (fn: Paul presents the bride to Christ, Eph 5:25-32; Rev 19:7; sin ties a person to Satan, the prophets' adultery, John 8:44; Rom 6:16; Hos 2:2-13; Ezek 16:32; only a death ends the tie, Rom 7:1-4; replaced in v0.34, see below) |
 | Romans 1:6 | (no footnote) | (fn: before Christ, held captive by Satan, John 8:44; 1 John 3:8; 5:19; gospel = transfer out of his power, Acts 26:18; Col 1:13) |
 | Romans 6:5 | (no footnote) | (fn: Gk. symphytoi; death shared not substituted; transfer passes through death into resurrection) |
 | Romans 7:4 | (no footnote) | (fn: law of marriage releases at death, vv. 2-3; shared death dissolves the bond; transfer out of Satan's power into God's, Acts 26:18) |
